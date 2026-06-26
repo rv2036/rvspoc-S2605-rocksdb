@@ -16,6 +16,7 @@
 #include "port/port.h"  // for PREFETCH
 #include "rocksdb/slice.h"
 #include "util/hash.h"
+#include "util/riscv_simd.h"
 
 #ifdef __AVX2__
 #include <immintrin.h>
@@ -331,6 +332,9 @@ class FastLocalBloomImpl {
       h *= 0xab25f4c1;
       rem_probes -= 8;
     }
+#elif defined(ROCKSDB_RISCV_RVV)
+    // RISC-V Vector: evaluate a hardware-vector-width batch of probes at a time.
+    return riscv_simd::FastLocalBloomProbe(h, num_probes, data_at_cache_line);
 #else
     for (int i = 0; i < num_probes; ++i, h *= uint32_t{0x9e3779b9}) {
       // 9-bit address within 512 bit cache line

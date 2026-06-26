@@ -1542,6 +1542,9 @@ corruption_test: $(OBJ_DIR)/db/corruption_test.o $(TEST_LIBRARY) $(LIBRARY)
 crc32c_test: $(OBJ_DIR)/util/crc32c_test.o $(TEST_LIBRARY) $(LIBRARY)
 	$(AM_LINK)
 
+riscv_simd_test: $(OBJ_DIR)/util/riscv_simd_test.o $(TEST_LIBRARY) $(LIBRARY)
+	$(AM_LINK)
+
 slice_test: $(OBJ_DIR)/util/slice_test.o $(TEST_LIBRARY) $(LIBRARY)
 	$(AM_LINK)
 

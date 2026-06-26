@@ -18,6 +18,7 @@
 #include "port/lang.h"
 #include "util/coding.h"
 #include "util/crc32c_arm64.h"
+#include "util/crc32c_riscv.h"
 #include "util/math.h"
 
 #ifdef __powerpc64__
@@ -359,6 +360,12 @@ uint32_t ExtendARMImpl(uint32_t crc, const char* buf, size_t size) {
 }
 #endif
 
+#if defined(HAVE_RISCV_CRC32C)
+uint32_t ExtendRISCVImpl(uint32_t crc, const char* buf, size_t size) {
+  return crc32c_riscv(crc, (const unsigned char*)buf, size);
+}
+#endif
+
 std::string IsFastCrc32Supported() {
   bool has_fast_crc = false;
   std::string fast_zero_msg;
@@ -373,6 +380,9 @@ std::string IsFastCrc32Supported() {
   has_fast_crc = false;
   arch = "PPC";
 #endif
+#elif defined(HAVE_RISCV_CRC32C)
+  has_fast_crc = true;
+  arch = "RISC-V (Zbc clmul)";
 #elif defined(HAVE_ARM64_CRC)
   if (crc32c_runtime_check()) {
     has_fast_crc = true;
@@ -1106,6 +1116,10 @@ uint32_t crc32c_3way(uint32_t crc, const char* buf, size_t len) {
 static inline Function Choose_Extend() {
 #ifdef HAVE_POWER8
   return isAltiVec() ? ExtendPPCImpl : ExtendImpl<DefaultCRC32>;
+#elif defined(HAVE_RISCV_CRC32C)
+  // RISC-V with the Zbc carryless-multiply extension: always available at
+  // runtime because selection is compile-time (-march=...zbc...).
+  return ExtendRISCVImpl;
 #elif defined(HAVE_ARM64_CRC)
   if(crc32c_runtime_check()) {
     pmull_runtime_flag = crc32c_pmull_runtime_check();

@@ -44,6 +44,7 @@
 #include <assert.h>
 #include <stdlib.h>
 
+#include <algorithm>
 #include <functional>
 #include <type_traits>
 
@@ -1032,16 +1033,11 @@ bool InlineSkipList<Comparator>::Insert(const char* key, Splice* splice,
   int height = x->UnstashHeight();
   assert(height >= 1 && height <= kMaxHeight_);
 
-  int max_height = max_height_.LoadRelaxed();
-  while (height > max_height) {
-    if (max_height_.CasWeakRelaxed(max_height, height)) {
-      // successfully updated it
-      max_height = height;
-      break;
-    }
-    // else retry, possibly exiting the loop because somebody else
-    // increased it
-  }
+  // Publish height as the new max if it is larger (relaxed). On RISC-V this is
+  // a single `amomaxu` instruction instead of a load + CAS retry loop; values
+  // are 1..kMaxPossibleHeight so unsigned max equals signed max here.
+  int prev_max = max_height_.FetchMaxRelaxed(height);
+  int max_height = std::max(prev_max, height);
   assert(max_height <= kMaxPossibleHeight);
 
   int recompute_height = 0;

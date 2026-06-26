@@ -254,6 +254,7 @@ LIB_SOURCES =                                                   \
   util/concurrent_task_limiter_impl.cc                          \
   util/crc32c.cc                                                \
   util/crc32c_arm64.cc                                          \
+  util/crc32c_riscv.cc                                          \
   util/data_structure.cc                                        \
   util/dynamic_bloom.cc                                         \
   util/hash.cc                                                  \
@@ -288,6 +289,7 @@ LIB_SOURCES =                                                   \
   utilities/checkpoint/checkpoint_impl.cc                       \
   utilities/compaction_filters.cc                               \
   utilities/sorted_run_builder/sorted_run_builder.cc            \
+  utilities/compaction_filters/remove_consumequeue_compactionfilter.cc    \
   utilities/compaction_filters/remove_emptyvalue_compactionfilter.cc    \
   utilities/convenience/info_log_finder.cc                      \
   utilities/counted_fs.cc                                       \
@@ -628,6 +630,7 @@ TEST_MAIN_SOURCES =                                                     \
   util/coding_test.cc                                                   \
   util/crc32c_test.cc                                                   \
   util/defer_test.cc                                                    \
+  util/riscv_simd_test.cc                                               \
   util/dynamic_bloom_test.cc                                            \
   util/filelock_test.cc                                                 \
   util/file_reader_writer_test.cc                                       \
@@ -742,6 +745,7 @@ JNI_NATIVE_SOURCES =                                          \
   java/rocksjni/options_util.cc                               \
   java/rocksjni/persistent_cache.cc                           \
   java/rocksjni/ratelimiterjni.cc                             \
+  java/rocksjni/remove_consumequeue_compactionfilterjni.cc      \
   java/rocksjni/remove_emptyvalue_compactionfilterjni.cc      \
   java/rocksjni/cassandra_compactionfilterjni.cc              \
   java/rocksjni/cassandra_value_operator.cc                   \

@@ -44,6 +44,7 @@
 #include "db/dbformat.h"
 #include "monitoring/statistics_impl.h"
 #include "rocksdb/comparator.h"
+#include "util/riscv_simd.h"
 #include "table/block_based/block_util.h"
 #include "table/block_based/data_block_footer.h"
 #include "util/coding.h"
@@ -298,8 +299,17 @@ inline void BlockBuilder::AddWithLastKeyImpl(const Slice& key,
     counter_ = 0;
   } else if (use_delta_encoding_ && !skip_delta_encoding) {
     // See how much sharing to do with previous string
+#ifdef ROCKSDB_RISCV_RVV
+    // RISC-V Vector accelerated shared-prefix length (bit-exact equivalent of
+    // Slice::difference_offset).
+    const size_t min_len =
+        std::min(key_to_persist.size(), last_key_persisted.size());
+    shared = static_cast<uint32_t>(riscv_simd::CommonPrefixLength(
+        key_to_persist.data(), last_key_persisted.data(), min_len));
+#else
     shared = static_cast<uint32_t>(
         key_to_persist.difference_offset(last_key_persisted));
+#endif
   }
 
   const uint32_t non_shared =
