@@ -766,6 +766,7 @@ static const xxh_u64 PRIME64_5 = 0x27D4EB2F165667C5ULL;   /* 0b00100111110101001
 #define XXPH_AVX2   2
 #define XXPH_NEON   3
 #define XXPH_VSX    4
+#define XXPH_RVV    5   /* RISC-V Vector (RVV 1.0) */
 
 #ifndef XXPH_VECTOR    /* can be defined on command line */
 #  if defined(__AVX2__)
@@ -779,9 +780,15 @@ static const xxh_u64 PRIME64_5 = 0x27D4EB2F165667C5ULL;   /* 0b00100111110101001
 #    define XXPH_VECTOR XXPH_NEON
 #  elif defined(__PPC64__) && defined(__POWER8_VECTOR__) && defined(__GNUC__)
 #    define XXPH_VECTOR XXPH_VSX
+#  elif defined(__riscv) && defined(__riscv_vector)
+#    define XXPH_VECTOR XXPH_RVV
 #  else
 #    define XXPH_VECTOR XXPH_SCALAR
 #  endif
+#endif
+
+#if XXPH_VECTOR == XXPH_RVV
+#  include <riscv_vector.h>
 #endif
 
 /* control alignment of accumulator,
@@ -796,6 +803,8 @@ static const xxh_u64 PRIME64_5 = 0x27D4EB2F165667C5ULL;   /* 0b00100111110101001
 #  elif XXPH_VECTOR == 3  /* neon */
 #     define XXPH_ACC_ALIGN 16
 #  elif XXPH_VECTOR == 4  /* vsx */
+#     define XXPH_ACC_ALIGN 16
+#  elif XXPH_VECTOR == 5  /* rvv */
 #     define XXPH_ACC_ALIGN 16
 #  endif
 #endif
@@ -1319,6 +1328,45 @@ XXPH3_accumulate_512(      void* XXPH_RESTRICT acc,
         }
     }
 
+#elif (XXPH_VECTOR == XXPH_RVV)
+
+    /* RISC-V Vector: the 8 (ACC_NB) 64-bit accumulator lanes are processed in a
+     * VLEN-adaptive vsetvl loop. RISC-V is little-endian so a vle64 load equals
+     * XXPH_readLE64; unaligned element loads are supported. Bit-exact with the
+     * scalar variant below (verified vs XXPH_SCALAR over randomized inputs). */
+    {
+        xxh_u64* const xacc = (xxh_u64*) acc;
+        const xxh_u8* const xinput = (const xxh_u8*) input;
+        const xxh_u8* const xsecret = (const xxh_u8*) secret;
+        if (accWidth == XXPH3_acc_64bits) {
+            size_t i = 0;
+            while (i < ACC_NB) {
+                size_t vl = __riscv_vsetvl_e64m2(ACC_NB - i);
+                vuint64m2_t vacc  = __riscv_vle64_v_u64m2(xacc + i, vl);
+                vuint64m2_t vdata = __riscv_vle64_v_u64m2(
+                    (const xxh_u64*)(const void*)(xinput + 8*i), vl);
+                vuint64m2_t vkey  = __riscv_vle64_v_u64m2(
+                    (const xxh_u64*)(const void*)(xsecret + 8*i), vl);
+                vuint64m2_t vdk   = __riscv_vxor_vv_u64m2(vdata, vkey, vl);
+                vuint64m2_t vlo   = __riscv_vand_vx_u64m2(vdk, 0xFFFFFFFFULL, vl);
+                vuint64m2_t vhi   = __riscv_vsrl_vx_u64m2(vdk, 32, vl);
+                vuint64m2_t vprod = __riscv_vmul_vv_u64m2(vlo, vhi, vl);
+                vacc = __riscv_vadd_vv_u64m2(vacc, vdata, vl);
+                vacc = __riscv_vadd_vv_u64m2(vacc, vprod, vl);
+                __riscv_vse64_v_u64m2(xacc + i, vacc, vl);
+                i += vl;
+            }
+        } else {  /* 128-bit accumulation uses an i^1 lane swap; keep scalar */
+            size_t i;
+            for (i=0; i < ACC_NB; i++) {
+                xxh_u64 const data_val = XXPH_readLE64(xinput + 8*i);
+                xxh_u64 const data_key = data_val ^ XXPH_readLE64(xsecret + i*8);
+                xacc[i ^ 1] += data_val;
+                xacc[i] += XXPH_mult32to64(data_key & 0xFFFFFFFF, data_key >> 32);
+            }
+        }
+    }
+
 #else   /* scalar variant of Accumulator - universal */
 
     XXPH_ALIGN(XXPH_ACC_ALIGN) xxh_u64* const xacc = (xxh_u64*) acc;    /* presumed aligned on 32-bytes boundaries, little hint for the auto-vectorizer */
@@ -1459,6 +1507,27 @@ XXPH3_scrambleAcc(void* XXPH_RESTRICT acc, const void* XXPH_RESTRICT secret)
         /* prod_hi = ((U64x2)data_key >> 32) * ((U64x2)prime >> 32);  */
         U64x2 const prod_odd  = XXPH_vec_mulo((U32x4)data_key, prime);
         xacc[i] = prod_odd + (prod_even << v32);
+    }
+
+#elif (XXPH_VECTOR == XXPH_RVV)
+
+    /* RISC-V Vector scrambler, bit-exact with the scalar variant below. */
+    {
+        xxh_u64* const xacc = (xxh_u64*) acc;
+        const xxh_u8* const xsecret = (const xxh_u8*) secret;
+        size_t i = 0;
+        while (i < ACC_NB) {
+            size_t vl = __riscv_vsetvl_e64m2(ACC_NB - i);
+            vuint64m2_t vacc = __riscv_vle64_v_u64m2(xacc + i, vl);
+            vuint64m2_t vsh  = __riscv_vsrl_vx_u64m2(vacc, 47, vl);
+            vacc = __riscv_vxor_vv_u64m2(vacc, vsh, vl);
+            vuint64m2_t vkey = __riscv_vle64_v_u64m2(
+                (const xxh_u64*)(const void*)(xsecret + 8*i), vl);
+            vacc = __riscv_vxor_vv_u64m2(vacc, vkey, vl);
+            vacc = __riscv_vmul_vx_u64m2(vacc, (uint64_t)PRIME32_1, vl);
+            __riscv_vse64_v_u64m2(xacc + i, vacc, vl);
+            i += vl;
+        }
     }
 
 #else   /* scalar variant of Scrambler - universal */
