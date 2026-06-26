@@ -56,6 +56,7 @@ NATIVE_JAVA_CLASSES = \
 	org.rocksdb.PlainTableConfig\
 	org.rocksdb.RateLimiter\
 	org.rocksdb.ReadOptions\
+	org.rocksdb.RemoveConsumeQueueCompactionFilter\
 	org.rocksdb.RemoveEmptyValueCompactionFilter\
 	org.rocksdb.RestoreOptions\
 	org.rocksdb.RocksCallbackObject\
