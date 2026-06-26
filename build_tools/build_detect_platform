@@ -685,10 +685,18 @@ if [ "$PORTABLE" == "" ] || [ "$PORTABLE" == 0 ]; then
     fi
     COMMON_FLAGS="$COMMON_FLAGS"
   elif test -n "`echo $TARGET_ARCHITECTURE | grep ^riscv64`"; then
+    # Build for the full ISA reported by the running CPU so that the RISC-V
+    # Vector (RVV 1.0) and Zbc/Zvbc carryless-multiply optimizations
+    # (util/crc32c_riscv.cc, util/riscv_simd.h, bloom/SST RVV paths) are
+    # enabled.  Fall back to a known RV64GCV+Zbc+Zvbc baseline if the ISA
+    # string is unavailable or rejected by the compiler.
     RISC_ISA=$(cat /proc/cpuinfo | grep -E '^isa\s*:' | head -1 | cut --delimiter=: -f 2 | cut -b 2-)
-    if [ -n "${RISCV_ISA}" ]; then
-      COMMON_FLAGS="$COMMON_FLAGS -march=${RISC_ISA}"
+    RISCV_MARCH="rv64gcv_zbc_zvbc"
+    if [ -n "${RISC_ISA}" ] && echo 'int main(){}' | $CXX $PLATFORM_CXXFLAGS \
+        -march=${RISC_ISA} -x c++ - -o /dev/null 2>/dev/null; then
+      RISCV_MARCH="${RISC_ISA}"
     fi
+    COMMON_FLAGS="$COMMON_FLAGS -march=${RISCV_MARCH}"
   elif [ "$TARGET_OS" == "IOS" ]; then
     COMMON_FLAGS="$COMMON_FLAGS"
   else
@@ -700,7 +708,10 @@ else
     if test -n "`echo $TARGET_ARCHITECTURE | grep ^s390x`"; then
       COMMON_FLAGS="$COMMON_FLAGS -march=z196 "
     elif test -n "`echo $TARGET_ARCHITECTURE | grep ^riscv64`"; then
-      COMMON_FLAGS="$COMMON_FLAGS -march=rv64gc"
+      # RVSPOC target is RV64GCV (RVV 1.0).  Keep vector on for portable
+      # builds; the Zbc CRC path self-guards on __riscv_zbc and falls back to
+      # the scalar table if the extension is absent.
+      COMMON_FLAGS="$COMMON_FLAGS -march=rv64gcv"
     elif test "$USE_SSE"; then
       # USE_SSE is DEPRECATED
       # This is a rough approximation of the old USE_SSE behavior

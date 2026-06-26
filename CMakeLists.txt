@@ -1000,6 +1000,7 @@ set(SOURCES
         util/compression_context_cache.cc
         util/concurrent_task_limiter_impl.cc
         util/crc32c.cc
+        util/crc32c_riscv.cc
         util/data_structure.cc
         util/dynamic_bloom.cc
         util/hash.cc
@@ -1034,6 +1035,7 @@ set(SOURCES
         utilities/checkpoint/checkpoint_impl.cc
         utilities/compaction_filters.cc
         utilities/sorted_run_builder/sorted_run_builder.cc
+        utilities/compaction_filters/remove_consumequeue_compactionfilter.cc
         utilities/compaction_filters/remove_emptyvalue_compactionfilter.cc
         utilities/counted_fs.cc
         utilities/debug.cc
