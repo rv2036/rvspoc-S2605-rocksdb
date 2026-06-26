@@ -7,6 +7,7 @@
 
 #include <atomic>
 #include <memory>
+#include <type_traits>
 
 #include "rocksdb/rocksdb_namespace.h"
 
@@ -84,6 +85,36 @@ class RelaxedAtomic {
   }
   T FetchXorRelaxed(T operand) {
     return v_.fetch_xor(operand, std::memory_order_relaxed);
+  }
+  // Atomic unsigned max (relaxed): v_ = max(v_, operand), returns the previous
+  // value. On RISC-V this is a single `amomaxu` instruction, which the compiler
+  // does NOT synthesize from a CAS loop (no std::atomic::fetch_max before
+  // C++26, no __atomic_fetch_max builtin). For non-negative counters/heights,
+  // unsigned max is the intended max. Other architectures use a CAS loop.
+  T FetchMaxRelaxed(T operand) {
+#if defined(__riscv)
+    if constexpr (std::is_integral_v<T> && sizeof(T) == 4) {
+      T old;
+      __asm__ volatile("amomaxu.w %0, %2, (%1)"
+                       : "=r"(old)
+                       : "r"(&v_), "r"(operand)
+                       : "memory");
+      return old;
+    }
+    if constexpr (std::is_integral_v<T> && sizeof(T) == 8) {
+      T old;
+      __asm__ volatile("amomaxu.d %0, %2, (%1)"
+                       : "=r"(old)
+                       : "r"(&v_), "r"(operand)
+                       : "memory");
+      return old;
+    }
+#endif
+    T old = v_.load(std::memory_order_relaxed);
+    while (old < operand &&
+           !v_.compare_exchange_weak(old, operand, std::memory_order_relaxed)) {
+    }
+    return old;
   }
 
  protected:

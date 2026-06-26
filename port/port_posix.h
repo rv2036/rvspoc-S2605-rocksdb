@@ -176,6 +176,10 @@ static inline void AsmVolatilePause() {
   asm volatile("or 27,27,27");
 #elif defined(__loongarch64)
   asm volatile("dbar 0");
+#elif defined(__riscv)
+  // Zihintpause "pause" hint yields the hart in spin-wait loops; encoded as a
+  // fence so it is a no-op (not illegal) on cores lacking the extension.
+  asm volatile(".int 0x0100000f");  // pause (fence w, 0)
 #endif
   // it's okay for other platforms to be no-ops
 }
