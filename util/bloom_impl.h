@@ -21,6 +21,10 @@
 #include <immintrin.h>
 #endif
 
+#if defined(__riscv_vector)
+#include <riscv_vector.h>
+#endif
+
 namespace ROCKSDB_NAMESPACE {
 
 class BloomMath {
@@ -141,6 +145,22 @@ class BloomMath {
 // (3) Re-mix full 64 bit hash, to get maximum number of bit indices per
 // re-mix.
 //
+#if defined(__riscv_vector)
+namespace {
+// Powers of the 32-bit golden ratio modulo 2**32, so that
+// kGoldenPowRVV[n] == 0x9e3779b9 ** n (mod 2**32), for n in [0, 16].
+// Indexed by probe position within a query and by chunk length when
+// advancing the probe hash across RVV chunks.
+constexpr uint32_t kGoldenPowRVV[17] = {
+    0x00000001, 0x9E3779B9, 0xE35E67B1, 0x734297E9,
+    0x35FBE861, 0xDEB7C719, 0x0448B211, 0x3459B749,
+    0xAB25F4C1, 0x52941879, 0x9C95E071, 0xF5AB9AA9,
+    0x2D6BA521, 0x8BEDEDD9, 0x9BFB72D1, 0x3AE1C209,
+    0x7FCA7981,
+};
+}  // namespace
+#endif
+
 class FastLocalBloomImpl {
  public:
   // NOTE: this has only been validated to enough accuracy for producing
@@ -330,6 +350,48 @@ class FastLocalBloomImpl {
       // Need another iteration. 0xab25f4c1 == golden ratio to the 8th power
       h *= 0xab25f4c1;
       rem_probes -= 8;
+    }
+#elif defined(__riscv_vector)
+    // RISC-V Vector extension: VLEN-adaptive variant of the AVX2 scheme
+    // above. Each iteration processes vl = min(VLMAX_e32m1, remaining
+    // probes) probes for whatever VLEN the hardware provides (128/256/512),
+    // never assuming a fixed lane count: the hash advances by exactly
+    // golden_ratio^vl after each chunk. Requires RVV 1.0 (indexed loads).
+    size_t rem = static_cast<size_t>(num_probes);
+    // chunk removed: h is already advanced by g^vl, always use GP[0]
+    for (;;) {
+      size_t vl = __riscv_vsetvl_e32m1(rem);
+      vuint32m1_t mult = __riscv_vle32_v_u32m1(&kGoldenPowRVV[0], vl);
+      // Same effect as repeated multiplication by 0x9e3779b9 thanks to
+      // associativity of multiplication: lane i hashes h * ratio^(chunk+i).
+      vuint32m1_t hash_vec = __riscv_vmul_vv_u32m1(
+          __riscv_vmv_v_x_u32m1(static_cast<uint32_t>(h), vl), mult, vl);
+
+      // Top 4 bits pick one of the sixteen 32-bit words of the 512-bit
+      // cache line; gather them in probing order.
+      vuint32m1_t word_addr = __riscv_vsrl_vx_u32m1(hash_vec, 28, vl);
+      const uint32_t* words =
+          reinterpret_cast<const uint32_t*>(data_at_cache_line);
+      vuint32m1_t value_vec = __riscv_vluxei32_v_u32m1(
+          words, __riscv_vsll_vx_u32m1(word_addr, 2, vl), vl);
+
+      // Bit-within-probed-word address, matching the platform-independent
+      // code's little-endian bit numbering: (h >> 23) & 31.
+      vuint32m1_t bit_addr = __riscv_vand_vx_u32m1(
+          __riscv_vsrl_vx_u32m1(hash_vec, 23, vl), 31, vl);
+      vuint32m1_t probed_bit = __riscv_vand_vx_u32m1(
+          __riscv_vsrl_vv_u32m1(value_vec, bit_addr, vl), 1, vl);
+      vbool32_t missed = __riscv_vmseq_vx_u32m1_b32(probed_bit, 0, vl);
+      if (__riscv_vfirst_m_b32(missed, vl) >= 0) {
+        return false;
+      }
+      if (rem <= vl) {
+        return true;
+      }
+      // Need another iteration; advance by exactly the number of probes
+      // this chunk consumed.
+      h *= kGoldenPowRVV[vl];
+      rem -= vl;
     }
 #else
     for (int i = 0; i < num_probes; ++i, h *= uint32_t{0x9e3779b9}) {
