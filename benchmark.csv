@@ -1,0 +1,871 @@
+date,commit,branch,board,build_flags,config,bench,threads,num,reads,value_size,key_size,seed,run_idx,ops_per_sec,micros_per_op,notes
+2026-08-22,5be9f1ca8,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 -march=rv64gc DEBUG_LEVEL=0 gcc15.2,A,fillrandom,1,20000000,,100,16,20260822,1,88987,11.238,scalar-baseline
+2026-08-22,5be9f1ca8,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 -march=rv64gc DEBUG_LEVEL=0 gcc15.2,A,fillrandom,1,20000000,,100,16,20260822,2,83488,11.978,scalar-baseline
+2026-08-22,5be9f1ca8,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 -march=rv64gc DEBUG_LEVEL=0 gcc15.2,A,fillrandom,1,20000000,,100,16,20260822,3,84079,11.893,scalar-baseline
+2026-08-22,5be9f1ca8,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 -march=rv64gc DEBUG_LEVEL=0 gcc15.2,A,readrandom,1,20000000,2000000,100,16,20260822,1,19051,52.489,scalar-baseline
+2026-08-22,5be9f1ca8,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 -march=rv64gc DEBUG_LEVEL=0 gcc15.2,A,readrandom,1,20000000,2000000,100,16,20260822,2,25685,38.932,scalar-baseline
+2026-08-22,5be9f1ca8,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 -march=rv64gc DEBUG_LEVEL=0 gcc15.2,A,readrandom,1,20000000,2000000,100,16,20260822,3,25593,39.072,scalar-baseline
+2026-08-22,5be9f1ca8,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 -march=rv64gc DEBUG_LEVEL=0 gcc15.2,A,readrandom,1,20000000,2000000,100,16,20260822,4,25153,39.755,scalar-baseline
+2026-08-22,5be9f1ca8,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 -march=rv64gc DEBUG_LEVEL=0 gcc15.2,A,readrandom,1,20000000,2000000,100,16,20260822,5,25114,39.818,scalar-baseline
+2026-08-22,5be9f1ca8,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 -march=rv64gc DEBUG_LEVEL=0 gcc15.2,A,readrandom,8,20000000,2000000,100,16,20260822,1,173744,45.696,scalar-baseline
+2026-08-22,5be9f1ca8,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 -march=rv64gc DEBUG_LEVEL=0 gcc15.2,A,readrandom,8,20000000,2000000,100,16,20260822,2,173630,45.839,scalar-baseline
+2026-08-22,5be9f1ca8,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 -march=rv64gc DEBUG_LEVEL=0 gcc15.2,A,readrandom,8,20000000,2000000,100,16,20260822,3,173317,45.847,scalar-baseline
+2026-08-22,5be9f1ca8,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 -march=rv64gc DEBUG_LEVEL=0 gcc15.2,A,readrandom,8,20000000,2000000,100,16,20260822,4,174540,45.670,scalar-baseline
+2026-08-22,5be9f1ca8,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 -march=rv64gc DEBUG_LEVEL=0 gcc15.2,A,readrandom,8,20000000,2000000,100,16,20260822,5,173346,45.927,scalar-baseline
+2026-08-22,5be9f1ca8,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 -march=rv64gc DEBUG_LEVEL=0 gcc15.2,A,seekrandom,1,20000000,500000,100,16,20260822,1,14137,70.732,scalar-baseline
+2026-08-22,5be9f1ca8,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 -march=rv64gc DEBUG_LEVEL=0 gcc15.2,A,seekrandom,1,20000000,500000,100,16,20260822,2,13950,71.684,scalar-baseline
+2026-08-22,5be9f1ca8,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 -march=rv64gc DEBUG_LEVEL=0 gcc15.2,A,seekrandom,1,20000000,500000,100,16,20260822,3,14300,69.928,scalar-baseline
+2026-08-22,5be9f1ca8,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 -march=rv64gc DEBUG_LEVEL=0 gcc15.2,A,seekrandom,1,20000000,500000,100,16,20260822,4,14036,71.242,scalar-baseline
+2026-08-22,5be9f1ca8,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 -march=rv64gc DEBUG_LEVEL=0 gcc15.2,A,seekrandom,1,20000000,500000,100,16,20260822,5,13927,71.799,scalar-baseline
+2026-08-22,5be9f1ca8,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 -march=rv64gc DEBUG_LEVEL=0 gcc15.2,A,seekrandom,8,20000000,500000,100,16,20260822,1,96161,82.281,scalar-baseline
+2026-08-22,5be9f1ca8,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 -march=rv64gc DEBUG_LEVEL=0 gcc15.2,A,seekrandom,8,20000000,500000,100,16,20260822,2,97921,80.918,scalar-baseline
+2026-08-22,5be9f1ca8,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 -march=rv64gc DEBUG_LEVEL=0 gcc15.2,A,seekrandom,8,20000000,500000,100,16,20260822,3,96816,82.072,scalar-baseline
+2026-08-22,5be9f1ca8,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 -march=rv64gc DEBUG_LEVEL=0 gcc15.2,A,seekrandom,8,20000000,500000,100,16,20260822,4,98097,81.170,scalar-baseline
+2026-08-22,5be9f1ca8,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 -march=rv64gc DEBUG_LEVEL=0 gcc15.2,A,seekrandom,8,20000000,500000,100,16,20260822,5,97675,81.520,scalar-baseline
+2026-08-22,5be9f1ca8,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 -march=rv64gc DEBUG_LEVEL=0 gcc15.2,B,fillrandom,1,20000000,,100,16,20260822,1,84932,11.774,scalar-baseline
+2026-08-22,5be9f1ca8,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 -march=rv64gc DEBUG_LEVEL=0 gcc15.2,B,fillrandom,1,20000000,,100,16,20260822,2,84358,11.854,scalar-baseline
+2026-08-22,5be9f1ca8,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 -march=rv64gc DEBUG_LEVEL=0 gcc15.2,B,fillrandom,1,20000000,,100,16,20260822,3,88812,11.260,scalar-baseline
+2026-08-22,5be9f1ca8,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 -march=rv64gc DEBUG_LEVEL=0 gcc15.2,B,readrandom,1,20000000,2000000,100,16,20260822,1,46639,21.441,scalar-baseline
+2026-08-22,5be9f1ca8,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 -march=rv64gc DEBUG_LEVEL=0 gcc15.2,B,readrandom,1,20000000,2000000,100,16,20260822,2,66490,15.040,scalar-baseline
+2026-08-22,5be9f1ca8,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 -march=rv64gc DEBUG_LEVEL=0 gcc15.2,B,readrandom,1,20000000,2000000,100,16,20260822,3,66397,15.061,scalar-baseline
+2026-08-22,5be9f1ca8,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 -march=rv64gc DEBUG_LEVEL=0 gcc15.2,B,readrandom,1,20000000,2000000,100,16,20260822,4,66017,15.148,scalar-baseline
+2026-08-22,5be9f1ca8,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 -march=rv64gc DEBUG_LEVEL=0 gcc15.2,B,readrandom,1,20000000,2000000,100,16,20260822,5,65927,15.168,scalar-baseline
+2026-08-22,5be9f1ca8,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 -march=rv64gc DEBUG_LEVEL=0 gcc15.2,B,readrandom,8,20000000,2000000,100,16,20260822,1,478274,12.369,scalar-baseline
+2026-08-22,5be9f1ca8,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 -march=rv64gc DEBUG_LEVEL=0 gcc15.2,B,readrandom,8,20000000,2000000,100,16,20260822,2,469141,12.697,scalar-baseline
+2026-08-22,5be9f1ca8,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 -march=rv64gc DEBUG_LEVEL=0 gcc15.2,B,readrandom,8,20000000,2000000,100,16,20260822,3,465545,12.632,scalar-baseline
+2026-08-22,5be9f1ca8,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 -march=rv64gc DEBUG_LEVEL=0 gcc15.2,B,readrandom,8,20000000,2000000,100,16,20260822,4,468588,12.613,scalar-baseline
+2026-08-22,5be9f1ca8,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 -march=rv64gc DEBUG_LEVEL=0 gcc15.2,B,readrandom,8,20000000,2000000,100,16,20260822,5,475463,12.625,scalar-baseline
+2026-08-22,5be9f1ca8,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 -march=rv64gc DEBUG_LEVEL=0 gcc15.2,B,seekrandom,1,20000000,500000,100,16,20260822,1,20696,48.318,scalar-baseline
+2026-08-22,5be9f1ca8,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 -march=rv64gc DEBUG_LEVEL=0 gcc15.2,B,seekrandom,1,20000000,500000,100,16,20260822,2,21476,46.563,scalar-baseline
+2026-08-22,5be9f1ca8,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 -march=rv64gc DEBUG_LEVEL=0 gcc15.2,B,seekrandom,1,20000000,500000,100,16,20260822,3,21256,47.045,scalar-baseline
+2026-08-22,5be9f1ca8,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 -march=rv64gc DEBUG_LEVEL=0 gcc15.2,B,seekrandom,1,20000000,500000,100,16,20260822,4,20536,48.693,scalar-baseline
+2026-08-22,5be9f1ca8,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 -march=rv64gc DEBUG_LEVEL=0 gcc15.2,B,seekrandom,1,20000000,500000,100,16,20260822,5,21696,46.090,scalar-baseline
+2026-08-22,5be9f1ca8,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 -march=rv64gc DEBUG_LEVEL=0 gcc15.2,B,seekrandom,8,20000000,500000,100,16,20260822,1,169243,47.049,scalar-baseline
+2026-08-22,5be9f1ca8,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 -march=rv64gc DEBUG_LEVEL=0 gcc15.2,B,seekrandom,8,20000000,500000,100,16,20260822,2,168023,47.081,scalar-baseline
+2026-08-22,5be9f1ca8,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 -march=rv64gc DEBUG_LEVEL=0 gcc15.2,B,seekrandom,8,20000000,500000,100,16,20260822,3,169242,47.089,scalar-baseline
+2026-08-22,5be9f1ca8,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 -march=rv64gc DEBUG_LEVEL=0 gcc15.2,B,seekrandom,8,20000000,500000,100,16,20260822,4,169830,46.798,scalar-baseline
+2026-08-22,5be9f1ca8,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 -march=rv64gc DEBUG_LEVEL=0 gcc15.2,B,seekrandom,8,20000000,500000,100,16,20260822,5,169751,46.775,scalar-baseline
+2026-08-23,c96415836+,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 RISCV_RVV=1 -march=rv64gcv (+zvbc TU) DEBUG_LEVEL=0 gcc15.2,A,fillrandom,1,20000000,,100,16,20260822,1,81195,12.316,rvv-full-INVALID(rocketmq-producer-contamination-pid1032923)
+2026-08-23,c96415836+,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 RISCV_RVV=1 -march=rv64gcv (+zvbc TU) DEBUG_LEVEL=0 gcc15.2,A,fillrandom,1,20000000,,100,16,20260822,2,81874,12.214,rvv-full-INVALID(rocketmq-producer-contamination-pid1032923)
+2026-08-23,c96415836+,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 RISCV_RVV=1 -march=rv64gcv (+zvbc TU) DEBUG_LEVEL=0 gcc15.2,A,fillrandom,1,20000000,,100,16,20260822,3,78755,12.698,rvv-full-INVALID(rocketmq-producer-contamination-pid1032923)
+2026-08-23,c96415836+,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 RISCV_RVV=1 -march=rv64gcv (+zvbc TU) DEBUG_LEVEL=0 gcc15.2,A,readrandom,1,20000000,2000000,100,16,20260822,1,18175,55.018,rvv-full-INVALID(rocketmq-producer-contamination-pid1032923)
+2026-08-23,c96415836+,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 RISCV_RVV=1 -march=rv64gcv (+zvbc TU) DEBUG_LEVEL=0 gcc15.2,A,readrandom,1,20000000,2000000,100,16,20260822,2,22099,45.249,rvv-full-INVALID(rocketmq-producer-contamination-pid1032923)
+2026-08-23,c96415836+,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 RISCV_RVV=1 -march=rv64gcv (+zvbc TU) DEBUG_LEVEL=0 gcc15.2,A,readrandom,1,20000000,2000000,100,16,20260822,3,22116,45.214,rvv-full-INVALID(rocketmq-producer-contamination-pid1032923)
+2026-08-23,c96415836+,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 RISCV_RVV=1 -march=rv64gcv (+zvbc TU) DEBUG_LEVEL=0 gcc15.2,A,readrandom,1,20000000,2000000,100,16,20260822,4,22301,44.840,rvv-full-INVALID(rocketmq-producer-contamination-pid1032923)
+2026-08-23,c96415836+,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 RISCV_RVV=1 -march=rv64gcv (+zvbc TU) DEBUG_LEVEL=0 gcc15.2,A,readrandom,1,20000000,2000000,100,16,20260822,5,21983,45.488,rvv-full-INVALID(rocketmq-producer-contamination-pid1032923)
+2026-08-23,c96415836+,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 RISCV_RVV=1 -march=rv64gcv (+zvbc TU) DEBUG_LEVEL=0 gcc15.2,A,readrandom,8,20000000,2000000,100,16,20260822,1,108026,73.212,rvv-full-INVALID(rocketmq-producer-contamination-pid1032923)
+2026-08-23,c96415836+,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 RISCV_RVV=1 -march=rv64gcv (+zvbc TU) DEBUG_LEVEL=0 gcc15.2,A,readrandom,8,20000000,2000000,100,16,20260822,2,102010,77.335,rvv-full-INVALID(rocketmq-producer-contamination-pid1032923)
+2026-08-23,c96415836+,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 RISCV_RVV=1 -march=rv64gcv (+zvbc TU) DEBUG_LEVEL=0 gcc15.2,A,readrandom,8,20000000,2000000,100,16,20260822,3,102836,77.413,rvv-full-INVALID(rocketmq-producer-contamination-pid1032923)
+2026-08-23,c96415836+,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 RISCV_RVV=1 -march=rv64gcv (+zvbc TU) DEBUG_LEVEL=0 gcc15.2,A,readrandom,8,20000000,2000000,100,16,20260822,4,103855,76.736,rvv-full-INVALID(rocketmq-producer-contamination-pid1032923)
+2026-08-23,c96415836+,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 RISCV_RVV=1 -march=rv64gcv (+zvbc TU) DEBUG_LEVEL=0 gcc15.2,A,readrandom,8,20000000,2000000,100,16,20260822,5,102749,76.331,rvv-full-INVALID(rocketmq-producer-contamination-pid1032923)
+2026-08-23,c96415836+,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 RISCV_RVV=1 -march=rv64gcv (+zvbc TU) DEBUG_LEVEL=0 gcc15.2,A,seekrandom,1,20000000,500000,100,16,20260822,1,12665,78.954,rvv-full-INVALID(rocketmq-producer-contamination-pid1032923)
+2026-08-23,c96415836+,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 RISCV_RVV=1 -march=rv64gcv (+zvbc TU) DEBUG_LEVEL=0 gcc15.2,A,seekrandom,1,20000000,500000,100,16,20260822,2,12659,78.990,rvv-full-INVALID(rocketmq-producer-contamination-pid1032923)
+2026-08-23,c96415836+,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 RISCV_RVV=1 -march=rv64gcv (+zvbc TU) DEBUG_LEVEL=0 gcc15.2,A,seekrandom,1,20000000,500000,100,16,20260822,3,12831,77.934,rvv-full-INVALID(rocketmq-producer-contamination-pid1032923)
+2026-08-23,c96415836+,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 RISCV_RVV=1 -march=rv64gcv (+zvbc TU) DEBUG_LEVEL=0 gcc15.2,A,seekrandom,1,20000000,500000,100,16,20260822,4,12732,78.541,rvv-full-INVALID(rocketmq-producer-contamination-pid1032923)
+2026-08-23,c96415836+,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 RISCV_RVV=1 -march=rv64gcv (+zvbc TU) DEBUG_LEVEL=0 gcc15.2,A,seekrandom,1,20000000,500000,100,16,20260822,5,12688,78.813,rvv-full-INVALID(rocketmq-producer-contamination-pid1032923)
+2026-08-23,c96415836+,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 RISCV_RVV=1 -march=rv64gcv (+zvbc TU) DEBUG_LEVEL=0 gcc15.2,A,seekrandom,8,20000000,500000,100,16,20260822,1,61024,130.035,rvv-full-INVALID(rocketmq-producer-contamination-pid1032923)
+2026-08-23,c96415836+,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 RISCV_RVV=1 -march=rv64gcv (+zvbc TU) DEBUG_LEVEL=0 gcc15.2,A,seekrandom,8,20000000,500000,100,16,20260822,2,60012,131.527,rvv-full-INVALID(rocketmq-producer-contamination-pid1032923)
+2026-08-23,c96415836+,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 RISCV_RVV=1 -march=rv64gcv (+zvbc TU) DEBUG_LEVEL=0 gcc15.2,A,seekrandom,8,20000000,500000,100,16,20260822,3,60046,132.096,rvv-full-INVALID(rocketmq-producer-contamination-pid1032923)
+2026-08-23,c96415836+,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 RISCV_RVV=1 -march=rv64gcv (+zvbc TU) DEBUG_LEVEL=0 gcc15.2,A,seekrandom,8,20000000,500000,100,16,20260822,4,59961,131.532,rvv-full-INVALID(rocketmq-producer-contamination-pid1032923)
+2026-08-23,c96415836+,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 RISCV_RVV=1 -march=rv64gcv (+zvbc TU) DEBUG_LEVEL=0 gcc15.2,A,seekrandom,8,20000000,500000,100,16,20260822,5,60258,131.547,rvv-full-INVALID(rocketmq-producer-contamination-pid1032923)
+2026-08-23,c96415836+,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 RISCV_RVV=1 -march=rv64gcv (+zvbc TU) DEBUG_LEVEL=0 gcc15.2,B,fillrandom,1,20000000,,100,16,20260822,1,79632,12.558,rvv-full-INVALID(rocketmq-producer-contamination-pid1032923)
+2026-08-23,c96415836+,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 RISCV_RVV=1 -march=rv64gcv (+zvbc TU) DEBUG_LEVEL=0 gcc15.2,B,fillrandom,1,20000000,,100,16,20260822,2,79307,12.609,rvv-full-INVALID(rocketmq-producer-contamination-pid1032923)
+2026-08-23,c96415836+,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 RISCV_RVV=1 -march=rv64gcv (+zvbc TU) DEBUG_LEVEL=0 gcc15.2,B,fillrandom,1,20000000,,100,16,20260822,3,77648,12.879,rvv-full-INVALID(rocketmq-producer-contamination-pid1032923)
+2026-08-23,c96415836+,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 RISCV_RVV=1 -march=rv64gcv (+zvbc TU) DEBUG_LEVEL=0 gcc15.2,B,readrandom,1,20000000,2000000,100,16,20260822,1,57820,17.295,rvv-full-INVALID(rocketmq-producer-contamination-pid1032923)
+2026-08-23,c96415836+,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 RISCV_RVV=1 -march=rv64gcv (+zvbc TU) DEBUG_LEVEL=0 gcc15.2,B,readrandom,1,20000000,2000000,100,16,20260822,2,65070,15.368,rvv-full-INVALID(rocketmq-producer-contamination-pid1032923)
+2026-08-23,c96415836+,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 RISCV_RVV=1 -march=rv64gcv (+zvbc TU) DEBUG_LEVEL=0 gcc15.2,B,readrandom,1,20000000,2000000,100,16,20260822,3,65074,15.367,rvv-full-INVALID(rocketmq-producer-contamination-pid1032923)
+2026-08-23,c96415836+,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 RISCV_RVV=1 -march=rv64gcv (+zvbc TU) DEBUG_LEVEL=0 gcc15.2,B,readrandom,1,20000000,2000000,100,16,20260822,4,65445,15.280,rvv-full-INVALID(rocketmq-producer-contamination-pid1032923)
+2026-08-23,c96415836+,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 RISCV_RVV=1 -march=rv64gcv (+zvbc TU) DEBUG_LEVEL=0 gcc15.2,B,readrandom,1,20000000,2000000,100,16,20260822,5,65147,15.350,rvv-full-INVALID(rocketmq-producer-contamination-pid1032923)
+2026-08-23,c96415836+,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 RISCV_RVV=1 -march=rv64gcv (+zvbc TU) DEBUG_LEVEL=0 gcc15.2,B,readrandom,8,20000000,2000000,100,16,20260822,1,350506,18.049,rvv-full-INVALID(rocketmq-producer-contamination-pid1032923)
+2026-08-23,c96415836+,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 RISCV_RVV=1 -march=rv64gcv (+zvbc TU) DEBUG_LEVEL=0 gcc15.2,B,readrandom,8,20000000,2000000,100,16,20260822,2,342678,18.323,rvv-full-INVALID(rocketmq-producer-contamination-pid1032923)
+2026-08-23,c96415836+,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 RISCV_RVV=1 -march=rv64gcv (+zvbc TU) DEBUG_LEVEL=0 gcc15.2,B,readrandom,8,20000000,2000000,100,16,20260822,3,348842,18.364,rvv-full-INVALID(rocketmq-producer-contamination-pid1032923)
+2026-08-23,c96415836+,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 RISCV_RVV=1 -march=rv64gcv (+zvbc TU) DEBUG_LEVEL=0 gcc15.2,B,readrandom,8,20000000,2000000,100,16,20260822,4,349859,18.034,rvv-full-INVALID(rocketmq-producer-contamination-pid1032923)
+2026-08-23,c96415836+,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 RISCV_RVV=1 -march=rv64gcv (+zvbc TU) DEBUG_LEVEL=0 gcc15.2,B,readrandom,8,20000000,2000000,100,16,20260822,5,347436,18.186,rvv-full-INVALID(rocketmq-producer-contamination-pid1032923)
+2026-08-23,c96415836+,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 RISCV_RVV=1 -march=rv64gcv (+zvbc TU) DEBUG_LEVEL=0 gcc15.2,B,seekrandom,1,20000000,500000,100,16,20260822,1,21448,46.622,rvv-full-INVALID(rocketmq-producer-contamination-pid1032923)
+2026-08-23,c96415836+,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 RISCV_RVV=1 -march=rv64gcv (+zvbc TU) DEBUG_LEVEL=0 gcc15.2,B,seekrandom,1,20000000,500000,100,16,20260822,2,21584,46.329,rvv-full-INVALID(rocketmq-producer-contamination-pid1032923)
+2026-08-23,c96415836+,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 RISCV_RVV=1 -march=rv64gcv (+zvbc TU) DEBUG_LEVEL=0 gcc15.2,B,seekrandom,1,20000000,500000,100,16,20260822,3,20936,47.764,rvv-full-INVALID(rocketmq-producer-contamination-pid1032923)
+2026-08-23,c96415836+,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 RISCV_RVV=1 -march=rv64gcv (+zvbc TU) DEBUG_LEVEL=0 gcc15.2,B,seekrandom,1,20000000,500000,100,16,20260822,4,21106,47.380,rvv-full-INVALID(rocketmq-producer-contamination-pid1032923)
+2026-08-23,c96415836+,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 RISCV_RVV=1 -march=rv64gcv (+zvbc TU) DEBUG_LEVEL=0 gcc15.2,B,seekrandom,1,20000000,500000,100,16,20260822,5,21288,46.973,rvv-full-INVALID(rocketmq-producer-contamination-pid1032923)
+2026-08-23,c96415836+,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 RISCV_RVV=1 -march=rv64gcv (+zvbc TU) DEBUG_LEVEL=0 gcc15.2,B,seekrandom,8,20000000,500000,100,16,20260822,1,114410,68.647,rvv-full-INVALID(rocketmq-producer-contamination-pid1032923)
+2026-08-23,c96415836+,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 RISCV_RVV=1 -march=rv64gcv (+zvbc TU) DEBUG_LEVEL=0 gcc15.2,B,seekrandom,8,20000000,500000,100,16,20260822,2,113202,69.636,rvv-full-INVALID(rocketmq-producer-contamination-pid1032923)
+2026-08-23,c96415836+,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 RISCV_RVV=1 -march=rv64gcv (+zvbc TU) DEBUG_LEVEL=0 gcc15.2,B,seekrandom,8,20000000,500000,100,16,20260822,3,112316,69.721,rvv-full-INVALID(rocketmq-producer-contamination-pid1032923)
+2026-08-23,c96415836+,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 RISCV_RVV=1 -march=rv64gcv (+zvbc TU) DEBUG_LEVEL=0 gcc15.2,B,seekrandom,8,20000000,500000,100,16,20260822,4,114203,68.854,rvv-full-INVALID(rocketmq-producer-contamination-pid1032923)
+2026-08-23,c96415836+,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 RISCV_RVV=1 -march=rv64gcv (+zvbc TU) DEBUG_LEVEL=0 gcc15.2,B,seekrandom,8,20000000,500000,100,16,20260822,5,114520,68.644,rvv-full-INVALID(rocketmq-producer-contamination-pid1032923)
+2026-08-23,c96415836+,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 rv64gc + zvbc CRC TU DEBUG_LEVEL=0 gcc15.2,A,fillrandom,1,20000000,,100,16,20260822,1,81163,12.321,crc-only-INVALID(rocketmq-producer-contamination-pid1032923)
+2026-08-23,c96415836+,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 rv64gc + zvbc CRC TU DEBUG_LEVEL=0 gcc15.2,A,fillrandom,1,20000000,,100,16,20260822,2,78443,12.748,crc-only-INVALID(rocketmq-producer-contamination-pid1032923)
+2026-08-23,c96415836+,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 rv64gc + zvbc CRC TU DEBUG_LEVEL=0 gcc15.2,A,fillrandom,1,20000000,,100,16,20260822,3,82307,12.150,crc-only-INVALID(rocketmq-producer-contamination-pid1032923)
+2026-08-23,c96415836+,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 rv64gc + zvbc CRC TU DEBUG_LEVEL=0 gcc15.2,A,readrandom,1,20000000,2000000,100,16,20260822,1,17637,56.697,crc-only-INVALID(rocketmq-producer-contamination-pid1032923)
+2026-08-23,c96415836+,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 rv64gc + zvbc CRC TU DEBUG_LEVEL=0 gcc15.2,A,readrandom,1,20000000,2000000,100,16,20260822,2,21182,47.210,crc-only-INVALID(rocketmq-producer-contamination-pid1032923)
+2026-08-23,c96415836+,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 rv64gc + zvbc CRC TU DEBUG_LEVEL=0 gcc15.2,A,readrandom,1,20000000,2000000,100,16,20260822,3,21267,47.020,crc-only-INVALID(rocketmq-producer-contamination-pid1032923)
+2026-08-23,c96415836+,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 rv64gc + zvbc CRC TU DEBUG_LEVEL=0 gcc15.2,A,readrandom,1,20000000,2000000,100,16,20260822,4,21245,47.068,crc-only-INVALID(rocketmq-producer-contamination-pid1032923)
+2026-08-23,c96415836+,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 rv64gc + zvbc CRC TU DEBUG_LEVEL=0 gcc15.2,A,readrandom,1,20000000,2000000,100,16,20260822,5,21391,46.747,crc-only-INVALID(rocketmq-producer-contamination-pid1032923)
+2026-08-23,c96415836+,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 rv64gc + zvbc CRC TU DEBUG_LEVEL=0 gcc15.2,A,readrandom,8,20000000,2000000,100,16,20260822,1,100493,78.569,crc-only-INVALID(rocketmq-producer-contamination-pid1032923)
+2026-08-23,c96415836+,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 rv64gc + zvbc CRC TU DEBUG_LEVEL=0 gcc15.2,A,readrandom,8,20000000,2000000,100,16,20260822,2,99663,79.590,crc-only-INVALID(rocketmq-producer-contamination-pid1032923)
+2026-08-23,c96415836+,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 rv64gc + zvbc CRC TU DEBUG_LEVEL=0 gcc15.2,A,readrandom,8,20000000,2000000,100,16,20260822,3,98782,79.920,crc-only-INVALID(rocketmq-producer-contamination-pid1032923)
+2026-08-23,c96415836+,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 rv64gc + zvbc CRC TU DEBUG_LEVEL=0 gcc15.2,A,readrandom,8,20000000,2000000,100,16,20260822,4,100809,78.029,crc-only-INVALID(rocketmq-producer-contamination-pid1032923)
+2026-08-23,c96415836+,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 rv64gc + zvbc CRC TU DEBUG_LEVEL=0 gcc15.2,A,readrandom,8,20000000,2000000,100,16,20260822,5,101457,78.169,crc-only-INVALID(rocketmq-producer-contamination-pid1032923)
+2026-08-23,c96415836+,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 rv64gc + zvbc CRC TU DEBUG_LEVEL=0 gcc15.2,A,seekrandom,1,20000000,500000,100,16,20260822,1,12432,80.435,crc-only-INVALID(rocketmq-producer-contamination-pid1032923)
+2026-08-23,c96415836+,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 rv64gc + zvbc CRC TU DEBUG_LEVEL=0 gcc15.2,A,seekrandom,1,20000000,500000,100,16,20260822,2,12459,80.261,crc-only-INVALID(rocketmq-producer-contamination-pid1032923)
+2026-08-23,c96415836+,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 rv64gc + zvbc CRC TU DEBUG_LEVEL=0 gcc15.2,A,seekrandom,1,20000000,500000,100,16,20260822,3,12462,80.239,crc-only-INVALID(rocketmq-producer-contamination-pid1032923)
+2026-08-23,c96415836+,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 rv64gc + zvbc CRC TU DEBUG_LEVEL=0 gcc15.2,A,seekrandom,1,20000000,500000,100,16,20260822,4,12381,80.764,crc-only-INVALID(rocketmq-producer-contamination-pid1032923)
+2026-08-23,c96415836+,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 rv64gc + zvbc CRC TU DEBUG_LEVEL=0 gcc15.2,A,seekrandom,1,20000000,500000,100,16,20260822,5,12395,80.674,crc-only-INVALID(rocketmq-producer-contamination-pid1032923)
+2026-08-23,c96415836+,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 rv64gc + zvbc CRC TU DEBUG_LEVEL=0 gcc15.2,A,seekrandom,8,20000000,500000,100,16,20260822,1,59521,132.460,crc-only-INVALID(rocketmq-producer-contamination-pid1032923)
+2026-08-23,c96415836+,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 rv64gc + zvbc CRC TU DEBUG_LEVEL=0 gcc15.2,A,seekrandom,8,20000000,500000,100,16,20260822,2,59820,133.081,crc-only-INVALID(rocketmq-producer-contamination-pid1032923)
+2026-08-23,c96415836+,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 rv64gc + zvbc CRC TU DEBUG_LEVEL=0 gcc15.2,A,seekrandom,8,20000000,500000,100,16,20260822,3,59369,133.171,crc-only-INVALID(rocketmq-producer-contamination-pid1032923)
+2026-08-23,c96415836+,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 rv64gc + zvbc CRC TU DEBUG_LEVEL=0 gcc15.2,A,seekrandom,8,20000000,500000,100,16,20260822,4,59886,132.417,crc-only-INVALID(rocketmq-producer-contamination-pid1032923)
+2026-08-23,c96415836+,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 rv64gc + zvbc CRC TU DEBUG_LEVEL=0 gcc15.2,A,seekrandom,8,20000000,500000,100,16,20260822,5,59391,132.824,crc-only-INVALID(rocketmq-producer-contamination-pid1032923)
+2026-08-23,c96415836+,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 rv64gc + zvbc CRC TU DEBUG_LEVEL=0 gcc15.2,B,fillrandom,1,20000000,,100,16,20260822,1,83452,11.983,crc-only-INVALID(rocketmq-producer-contamination-pid1032923)
+2026-08-23,c96415836+,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 rv64gc + zvbc CRC TU DEBUG_LEVEL=0 gcc15.2,B,fillrandom,1,20000000,,100,16,20260822,2,80804,12.376,crc-only-INVALID(rocketmq-producer-contamination-pid1032923)
+2026-08-23,c96415836+,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 rv64gc + zvbc CRC TU DEBUG_LEVEL=0 gcc15.2,B,fillrandom,1,20000000,,100,16,20260822,3,80556,12.414,crc-only-INVALID(rocketmq-producer-contamination-pid1032923)
+2026-08-23,c96415836+,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 rv64gc + zvbc CRC TU DEBUG_LEVEL=0 gcc15.2,B,readrandom,1,20000000,2000000,100,16,20260822,1,38426,26.023,crc-only-INVALID(rocketmq-producer-contamination-pid1032923)
+2026-08-23,c96415836+,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 rv64gc + zvbc CRC TU DEBUG_LEVEL=0 gcc15.2,B,readrandom,1,20000000,2000000,100,16,20260822,2,62059,16.114,crc-only-INVALID(rocketmq-producer-contamination-pid1032923)
+2026-08-23,c96415836+,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 rv64gc + zvbc CRC TU DEBUG_LEVEL=0 gcc15.2,B,readrandom,1,20000000,2000000,100,16,20260822,3,62600,15.974,crc-only-INVALID(rocketmq-producer-contamination-pid1032923)
+2026-08-23,c96415836+,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 rv64gc + zvbc CRC TU DEBUG_LEVEL=0 gcc15.2,B,readrandom,1,20000000,2000000,100,16,20260822,4,62018,16.124,crc-only-INVALID(rocketmq-producer-contamination-pid1032923)
+2026-08-23,c96415836+,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 rv64gc + zvbc CRC TU DEBUG_LEVEL=0 gcc15.2,B,readrandom,1,20000000,2000000,100,16,20260822,5,62565,15.983,crc-only-INVALID(rocketmq-producer-contamination-pid1032923)
+2026-08-23,c96415836+,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 rv64gc + zvbc CRC TU DEBUG_LEVEL=0 gcc15.2,B,readrandom,8,20000000,2000000,100,16,20260822,1,337520,18.983,crc-only-INVALID(rocketmq-producer-contamination-pid1032923)
+2026-08-23,c96415836+,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 rv64gc + zvbc CRC TU DEBUG_LEVEL=0 gcc15.2,B,readrandom,8,20000000,2000000,100,16,20260822,2,332012,19.071,crc-only-INVALID(rocketmq-producer-contamination-pid1032923)
+2026-08-23,c96415836+,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 rv64gc + zvbc CRC TU DEBUG_LEVEL=0 gcc15.2,B,readrandom,8,20000000,2000000,100,16,20260822,3,334215,18.919,crc-only-INVALID(rocketmq-producer-contamination-pid1032923)
+2026-08-23,c96415836+,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 rv64gc + zvbc CRC TU DEBUG_LEVEL=0 gcc15.2,B,readrandom,8,20000000,2000000,100,16,20260822,4,332628,19.023,crc-only-INVALID(rocketmq-producer-contamination-pid1032923)
+2026-08-23,c96415836+,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 rv64gc + zvbc CRC TU DEBUG_LEVEL=0 gcc15.2,B,readrandom,8,20000000,2000000,100,16,20260822,5,338523,18.922,crc-only-INVALID(rocketmq-producer-contamination-pid1032923)
+2026-08-23,c96415836+,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 rv64gc + zvbc CRC TU DEBUG_LEVEL=0 gcc15.2,B,seekrandom,1,20000000,500000,100,16,20260822,1,20248,49.386,crc-only-INVALID(rocketmq-producer-contamination-pid1032923)
+2026-08-23,c96415836+,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 rv64gc + zvbc CRC TU DEBUG_LEVEL=0 gcc15.2,B,seekrandom,1,20000000,500000,100,16,20260822,2,20121,49.699,crc-only-INVALID(rocketmq-producer-contamination-pid1032923)
+2026-08-23,c96415836+,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 rv64gc + zvbc CRC TU DEBUG_LEVEL=0 gcc15.2,B,seekrandom,1,20000000,500000,100,16,20260822,3,20531,48.705,crc-only-INVALID(rocketmq-producer-contamination-pid1032923)
+2026-08-23,c96415836+,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 rv64gc + zvbc CRC TU DEBUG_LEVEL=0 gcc15.2,B,seekrandom,1,20000000,500000,100,16,20260822,4,20138,49.655,crc-only-INVALID(rocketmq-producer-contamination-pid1032923)
+2026-08-23,c96415836+,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 rv64gc + zvbc CRC TU DEBUG_LEVEL=0 gcc15.2,B,seekrandom,1,20000000,500000,100,16,20260822,5,20645,48.437,crc-only-INVALID(rocketmq-producer-contamination-pid1032923)
+2026-08-23,c96415836+,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 rv64gc + zvbc CRC TU DEBUG_LEVEL=0 gcc15.2,B,seekrandom,8,20000000,500000,100,16,20260822,1,110721,70.713,crc-only-INVALID(rocketmq-producer-contamination-pid1032923)
+2026-08-23,c96415836+,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 rv64gc + zvbc CRC TU DEBUG_LEVEL=0 gcc15.2,B,seekrandom,8,20000000,500000,100,16,20260822,2,109675,71.754,crc-only-INVALID(rocketmq-producer-contamination-pid1032923)
+2026-08-23,c96415836+,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 rv64gc + zvbc CRC TU DEBUG_LEVEL=0 gcc15.2,B,seekrandom,8,20000000,500000,100,16,20260822,3,110326,71.608,crc-only-INVALID(rocketmq-producer-contamination-pid1032923)
+2026-08-23,c96415836+,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 rv64gc + zvbc CRC TU DEBUG_LEVEL=0 gcc15.2,B,seekrandom,8,20000000,500000,100,16,20260822,4,111093,71.333,crc-only-INVALID(rocketmq-producer-contamination-pid1032923)
+2026-08-23,c96415836+,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 rv64gc + zvbc CRC TU DEBUG_LEVEL=0 gcc15.2,B,seekrandom,8,20000000,500000,100,16,20260822,5,109265,71.923,crc-only-INVALID(rocketmq-producer-contamination-pid1032923)
+2026-08-23,c96415836+,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 rv64gc + zvbc CRC TU DEBUG_LEVEL=0 gcc15.2,A,fillrandom,1,20000000,,100,16,20260822,1,86728,11.530,crc-only-clean
+2026-08-23,c96415836+,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 rv64gc + zvbc CRC TU DEBUG_LEVEL=0 gcc15.2,A,fillrandom,1,20000000,,100,16,20260822,2,87376,11.445,crc-only-clean
+2026-08-23,c96415836+,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 rv64gc + zvbc CRC TU DEBUG_LEVEL=0 gcc15.2,A,fillrandom,1,20000000,,100,16,20260822,3,86335,11.583,crc-only-clean
+2026-08-23,c96415836+,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 rv64gc + zvbc CRC TU DEBUG_LEVEL=0 gcc15.2,A,readrandom,1,20000000,2000000,100,16,20260822,1,19264,51.909,crc-only-clean
+2026-08-23,c96415836+,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 rv64gc + zvbc CRC TU DEBUG_LEVEL=0 gcc15.2,A,readrandom,1,20000000,2000000,100,16,20260822,2,25893,38.619,crc-only-clean
+2026-08-23,c96415836+,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 rv64gc + zvbc CRC TU DEBUG_LEVEL=0 gcc15.2,A,readrandom,1,20000000,2000000,100,16,20260822,3,25552,39.135,crc-only-clean
+2026-08-23,c96415836+,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 rv64gc + zvbc CRC TU DEBUG_LEVEL=0 gcc15.2,A,readrandom,1,20000000,2000000,100,16,20260822,4,25003,39.995,crc-only-clean
+2026-08-23,c96415836+,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 rv64gc + zvbc CRC TU DEBUG_LEVEL=0 gcc15.2,A,readrandom,1,20000000,2000000,100,16,20260822,5,25957,38.525,crc-only-clean
+2026-08-23,c96415836+,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 rv64gc + zvbc CRC TU DEBUG_LEVEL=0 gcc15.2,A,readrandom,8,20000000,2000000,100,16,20260822,1,176610,44.970,crc-only-clean
+2026-08-23,c96415836+,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 rv64gc + zvbc CRC TU DEBUG_LEVEL=0 gcc15.2,A,readrandom,8,20000000,2000000,100,16,20260822,2,176092,45.097,crc-only-clean
+2026-08-23,c96415836+,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 rv64gc + zvbc CRC TU DEBUG_LEVEL=0 gcc15.2,A,readrandom,8,20000000,2000000,100,16,20260822,3,175515,45.248,crc-only-clean
+2026-08-23,c96415836+,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 rv64gc + zvbc CRC TU DEBUG_LEVEL=0 gcc15.2,A,readrandom,8,20000000,2000000,100,16,20260822,4,174000,45.585,crc-only-clean
+2026-08-23,c96415836+,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 rv64gc + zvbc CRC TU DEBUG_LEVEL=0 gcc15.2,A,readrandom,8,20000000,2000000,100,16,20260822,5,174669,45.268,crc-only-clean
+2026-08-23,c96415836+,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 rv64gc + zvbc CRC TU DEBUG_LEVEL=0 gcc15.2,A,seekrandom,1,20000000,500000,100,16,20260822,1,13900,71.939,crc-only-clean
+2026-08-23,c96415836+,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 rv64gc + zvbc CRC TU DEBUG_LEVEL=0 gcc15.2,A,seekrandom,1,20000000,500000,100,16,20260822,2,14001,71.419,crc-only-clean
+2026-08-23,c96415836+,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 rv64gc + zvbc CRC TU DEBUG_LEVEL=0 gcc15.2,A,seekrandom,1,20000000,500000,100,16,20260822,3,13705,72.962,crc-only-clean
+2026-08-23,c96415836+,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 rv64gc + zvbc CRC TU DEBUG_LEVEL=0 gcc15.2,A,seekrandom,1,20000000,500000,100,16,20260822,4,13834,72.284,crc-only-clean
+2026-08-23,c96415836+,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 rv64gc + zvbc CRC TU DEBUG_LEVEL=0 gcc15.2,A,seekrandom,1,20000000,500000,100,16,20260822,5,13773,72.602,crc-only-clean
+2026-08-23,c96415836+,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 rv64gc + zvbc CRC TU DEBUG_LEVEL=0 gcc15.2,A,seekrandom,8,20000000,500000,100,16,20260822,1,98013,81.086,crc-only-clean
+2026-08-23,c96415836+,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 rv64gc + zvbc CRC TU DEBUG_LEVEL=0 gcc15.2,A,seekrandom,8,20000000,500000,100,16,20260822,2,98911,80.259,crc-only-clean
+2026-08-23,c96415836+,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 rv64gc + zvbc CRC TU DEBUG_LEVEL=0 gcc15.2,A,seekrandom,8,20000000,500000,100,16,20260822,3,98028,80.990,crc-only-clean
+2026-08-23,c96415836+,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 rv64gc + zvbc CRC TU DEBUG_LEVEL=0 gcc15.2,A,seekrandom,8,20000000,500000,100,16,20260822,4,98648,80.362,crc-only-clean
+2026-08-23,c96415836+,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 rv64gc + zvbc CRC TU DEBUG_LEVEL=0 gcc15.2,A,seekrandom,8,20000000,500000,100,16,20260822,5,98389,80.900,crc-only-clean
+2026-08-23,c96415836+,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 rv64gc + zvbc CRC TU DEBUG_LEVEL=0 gcc15.2,B,fillrandom,1,20000000,,100,16,20260822,1,86755,11.527,crc-only-clean
+2026-08-23,c96415836+,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 rv64gc + zvbc CRC TU DEBUG_LEVEL=0 gcc15.2,B,fillrandom,1,20000000,,100,16,20260822,2,84131,11.886,crc-only-clean
+2026-08-23,c96415836+,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 rv64gc + zvbc CRC TU DEBUG_LEVEL=0 gcc15.2,B,fillrandom,1,20000000,,100,16,20260822,3,84340,11.857,crc-only-clean
+2026-08-23,c96415836+,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 rv64gc + zvbc CRC TU DEBUG_LEVEL=0 gcc15.2,B,readrandom,1,20000000,2000000,100,16,20260822,1,39384,25.391,crc-only-clean
+2026-08-23,c96415836+,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 rv64gc + zvbc CRC TU DEBUG_LEVEL=0 gcc15.2,B,readrandom,1,20000000,2000000,100,16,20260822,2,65774,15.204,crc-only-clean
+2026-08-23,c96415836+,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 rv64gc + zvbc CRC TU DEBUG_LEVEL=0 gcc15.2,B,readrandom,1,20000000,2000000,100,16,20260822,3,65279,15.319,crc-only-clean
+2026-08-23,c96415836+,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 rv64gc + zvbc CRC TU DEBUG_LEVEL=0 gcc15.2,B,readrandom,1,20000000,2000000,100,16,20260822,4,64670,15.463,crc-only-clean
+2026-08-23,c96415836+,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 rv64gc + zvbc CRC TU DEBUG_LEVEL=0 gcc15.2,B,readrandom,1,20000000,2000000,100,16,20260822,5,67187,14.884,crc-only-clean
+2026-08-23,c96415836+,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 rv64gc + zvbc CRC TU DEBUG_LEVEL=0 gcc15.2,B,readrandom,8,20000000,2000000,100,16,20260822,1,466168,12.567,crc-only-clean
+2026-08-23,c96415836+,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 rv64gc + zvbc CRC TU DEBUG_LEVEL=0 gcc15.2,B,readrandom,8,20000000,2000000,100,16,20260822,2,471557,12.590,crc-only-clean
+2026-08-23,c96415836+,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 rv64gc + zvbc CRC TU DEBUG_LEVEL=0 gcc15.2,B,readrandom,8,20000000,2000000,100,16,20260822,3,466894,12.533,crc-only-clean
+2026-08-23,c96415836+,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 rv64gc + zvbc CRC TU DEBUG_LEVEL=0 gcc15.2,B,readrandom,8,20000000,2000000,100,16,20260822,4,472956,12.476,crc-only-clean
+2026-08-23,c96415836+,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 rv64gc + zvbc CRC TU DEBUG_LEVEL=0 gcc15.2,B,readrandom,8,20000000,2000000,100,16,20260822,5,470892,12.527,crc-only-clean
+2026-08-23,c96415836+,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 rv64gc + zvbc CRC TU DEBUG_LEVEL=0 gcc15.2,B,seekrandom,1,20000000,500000,100,16,20260822,1,21610,46.274,crc-only-clean
+2026-08-23,c96415836+,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 rv64gc + zvbc CRC TU DEBUG_LEVEL=0 gcc15.2,B,seekrandom,1,20000000,500000,100,16,20260822,2,21136,47.312,crc-only-clean
+2026-08-23,c96415836+,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 rv64gc + zvbc CRC TU DEBUG_LEVEL=0 gcc15.2,B,seekrandom,1,20000000,500000,100,16,20260822,3,21029,47.553,crc-only-clean
+2026-08-23,c96415836+,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 rv64gc + zvbc CRC TU DEBUG_LEVEL=0 gcc15.2,B,seekrandom,1,20000000,500000,100,16,20260822,4,21771,45.931,crc-only-clean
+2026-08-23,c96415836+,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 rv64gc + zvbc CRC TU DEBUG_LEVEL=0 gcc15.2,B,seekrandom,1,20000000,500000,100,16,20260822,5,21581,46.336,crc-only-clean
+2026-08-23,c96415836+,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 rv64gc + zvbc CRC TU DEBUG_LEVEL=0 gcc15.2,B,seekrandom,8,20000000,500000,100,16,20260822,1,170736,46.521,crc-only-clean
+2026-08-23,c96415836+,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 rv64gc + zvbc CRC TU DEBUG_LEVEL=0 gcc15.2,B,seekrandom,8,20000000,500000,100,16,20260822,2,168437,47.036,crc-only-clean
+2026-08-23,c96415836+,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 rv64gc + zvbc CRC TU DEBUG_LEVEL=0 gcc15.2,B,seekrandom,8,20000000,500000,100,16,20260822,3,172380,46.099,crc-only-clean
+2026-08-23,c96415836+,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 rv64gc + zvbc CRC TU DEBUG_LEVEL=0 gcc15.2,B,seekrandom,8,20000000,500000,100,16,20260822,4,169587,47.075,crc-only-clean
+2026-08-23,c96415836+,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 rv64gc + zvbc CRC TU DEBUG_LEVEL=0 gcc15.2,B,seekrandom,8,20000000,500000,100,16,20260822,5,168879,46.889,crc-only-clean
+2026-08-23,a6e4866ef~,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 RISCV_RVV=1 -march=rv64gcv (+zvbc TU) DEBUG_LEVEL=0 gcc15.2,A,fillrandom,1,20000000,,100,16,20260822,1,87819,11.387,rvv-full-clean
+2026-08-23,a6e4866ef~,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 RISCV_RVV=1 -march=rv64gcv (+zvbc TU) DEBUG_LEVEL=0 gcc15.2,A,fillrandom,1,20000000,,100,16,20260822,2,87417,11.439,rvv-full-clean
+2026-08-23,a6e4866ef~,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 RISCV_RVV=1 -march=rv64gcv (+zvbc TU) DEBUG_LEVEL=0 gcc15.2,A,fillrandom,1,20000000,,100,16,20260822,3,87867,11.381,rvv-full-clean
+2026-08-23,a6e4866ef~,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 RISCV_RVV=1 -march=rv64gcv (+zvbc TU) DEBUG_LEVEL=0 gcc15.2,A,readrandom,1,20000000,2000000,100,16,20260822,1,19924,50.189,rvv-full-clean
+2026-08-23,a6e4866ef~,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 RISCV_RVV=1 -march=rv64gcv (+zvbc TU) DEBUG_LEVEL=0 gcc15.2,A,readrandom,1,20000000,2000000,100,16,20260822,2,25805,38.752,rvv-full-clean
+2026-08-23,a6e4866ef~,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 RISCV_RVV=1 -march=rv64gcv (+zvbc TU) DEBUG_LEVEL=0 gcc15.2,A,readrandom,1,20000000,2000000,100,16,20260822,3,26726,37.416,rvv-full-clean
+2026-08-23,a6e4866ef~,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 RISCV_RVV=1 -march=rv64gcv (+zvbc TU) DEBUG_LEVEL=0 gcc15.2,A,readrandom,1,20000000,2000000,100,16,20260822,4,26665,37.501,rvv-full-clean
+2026-08-23,a6e4866ef~,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 RISCV_RVV=1 -march=rv64gcv (+zvbc TU) DEBUG_LEVEL=0 gcc15.2,A,readrandom,1,20000000,2000000,100,16,20260822,5,26437,37.825,rvv-full-clean
+2026-08-23,a6e4866ef~,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 RISCV_RVV=1 -march=rv64gcv (+zvbc TU) DEBUG_LEVEL=0 gcc15.2,A,readrandom,8,20000000,2000000,100,16,20260822,1,179252,44.085,rvv-full-clean
+2026-08-23,a6e4866ef~,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 RISCV_RVV=1 -march=rv64gcv (+zvbc TU) DEBUG_LEVEL=0 gcc15.2,A,readrandom,8,20000000,2000000,100,16,20260822,2,178626,44.324,rvv-full-clean
+2026-08-23,a6e4866ef~,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 RISCV_RVV=1 -march=rv64gcv (+zvbc TU) DEBUG_LEVEL=0 gcc15.2,A,readrandom,8,20000000,2000000,100,16,20260822,3,181305,43.883,rvv-full-clean
+2026-08-23,a6e4866ef~,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 RISCV_RVV=1 -march=rv64gcv (+zvbc TU) DEBUG_LEVEL=0 gcc15.2,A,readrandom,8,20000000,2000000,100,16,20260822,4,179890,43.966,rvv-full-clean
+2026-08-23,a6e4866ef~,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 RISCV_RVV=1 -march=rv64gcv (+zvbc TU) DEBUG_LEVEL=0 gcc15.2,A,readrandom,8,20000000,2000000,100,16,20260822,5,180333,44.046,rvv-full-clean
+2026-08-23,a6e4866ef~,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 RISCV_RVV=1 -march=rv64gcv (+zvbc TU) DEBUG_LEVEL=0 gcc15.2,A,seekrandom,1,20000000,500000,100,16,20260822,1,14519,68.871,rvv-full-clean
+2026-08-23,a6e4866ef~,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 RISCV_RVV=1 -march=rv64gcv (+zvbc TU) DEBUG_LEVEL=0 gcc15.2,A,seekrandom,1,20000000,500000,100,16,20260822,2,14179,70.524,rvv-full-clean
+2026-08-23,a6e4866ef~,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 RISCV_RVV=1 -march=rv64gcv (+zvbc TU) DEBUG_LEVEL=0 gcc15.2,A,seekrandom,1,20000000,500000,100,16,20260822,3,14379,69.545,rvv-full-clean
+2026-08-23,a6e4866ef~,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 RISCV_RVV=1 -march=rv64gcv (+zvbc TU) DEBUG_LEVEL=0 gcc15.2,A,seekrandom,1,20000000,500000,100,16,20260822,4,14300,69.929,rvv-full-clean
+2026-08-23,a6e4866ef~,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 RISCV_RVV=1 -march=rv64gcv (+zvbc TU) DEBUG_LEVEL=0 gcc15.2,A,seekrandom,1,20000000,500000,100,16,20260822,5,14741,67.836,rvv-full-clean
+2026-08-23,a6e4866ef~,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 RISCV_RVV=1 -march=rv64gcv (+zvbc TU) DEBUG_LEVEL=0 gcc15.2,A,seekrandom,8,20000000,500000,100,16,20260822,1,100799,78.931,rvv-full-clean
+2026-08-23,a6e4866ef~,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 RISCV_RVV=1 -march=rv64gcv (+zvbc TU) DEBUG_LEVEL=0 gcc15.2,A,seekrandom,8,20000000,500000,100,16,20260822,2,101090,78.676,rvv-full-clean
+2026-08-23,a6e4866ef~,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 RISCV_RVV=1 -march=rv64gcv (+zvbc TU) DEBUG_LEVEL=0 gcc15.2,A,seekrandom,8,20000000,500000,100,16,20260822,3,101213,78.405,rvv-full-clean
+2026-08-23,a6e4866ef~,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 RISCV_RVV=1 -march=rv64gcv (+zvbc TU) DEBUG_LEVEL=0 gcc15.2,A,seekrandom,8,20000000,500000,100,16,20260822,4,100934,78.967,rvv-full-clean
+2026-08-23,a6e4866ef~,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 RISCV_RVV=1 -march=rv64gcv (+zvbc TU) DEBUG_LEVEL=0 gcc15.2,A,seekrandom,8,20000000,500000,100,16,20260822,5,100840,78.828,rvv-full-clean
+2026-08-23,a6e4866ef~,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 RISCV_RVV=1 -march=rv64gcv (+zvbc TU) DEBUG_LEVEL=0 gcc15.2,B,fillrandom,1,20000000,,100,16,20260822,1,88181,11.340,rvv-full-clean
+2026-08-23,a6e4866ef~,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 RISCV_RVV=1 -march=rv64gcv (+zvbc TU) DEBUG_LEVEL=0 gcc15.2,B,fillrandom,1,20000000,,100,16,20260822,2,89282,11.200,rvv-full-clean
+2026-08-23,a6e4866ef~,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 RISCV_RVV=1 -march=rv64gcv (+zvbc TU) DEBUG_LEVEL=0 gcc15.2,B,fillrandom,1,20000000,,100,16,20260822,3,85657,11.674,rvv-full-clean
+2026-08-23,a6e4866ef~,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 RISCV_RVV=1 -march=rv64gcv (+zvbc TU) DEBUG_LEVEL=0 gcc15.2,B,readrandom,1,20000000,2000000,100,16,20260822,1,31157,32.095,rvv-full-clean
+2026-08-23,a6e4866ef~,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 RISCV_RVV=1 -march=rv64gcv (+zvbc TU) DEBUG_LEVEL=0 gcc15.2,B,readrandom,1,20000000,2000000,100,16,20260822,2,69938,14.298,rvv-full-clean
+2026-08-23,a6e4866ef~,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 RISCV_RVV=1 -march=rv64gcv (+zvbc TU) DEBUG_LEVEL=0 gcc15.2,B,readrandom,1,20000000,2000000,100,16,20260822,3,69386,14.412,rvv-full-clean
+2026-08-23,a6e4866ef~,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 RISCV_RVV=1 -march=rv64gcv (+zvbc TU) DEBUG_LEVEL=0 gcc15.2,B,readrandom,1,20000000,2000000,100,16,20260822,4,70288,14.227,rvv-full-clean
+2026-08-23,a6e4866ef~,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 RISCV_RVV=1 -march=rv64gcv (+zvbc TU) DEBUG_LEVEL=0 gcc15.2,B,readrandom,1,20000000,2000000,100,16,20260822,5,68750,14.545,rvv-full-clean
+2026-08-23,a6e4866ef~,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 RISCV_RVV=1 -march=rv64gcv (+zvbc TU) DEBUG_LEVEL=0 gcc15.2,B,readrandom,8,20000000,2000000,100,16,20260822,1,491644,12.090,rvv-full-clean
+2026-08-23,a6e4866ef~,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 RISCV_RVV=1 -march=rv64gcv (+zvbc TU) DEBUG_LEVEL=0 gcc15.2,B,readrandom,8,20000000,2000000,100,16,20260822,2,487805,12.041,rvv-full-clean
+2026-08-23,a6e4866ef~,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 RISCV_RVV=1 -march=rv64gcv (+zvbc TU) DEBUG_LEVEL=0 gcc15.2,B,readrandom,8,20000000,2000000,100,16,20260822,3,489283,12.046,rvv-full-clean
+2026-08-23,a6e4866ef~,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 RISCV_RVV=1 -march=rv64gcv (+zvbc TU) DEBUG_LEVEL=0 gcc15.2,B,readrandom,8,20000000,2000000,100,16,20260822,4,489316,11.992,rvv-full-clean
+2026-08-23,a6e4866ef~,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 RISCV_RVV=1 -march=rv64gcv (+zvbc TU) DEBUG_LEVEL=0 gcc15.2,B,readrandom,8,20000000,2000000,100,16,20260822,5,490400,12.166,rvv-full-clean
+2026-08-23,a6e4866ef~,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 RISCV_RVV=1 -march=rv64gcv (+zvbc TU) DEBUG_LEVEL=0 gcc15.2,B,seekrandom,1,20000000,500000,100,16,20260822,1,23025,43.429,rvv-full-clean
+2026-08-23,a6e4866ef~,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 RISCV_RVV=1 -march=rv64gcv (+zvbc TU) DEBUG_LEVEL=0 gcc15.2,B,seekrandom,1,20000000,500000,100,16,20260822,2,22445,44.552,rvv-full-clean
+2026-08-23,a6e4866ef~,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 RISCV_RVV=1 -march=rv64gcv (+zvbc TU) DEBUG_LEVEL=0 gcc15.2,B,seekrandom,1,20000000,500000,100,16,20260822,3,22026,45.401,rvv-full-clean
+2026-08-23,a6e4866ef~,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 RISCV_RVV=1 -march=rv64gcv (+zvbc TU) DEBUG_LEVEL=0 gcc15.2,B,seekrandom,1,20000000,500000,100,16,20260822,4,21648,46.192,rvv-full-clean
+2026-08-23,a6e4866ef~,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 RISCV_RVV=1 -march=rv64gcv (+zvbc TU) DEBUG_LEVEL=0 gcc15.2,B,seekrandom,1,20000000,500000,100,16,20260822,5,22241,44.961,rvv-full-clean
+2026-08-23,a6e4866ef~,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 RISCV_RVV=1 -march=rv64gcv (+zvbc TU) DEBUG_LEVEL=0 gcc15.2,B,seekrandom,8,20000000,500000,100,16,20260822,1,180865,43.938,rvv-full-clean
+2026-08-23,a6e4866ef~,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 RISCV_RVV=1 -march=rv64gcv (+zvbc TU) DEBUG_LEVEL=0 gcc15.2,B,seekrandom,8,20000000,500000,100,16,20260822,2,177463,44.671,rvv-full-clean
+2026-08-23,a6e4866ef~,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 RISCV_RVV=1 -march=rv64gcv (+zvbc TU) DEBUG_LEVEL=0 gcc15.2,B,seekrandom,8,20000000,500000,100,16,20260822,3,178536,44.520,rvv-full-clean
+2026-08-23,a6e4866ef~,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 RISCV_RVV=1 -march=rv64gcv (+zvbc TU) DEBUG_LEVEL=0 gcc15.2,B,seekrandom,8,20000000,500000,100,16,20260822,4,176460,45.089,rvv-full-clean
+2026-08-23,a6e4866ef~,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 RISCV_RVV=1 -march=rv64gcv (+zvbc TU) DEBUG_LEVEL=0 gcc15.2,B,seekrandom,8,20000000,500000,100,16,20260822,5,178191,44.809,rvv-full-clean
+2026-08-23,final-candidate,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 RISCV_RVV=1 hardened+prefetch+xxph3 DEBUG_LEVEL=0 gcc15.2,A,fillrandom,1,20000000,,100,16,20260822,1,81619,12.252,final-clean
+2026-08-23,final-candidate,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 RISCV_RVV=1 hardened+prefetch+xxph3 DEBUG_LEVEL=0 gcc15.2,A,fillrandom,1,20000000,,100,16,20260822,2,84743,11.800,final-clean
+2026-08-23,final-candidate,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 RISCV_RVV=1 hardened+prefetch+xxph3 DEBUG_LEVEL=0 gcc15.2,A,fillrandom,1,20000000,,100,16,20260822,3,82512,12.119,final-clean
+2026-08-23,final-candidate,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 RISCV_RVV=1 hardened+prefetch+xxph3 DEBUG_LEVEL=0 gcc15.2,A,readrandom,1,20000000,2000000,100,16,20260822,1,18475,54.126,final-clean
+2026-08-23,final-candidate,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 RISCV_RVV=1 hardened+prefetch+xxph3 DEBUG_LEVEL=0 gcc15.2,A,readrandom,1,20000000,2000000,100,16,20260822,2,24467,40.870,final-clean
+2026-08-23,final-candidate,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 RISCV_RVV=1 hardened+prefetch+xxph3 DEBUG_LEVEL=0 gcc15.2,A,readrandom,1,20000000,2000000,100,16,20260822,3,24981,40.030,final-clean
+2026-08-23,final-candidate,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 RISCV_RVV=1 hardened+prefetch+xxph3 DEBUG_LEVEL=0 gcc15.2,A,readrandom,1,20000000,2000000,100,16,20260822,4,24899,40.161,final-clean
+2026-08-23,final-candidate,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 RISCV_RVV=1 hardened+prefetch+xxph3 DEBUG_LEVEL=0 gcc15.2,A,readrandom,1,20000000,2000000,100,16,20260822,5,24625,40.608,final-clean
+2026-08-23,final-candidate,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 RISCV_RVV=1 hardened+prefetch+xxph3 DEBUG_LEVEL=0 gcc15.2,A,readrandom,8,20000000,2000000,100,16,20260822,1,167902,47.168,final-clean
+2026-08-23,final-candidate,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 RISCV_RVV=1 hardened+prefetch+xxph3 DEBUG_LEVEL=0 gcc15.2,A,readrandom,8,20000000,2000000,100,16,20260822,2,166495,47.609,final-clean
+2026-08-23,final-candidate,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 RISCV_RVV=1 hardened+prefetch+xxph3 DEBUG_LEVEL=0 gcc15.2,A,readrandom,8,20000000,2000000,100,16,20260822,3,164558,48.397,final-clean
+2026-08-23,final-candidate,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 RISCV_RVV=1 hardened+prefetch+xxph3 DEBUG_LEVEL=0 gcc15.2,A,readrandom,8,20000000,2000000,100,16,20260822,4,166737,47.682,final-clean
+2026-08-23,final-candidate,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 RISCV_RVV=1 hardened+prefetch+xxph3 DEBUG_LEVEL=0 gcc15.2,A,readrandom,8,20000000,2000000,100,16,20260822,5,159474,49.886,final-clean
+2026-08-23,final-candidate,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 RISCV_RVV=1 hardened+prefetch+xxph3 DEBUG_LEVEL=0 gcc15.2,A,seekrandom,1,20000000,500000,100,16,20260822,1,13287,75.259,final-clean
+2026-08-23,final-candidate,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 RISCV_RVV=1 hardened+prefetch+xxph3 DEBUG_LEVEL=0 gcc15.2,A,seekrandom,1,20000000,500000,100,16,20260822,2,13474,74.212,final-clean
+2026-08-23,final-candidate,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 RISCV_RVV=1 hardened+prefetch+xxph3 DEBUG_LEVEL=0 gcc15.2,A,seekrandom,1,20000000,500000,100,16,20260822,3,13325,75.045,final-clean
+2026-08-23,final-candidate,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 RISCV_RVV=1 hardened+prefetch+xxph3 DEBUG_LEVEL=0 gcc15.2,A,seekrandom,1,20000000,500000,100,16,20260822,4,13261,75.407,final-clean
+2026-08-23,final-candidate,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 RISCV_RVV=1 hardened+prefetch+xxph3 DEBUG_LEVEL=0 gcc15.2,A,seekrandom,1,20000000,500000,100,16,20260822,5,13363,74.831,final-clean
+2026-08-23,final-candidate,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 RISCV_RVV=1 hardened+prefetch+xxph3 DEBUG_LEVEL=0 gcc15.2,A,seekrandom,8,20000000,500000,100,16,20260822,1,93466,85.039,final-clean
+2026-08-23,final-candidate,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 RISCV_RVV=1 hardened+prefetch+xxph3 DEBUG_LEVEL=0 gcc15.2,A,seekrandom,8,20000000,500000,100,16,20260822,2,94071,84.430,final-clean
+2026-08-23,final-candidate,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 RISCV_RVV=1 hardened+prefetch+xxph3 DEBUG_LEVEL=0 gcc15.2,A,seekrandom,8,20000000,500000,100,16,20260822,3,94041,84.701,final-clean
+2026-08-23,final-candidate,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 RISCV_RVV=1 hardened+prefetch+xxph3 DEBUG_LEVEL=0 gcc15.2,A,seekrandom,8,20000000,500000,100,16,20260822,4,93621,84.893,final-clean
+2026-08-23,final-candidate,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 RISCV_RVV=1 hardened+prefetch+xxph3 DEBUG_LEVEL=0 gcc15.2,A,seekrandom,8,20000000,500000,100,16,20260822,5,94972,83.940,final-clean
+2026-08-23,final-candidate,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 RISCV_RVV=1 hardened+prefetch+xxph3 DEBUG_LEVEL=0 gcc15.2,B,fillrandom,1,20000000,,100,16,20260822,1,83197,12.020,final-clean
+2026-08-23,final-candidate,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 RISCV_RVV=1 hardened+prefetch+xxph3 DEBUG_LEVEL=0 gcc15.2,B,fillrandom,1,20000000,,100,16,20260822,2,84282,11.865,final-clean
+2026-08-23,final-candidate,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 RISCV_RVV=1 hardened+prefetch+xxph3 DEBUG_LEVEL=0 gcc15.2,B,fillrandom,1,20000000,,100,16,20260822,3,79465,12.584,final-clean
+2026-08-23,final-candidate,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 RISCV_RVV=1 hardened+prefetch+xxph3 DEBUG_LEVEL=0 gcc15.2,B,readrandom,1,20000000,2000000,100,16,20260822,1,55792,17.923,final-clean
+2026-08-23,final-candidate,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 RISCV_RVV=1 hardened+prefetch+xxph3 DEBUG_LEVEL=0 gcc15.2,B,readrandom,1,20000000,2000000,100,16,20260822,2,66025,15.146,final-clean
+2026-08-23,final-candidate,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 RISCV_RVV=1 hardened+prefetch+xxph3 DEBUG_LEVEL=0 gcc15.2,B,readrandom,1,20000000,2000000,100,16,20260822,3,67388,14.839,final-clean
+2026-08-23,final-candidate,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 RISCV_RVV=1 hardened+prefetch+xxph3 DEBUG_LEVEL=0 gcc15.2,B,readrandom,1,20000000,2000000,100,16,20260822,4,66765,14.978,final-clean
+2026-08-23,final-candidate,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 RISCV_RVV=1 hardened+prefetch+xxph3 DEBUG_LEVEL=0 gcc15.2,B,readrandom,1,20000000,2000000,100,16,20260822,5,65267,15.322,final-clean
+2026-08-23,final-candidate,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 RISCV_RVV=1 hardened+prefetch+xxph3 DEBUG_LEVEL=0 gcc15.2,B,readrandom,8,20000000,2000000,100,16,20260822,1,475869,12.510,final-clean
+2026-08-23,final-candidate,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 RISCV_RVV=1 hardened+prefetch+xxph3 DEBUG_LEVEL=0 gcc15.2,B,readrandom,8,20000000,2000000,100,16,20260822,2,463376,12.644,final-clean
+2026-08-23,final-candidate,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 RISCV_RVV=1 hardened+prefetch+xxph3 DEBUG_LEVEL=0 gcc15.2,B,readrandom,8,20000000,2000000,100,16,20260822,3,472784,12.533,final-clean
+2026-08-23,final-candidate,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 RISCV_RVV=1 hardened+prefetch+xxph3 DEBUG_LEVEL=0 gcc15.2,B,readrandom,8,20000000,2000000,100,16,20260822,4,475921,12.465,final-clean
+2026-08-23,final-candidate,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 RISCV_RVV=1 hardened+prefetch+xxph3 DEBUG_LEVEL=0 gcc15.2,B,readrandom,8,20000000,2000000,100,16,20260822,5,466699,12.582,final-clean
+2026-08-23,final-candidate,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 RISCV_RVV=1 hardened+prefetch+xxph3 DEBUG_LEVEL=0 gcc15.2,B,seekrandom,1,20000000,500000,100,16,20260822,1,21622,46.248,final-clean
+2026-08-23,final-candidate,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 RISCV_RVV=1 hardened+prefetch+xxph3 DEBUG_LEVEL=0 gcc15.2,B,seekrandom,1,20000000,500000,100,16,20260822,2,21336,46.867,final-clean
+2026-08-23,final-candidate,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 RISCV_RVV=1 hardened+prefetch+xxph3 DEBUG_LEVEL=0 gcc15.2,B,seekrandom,1,20000000,500000,100,16,20260822,3,21544,46.415,final-clean
+2026-08-23,final-candidate,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 RISCV_RVV=1 hardened+prefetch+xxph3 DEBUG_LEVEL=0 gcc15.2,B,seekrandom,1,20000000,500000,100,16,20260822,4,21506,46.497,final-clean
+2026-08-23,final-candidate,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 RISCV_RVV=1 hardened+prefetch+xxph3 DEBUG_LEVEL=0 gcc15.2,B,seekrandom,1,20000000,500000,100,16,20260822,5,21420,46.684,final-clean
+2026-08-23,final-candidate,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 RISCV_RVV=1 hardened+prefetch+xxph3 DEBUG_LEVEL=0 gcc15.2,B,seekrandom,8,20000000,500000,100,16,20260822,1,169203,46.817,final-clean
+2026-08-23,final-candidate,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 RISCV_RVV=1 hardened+prefetch+xxph3 DEBUG_LEVEL=0 gcc15.2,B,seekrandom,8,20000000,500000,100,16,20260822,2,168657,47.116,final-clean
+2026-08-23,final-candidate,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 RISCV_RVV=1 hardened+prefetch+xxph3 DEBUG_LEVEL=0 gcc15.2,B,seekrandom,8,20000000,500000,100,16,20260822,3,169408,46.756,final-clean
+2026-08-23,final-candidate,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 RISCV_RVV=1 hardened+prefetch+xxph3 DEBUG_LEVEL=0 gcc15.2,B,seekrandom,8,20000000,500000,100,16,20260822,4,169934,46.872,final-clean
+2026-08-23,final-candidate,s2605-rvv,spacemit-k3-picoitx,PORTABLE=1 RISCV_RVV=1 hardened+prefetch+xxph3 DEBUG_LEVEL=0 gcc15.2,B,seekrandom,8,20000000,500000,100,16,20260822,5,170396,46.469,final-clean
+2026-08-24,4e6d0a02c-tree,s2605-rvv,spacemit-k3-picoitx,3arm-scalar,A,fillrandom,1,20000000,,100,16,20260822,1,76573,13.059,interleaved-3arm
+2026-08-24,4e6d0a02c-tree,s2605-rvv,spacemit-k3-picoitx,3arm-gcv-zicbop,A,fillrandom,1,20000000,,100,16,20260822,1,89091,11.224,interleaved-3arm
+2026-08-24,4e6d0a02c-tree,s2605-rvv,spacemit-k3-picoitx,3arm-rva23,A,fillrandom,1,20000000,,100,16,20260822,1,84966,11.769,interleaved-3arm
+2026-08-24,4e6d0a02c-tree,s2605-rvv,spacemit-k3-picoitx,3arm-scalar,A,fillrandom,1,20000000,,100,16,20260822,2,80917,12.358,interleaved-3arm
+2026-08-24,4e6d0a02c-tree,s2605-rvv,spacemit-k3-picoitx,3arm-gcv-zicbop,A,fillrandom,1,20000000,,100,16,20260822,2,88375,11.315,interleaved-3arm
+2026-08-24,4e6d0a02c-tree,s2605-rvv,spacemit-k3-picoitx,3arm-rva23,A,fillrandom,1,20000000,,100,16,20260822,2,88408,11.311,interleaved-3arm
+2026-08-24,4e6d0a02c-tree,s2605-rvv,spacemit-k3-picoitx,3arm-scalar,A,readrandom,8,20000000,2000000,100,16,20260822,1,158427,50.192,interleaved-3arm
+2026-08-24,4e6d0a02c-tree,s2605-rvv,spacemit-k3-picoitx,3arm-scalar,A,seekrandom,8,20000000,500000,100,16,20260822,1,90727,87.878,interleaved-3arm
+2026-08-24,4e6d0a02c-tree,s2605-rvv,spacemit-k3-picoitx,3arm-gcv-zicbop,A,readrandom,8,20000000,2000000,100,16,20260822,1,165703,48.091,interleaved-3arm
+2026-08-24,4e6d0a02c-tree,s2605-rvv,spacemit-k3-picoitx,3arm-gcv-zicbop,A,seekrandom,8,20000000,500000,100,16,20260822,1,91109,87.005,interleaved-3arm
+2026-08-24,4e6d0a02c-tree,s2605-rvv,spacemit-k3-picoitx,3arm-rva23,A,readrandom,8,20000000,2000000,100,16,20260822,1,167291,47.614,interleaved-3arm
+2026-08-24,4e6d0a02c-tree,s2605-rvv,spacemit-k3-picoitx,3arm-rva23,A,seekrandom,8,20000000,500000,100,16,20260822,1,91759,86.724,interleaved-3arm
+2026-08-24,4e6d0a02c-tree,s2605-rvv,spacemit-k3-picoitx,3arm-scalar,A,readrandom,8,20000000,2000000,100,16,20260822,2,162377,49.035,interleaved-3arm
+2026-08-24,4e6d0a02c-tree,s2605-rvv,spacemit-k3-picoitx,3arm-scalar,A,seekrandom,8,20000000,500000,100,16,20260822,2,90764,87.362,interleaved-3arm
+2026-08-24,4e6d0a02c-tree,s2605-rvv,spacemit-k3-picoitx,3arm-gcv-zicbop,A,readrandom,8,20000000,2000000,100,16,20260822,2,160760,49.470,interleaved-3arm
+2026-08-24,4e6d0a02c-tree,s2605-rvv,spacemit-k3-picoitx,3arm-gcv-zicbop,A,seekrandom,8,20000000,500000,100,16,20260822,2,92013,86.558,interleaved-3arm
+2026-08-24,4e6d0a02c-tree,s2605-rvv,spacemit-k3-picoitx,3arm-rva23,A,readrandom,8,20000000,2000000,100,16,20260822,2,165512,48.161,interleaved-3arm
+2026-08-24,4e6d0a02c-tree,s2605-rvv,spacemit-k3-picoitx,3arm-rva23,A,seekrandom,8,20000000,500000,100,16,20260822,2,93196,85.290,interleaved-3arm
+2026-08-24,4e6d0a02c-tree,s2605-rvv,spacemit-k3-picoitx,3arm-scalar,A,readrandom,8,20000000,2000000,100,16,20260822,3,162768,48.856,interleaved-3arm
+2026-08-24,4e6d0a02c-tree,s2605-rvv,spacemit-k3-picoitx,3arm-scalar,A,seekrandom,8,20000000,500000,100,16,20260822,3,90546,88.054,interleaved-3arm
+2026-08-24,4e6d0a02c-tree,s2605-rvv,spacemit-k3-picoitx,3arm-gcv-zicbop,A,readrandom,8,20000000,2000000,100,16,20260822,3,163245,48.792,interleaved-3arm
+2026-08-24,4e6d0a02c-tree,s2605-rvv,spacemit-k3-picoitx,3arm-gcv-zicbop,A,seekrandom,8,20000000,500000,100,16,20260822,3,90250,88.119,interleaved-3arm
+2026-08-24,4e6d0a02c-tree,s2605-rvv,spacemit-k3-picoitx,3arm-rva23,A,readrandom,8,20000000,2000000,100,16,20260822,3,165090,48.234,interleaved-3arm
+2026-08-24,4e6d0a02c-tree,s2605-rvv,spacemit-k3-picoitx,3arm-rva23,A,seekrandom,8,20000000,500000,100,16,20260822,3,92141,86.143,interleaved-3arm
+2026-08-24,4e6d0a02c-tree,s2605-rvv,spacemit-k3-picoitx,3arm-scalar,A,readrandom,8,20000000,2000000,100,16,20260822,4,163072,48.844,interleaved-3arm
+2026-08-24,4e6d0a02c-tree,s2605-rvv,spacemit-k3-picoitx,3arm-scalar,A,seekrandom,8,20000000,500000,100,16,20260822,4,90845,87.840,interleaved-3arm
+2026-08-24,4e6d0a02c-tree,s2605-rvv,spacemit-k3-picoitx,3arm-gcv-zicbop,A,readrandom,8,20000000,2000000,100,16,20260822,4,166035,48.005,interleaved-3arm
+2026-08-24,4e6d0a02c-tree,s2605-rvv,spacemit-k3-picoitx,3arm-gcv-zicbop,A,seekrandom,8,20000000,500000,100,16,20260822,4,92910,85.788,interleaved-3arm
+2026-08-24,4e6d0a02c-tree,s2605-rvv,spacemit-k3-picoitx,3arm-rva23,A,readrandom,8,20000000,2000000,100,16,20260822,4,166240,47.845,interleaved-3arm
+2026-08-24,4e6d0a02c-tree,s2605-rvv,spacemit-k3-picoitx,3arm-rva23,A,seekrandom,8,20000000,500000,100,16,20260822,4,93242,85.466,interleaved-3arm
+2026-08-24,4e6d0a02c-tree,s2605-rvv,spacemit-k3-picoitx,3arm-scalar,A,readrandom,8,20000000,2000000,100,16,20260822,5,159205,50.068,interleaved-3arm
+2026-08-24,4e6d0a02c-tree,s2605-rvv,spacemit-k3-picoitx,3arm-scalar,A,seekrandom,8,20000000,500000,100,16,20260822,5,90902,87.607,interleaved-3arm
+2026-08-24,4e6d0a02c-tree,s2605-rvv,spacemit-k3-picoitx,3arm-gcv-zicbop,A,readrandom,8,20000000,2000000,100,16,20260822,5,165084,48.208,interleaved-3arm
+2026-08-24,4e6d0a02c-tree,s2605-rvv,spacemit-k3-picoitx,3arm-gcv-zicbop,A,seekrandom,8,20000000,500000,100,16,20260822,5,87996,90.302,interleaved-3arm
+2026-08-24,4e6d0a02c-tree,s2605-rvv,spacemit-k3-picoitx,3arm-rva23,A,readrandom,8,20000000,2000000,100,16,20260822,5,166384,47.783,interleaved-3arm
+2026-08-24,4e6d0a02c-tree,s2605-rvv,spacemit-k3-picoitx,3arm-rva23,A,seekrandom,8,20000000,500000,100,16,20260822,5,93123,85.107,interleaved-3arm
+2026-08-24,4e6d0a02c-tree,s2605-rvv,spacemit-k3-picoitx,3arm-scalar,A,readrandom,1,20000000,2000000,100,16,20260822,1,24244,41.246,interleaved-3arm
+2026-08-24,4e6d0a02c-tree,s2605-rvv,spacemit-k3-picoitx,3arm-scalar,A,seekrandom,1,20000000,500000,100,16,20260822,1,13193,75.796,interleaved-3arm
+2026-08-24,4e6d0a02c-tree,s2605-rvv,spacemit-k3-picoitx,3arm-gcv-zicbop,A,readrandom,1,20000000,2000000,100,16,20260822,1,25567,39.113,interleaved-3arm
+2026-08-24,4e6d0a02c-tree,s2605-rvv,spacemit-k3-picoitx,3arm-gcv-zicbop,A,seekrandom,1,20000000,500000,100,16,20260822,1,13511,74.012,interleaved-3arm
+2026-08-24,4e6d0a02c-tree,s2605-rvv,spacemit-k3-picoitx,3arm-rva23,A,readrandom,1,20000000,2000000,100,16,20260822,1,25548,39.142,interleaved-3arm
+2026-08-24,4e6d0a02c-tree,s2605-rvv,spacemit-k3-picoitx,3arm-rva23,A,seekrandom,1,20000000,500000,100,16,20260822,1,13571,73.685,interleaved-3arm
+2026-08-24,4e6d0a02c-tree,s2605-rvv,spacemit-k3-picoitx,3arm-scalar,A,readrandom,1,20000000,2000000,100,16,20260822,2,23904,41.833,interleaved-3arm
+2026-08-24,4e6d0a02c-tree,s2605-rvv,spacemit-k3-picoitx,3arm-scalar,A,seekrandom,1,20000000,500000,100,16,20260822,2,13232,75.571,interleaved-3arm
+2026-08-24,4e6d0a02c-tree,s2605-rvv,spacemit-k3-picoitx,3arm-gcv-zicbop,A,readrandom,1,20000000,2000000,100,16,20260822,2,25121,39.806,interleaved-3arm
+2026-08-24,4e6d0a02c-tree,s2605-rvv,spacemit-k3-picoitx,3arm-gcv-zicbop,A,seekrandom,1,20000000,500000,100,16,20260822,2,13445,74.372,interleaved-3arm
+2026-08-24,4e6d0a02c-tree,s2605-rvv,spacemit-k3-picoitx,3arm-rva23,A,readrandom,1,20000000,2000000,100,16,20260822,2,25249,39.605,interleaved-3arm
+2026-08-24,4e6d0a02c-tree,s2605-rvv,spacemit-k3-picoitx,3arm-rva23,A,seekrandom,1,20000000,500000,100,16,20260822,2,13745,72.751,interleaved-3arm
+2026-08-24,4e6d0a02c-tree,s2605-rvv,spacemit-k3-picoitx,3arm-scalar,A,readrandom,1,20000000,2000000,100,16,20260822,3,24181,41.353,interleaved-3arm
+2026-08-24,4e6d0a02c-tree,s2605-rvv,spacemit-k3-picoitx,3arm-scalar,A,seekrandom,1,20000000,500000,100,16,20260822,3,13279,75.304,interleaved-3arm
+2026-08-24,4e6d0a02c-tree,s2605-rvv,spacemit-k3-picoitx,3arm-gcv-zicbop,A,readrandom,1,20000000,2000000,100,16,20260822,3,24857,40.230,interleaved-3arm
+2026-08-24,4e6d0a02c-tree,s2605-rvv,spacemit-k3-picoitx,3arm-gcv-zicbop,A,seekrandom,1,20000000,500000,100,16,20260822,3,13573,73.675,interleaved-3arm
+2026-08-24,4e6d0a02c-tree,s2605-rvv,spacemit-k3-picoitx,3arm-rva23,A,readrandom,1,20000000,2000000,100,16,20260822,3,25087,39.861,interleaved-3arm
+2026-08-24,4e6d0a02c-tree,s2605-rvv,spacemit-k3-picoitx,3arm-rva23,A,seekrandom,1,20000000,500000,100,16,20260822,3,13882,72.036,interleaved-3arm
+2026-08-24,4e6d0a02c-tree,s2605-rvv,spacemit-k3-picoitx,3arm-scalar,B,fillrandom,1,20000000,,100,16,20260822,1,81142,12.324,interleaved-3arm
+2026-08-24,4e6d0a02c-tree,s2605-rvv,spacemit-k3-picoitx,3arm-gcv-zicbop,B,fillrandom,1,20000000,,100,16,20260822,1,85220,11.734,interleaved-3arm
+2026-08-24,4e6d0a02c-tree,s2605-rvv,spacemit-k3-picoitx,3arm-rva23,B,fillrandom,1,20000000,,100,16,20260822,1,81822,12.222,interleaved-3arm
+2026-08-24,4e6d0a02c-tree,s2605-rvv,spacemit-k3-picoitx,3arm-scalar,B,fillrandom,1,20000000,,100,16,20260822,2,80190,12.470,interleaved-3arm
+2026-08-24,4e6d0a02c-tree,s2605-rvv,spacemit-k3-picoitx,3arm-gcv-zicbop,B,fillrandom,1,20000000,,100,16,20260822,2,85381,11.712,interleaved-3arm
+2026-08-24,4e6d0a02c-tree,s2605-rvv,spacemit-k3-picoitx,3arm-rva23,B,fillrandom,1,20000000,,100,16,20260822,2,82919,12.060,interleaved-3arm
+2026-08-24,4e6d0a02c-tree,s2605-rvv,spacemit-k3-picoitx,3arm-scalar,B,readrandom,8,20000000,2000000,100,16,20260822,1,446535,13.237,interleaved-3arm
+2026-08-24,4e6d0a02c-tree,s2605-rvv,spacemit-k3-picoitx,3arm-scalar,B,seekrandom,8,20000000,500000,100,16,20260822,1,164711,48.157,interleaved-3arm
+2026-08-24,4e6d0a02c-tree,s2605-rvv,spacemit-k3-picoitx,3arm-gcv-zicbop,B,readrandom,8,20000000,2000000,100,16,20260822,1,482031,12.428,interleaved-3arm
+2026-08-24,4e6d0a02c-tree,s2605-rvv,spacemit-k3-picoitx,3arm-gcv-zicbop,B,seekrandom,8,20000000,500000,100,16,20260822,1,170311,46.635,interleaved-3arm
+2026-08-24,4e6d0a02c-tree,s2605-rvv,spacemit-k3-picoitx,3arm-rva23,B,readrandom,8,20000000,2000000,100,16,20260822,1,483053,12.375,interleaved-3arm
+2026-08-24,4e6d0a02c-tree,s2605-rvv,spacemit-k3-picoitx,3arm-rva23,B,seekrandom,8,20000000,500000,100,16,20260822,1,173148,45.756,interleaved-3arm
+2026-08-24,4e6d0a02c-tree,s2605-rvv,spacemit-k3-picoitx,3arm-scalar,B,readrandom,8,20000000,2000000,100,16,20260822,2,455120,13.007,interleaved-3arm
+2026-08-24,4e6d0a02c-tree,s2605-rvv,spacemit-k3-picoitx,3arm-scalar,B,seekrandom,8,20000000,500000,100,16,20260822,2,162801,48.746,interleaved-3arm
+2026-08-24,4e6d0a02c-tree,s2605-rvv,spacemit-k3-picoitx,3arm-gcv-zicbop,B,readrandom,8,20000000,2000000,100,16,20260822,2,481238,12.371,interleaved-3arm
+2026-08-24,4e6d0a02c-tree,s2605-rvv,spacemit-k3-picoitx,3arm-gcv-zicbop,B,seekrandom,8,20000000,500000,100,16,20260822,2,170328,46.209,interleaved-3arm
+2026-08-24,4e6d0a02c-tree,s2605-rvv,spacemit-k3-picoitx,3arm-rva23,B,readrandom,8,20000000,2000000,100,16,20260822,2,477270,12.449,interleaved-3arm
+2026-08-24,4e6d0a02c-tree,s2605-rvv,spacemit-k3-picoitx,3arm-rva23,B,seekrandom,8,20000000,500000,100,16,20260822,2,173445,45.857,interleaved-3arm
+2026-08-24,4e6d0a02c-tree,s2605-rvv,spacemit-k3-picoitx,3arm-scalar,B,readrandom,8,20000000,2000000,100,16,20260822,3,449739,13.088,interleaved-3arm
+2026-08-24,4e6d0a02c-tree,s2605-rvv,spacemit-k3-picoitx,3arm-scalar,B,seekrandom,8,20000000,500000,100,16,20260822,3,166275,47.809,interleaved-3arm
+2026-08-24,4e6d0a02c-tree,s2605-rvv,spacemit-k3-picoitx,3arm-gcv-zicbop,B,readrandom,8,20000000,2000000,100,16,20260822,3,475845,12.459,interleaved-3arm
+2026-08-24,4e6d0a02c-tree,s2605-rvv,spacemit-k3-picoitx,3arm-gcv-zicbop,B,seekrandom,8,20000000,500000,100,16,20260822,3,168976,46.896,interleaved-3arm
+2026-08-24,4e6d0a02c-tree,s2605-rvv,spacemit-k3-picoitx,3arm-rva23,B,readrandom,8,20000000,2000000,100,16,20260822,3,482635,12.344,interleaved-3arm
+2026-08-24,4e6d0a02c-tree,s2605-rvv,spacemit-k3-picoitx,3arm-rva23,B,seekrandom,8,20000000,500000,100,16,20260822,3,171845,46.096,interleaved-3arm
+2026-08-24,4e6d0a02c-tree,s2605-rvv,spacemit-k3-picoitx,3arm-scalar,B,readrandom,8,20000000,2000000,100,16,20260822,4,451588,13.167,interleaved-3arm
+2026-08-24,4e6d0a02c-tree,s2605-rvv,spacemit-k3-picoitx,3arm-scalar,B,seekrandom,8,20000000,500000,100,16,20260822,4,165520,47.964,interleaved-3arm
+2026-08-24,4e6d0a02c-tree,s2605-rvv,spacemit-k3-picoitx,3arm-gcv-zicbop,B,readrandom,8,20000000,2000000,100,16,20260822,4,476295,12.471,interleaved-3arm
+2026-08-24,4e6d0a02c-tree,s2605-rvv,spacemit-k3-picoitx,3arm-gcv-zicbop,B,seekrandom,8,20000000,500000,100,16,20260822,4,171124,46.275,interleaved-3arm
+2026-08-24,4e6d0a02c-tree,s2605-rvv,spacemit-k3-picoitx,3arm-rva23,B,readrandom,8,20000000,2000000,100,16,20260822,4,481272,12.349,interleaved-3arm
+2026-08-24,4e6d0a02c-tree,s2605-rvv,spacemit-k3-picoitx,3arm-rva23,B,seekrandom,8,20000000,500000,100,16,20260822,4,172453,45.947,interleaved-3arm
+2026-08-24,4e6d0a02c-tree,s2605-rvv,spacemit-k3-picoitx,3arm-scalar,B,readrandom,8,20000000,2000000,100,16,20260822,5,459720,13.037,interleaved-3arm
+2026-08-24,4e6d0a02c-tree,s2605-rvv,spacemit-k3-picoitx,3arm-scalar,B,seekrandom,8,20000000,500000,100,16,20260822,5,164728,48.212,interleaved-3arm
+2026-08-24,4e6d0a02c-tree,s2605-rvv,spacemit-k3-picoitx,3arm-gcv-zicbop,B,readrandom,8,20000000,2000000,100,16,20260822,5,485171,12.330,interleaved-3arm
+2026-08-24,4e6d0a02c-tree,s2605-rvv,spacemit-k3-picoitx,3arm-gcv-zicbop,B,seekrandom,8,20000000,500000,100,16,20260822,5,172499,46.060,interleaved-3arm
+2026-08-24,4e6d0a02c-tree,s2605-rvv,spacemit-k3-picoitx,3arm-rva23,B,readrandom,8,20000000,2000000,100,16,20260822,5,481740,12.433,interleaved-3arm
+2026-08-24,4e6d0a02c-tree,s2605-rvv,spacemit-k3-picoitx,3arm-rva23,B,seekrandom,8,20000000,500000,100,16,20260822,5,172362,46.038,interleaved-3arm
+2026-08-24,4e6d0a02c-tree,s2605-rvv,spacemit-k3-picoitx,3arm-scalar,B,readrandom,1,20000000,2000000,100,16,20260822,1,64779,15.437,interleaved-3arm
+2026-08-24,4e6d0a02c-tree,s2605-rvv,spacemit-k3-picoitx,3arm-scalar,B,seekrandom,1,20000000,500000,100,16,20260822,1,20902,47.841,interleaved-3arm
+2026-08-24,4e6d0a02c-tree,s2605-rvv,spacemit-k3-picoitx,3arm-gcv-zicbop,B,readrandom,1,20000000,2000000,100,16,20260822,1,69196,14.452,interleaved-3arm
+2026-08-24,4e6d0a02c-tree,s2605-rvv,spacemit-k3-picoitx,3arm-gcv-zicbop,B,seekrandom,1,20000000,500000,100,16,20260822,1,21970,45.516,interleaved-3arm
+2026-08-24,4e6d0a02c-tree,s2605-rvv,spacemit-k3-picoitx,3arm-rva23,B,readrandom,1,20000000,2000000,100,16,20260822,1,70378,14.209,interleaved-3arm
+2026-08-24,4e6d0a02c-tree,s2605-rvv,spacemit-k3-picoitx,3arm-rva23,B,seekrandom,1,20000000,500000,100,16,20260822,1,22020,45.412,interleaved-3arm
+2026-08-24,4e6d0a02c-tree,s2605-rvv,spacemit-k3-picoitx,3arm-scalar,B,readrandom,1,20000000,2000000,100,16,20260822,2,65041,15.375,interleaved-3arm
+2026-08-24,4e6d0a02c-tree,s2605-rvv,spacemit-k3-picoitx,3arm-scalar,B,seekrandom,1,20000000,500000,100,16,20260822,2,21233,47.095,interleaved-3arm
+2026-08-24,4e6d0a02c-tree,s2605-rvv,spacemit-k3-picoitx,3arm-gcv-zicbop,B,readrandom,1,20000000,2000000,100,16,20260822,2,70691,14.146,interleaved-3arm
+2026-08-24,4e6d0a02c-tree,s2605-rvv,spacemit-k3-picoitx,3arm-gcv-zicbop,B,seekrandom,1,20000000,500000,100,16,20260822,2,22188,45.069,interleaved-3arm
+2026-08-24,4e6d0a02c-tree,s2605-rvv,spacemit-k3-picoitx,3arm-rva23,B,readrandom,1,20000000,2000000,100,16,20260822,2,70742,14.136,interleaved-3arm
+2026-08-24,4e6d0a02c-tree,s2605-rvv,spacemit-k3-picoitx,3arm-rva23,B,seekrandom,1,20000000,500000,100,16,20260822,2,22094,45.261,interleaved-3arm
+2026-08-24,4e6d0a02c-tree,s2605-rvv,spacemit-k3-picoitx,3arm-scalar,B,readrandom,1,20000000,2000000,100,16,20260822,3,65563,15.252,interleaved-3arm
+2026-08-24,4e6d0a02c-tree,s2605-rvv,spacemit-k3-picoitx,3arm-scalar,B,seekrandom,1,20000000,500000,100,16,20260822,3,20948,47.737,interleaved-3arm
+2026-08-24,4e6d0a02c-tree,s2605-rvv,spacemit-k3-picoitx,3arm-gcv-zicbop,B,readrandom,1,20000000,2000000,100,16,20260822,3,68544,14.589,interleaved-3arm
+2026-08-24,4e6d0a02c-tree,s2605-rvv,spacemit-k3-picoitx,3arm-gcv-zicbop,B,seekrandom,1,20000000,500000,100,16,20260822,3,21867,45.729,interleaved-3arm
+2026-08-24,4e6d0a02c-tree,s2605-rvv,spacemit-k3-picoitx,3arm-rva23,B,readrandom,1,20000000,2000000,100,16,20260822,3,69995,14.287,interleaved-3arm
+2026-08-24,4e6d0a02c-tree,s2605-rvv,spacemit-k3-picoitx,3arm-rva23,B,seekrandom,1,20000000,500000,100,16,20260822,3,22178,45.088,interleaved-3arm
+2026-08-24,delivery-tree,s2605-rvv,spacemit-k3-picoitx,RISCV_RVV=1 rocksdbjni-11.1.1,stress,rocketmq-60min,8w+consumer,,,1024,,,,6056,,avg-send-tps; consume 6117; SendFailed=0 ResponseFailed=0 ConsumeFail=0; RSS 1.9-3.0G no OOM; 361x10s samples
+2026-08-25,final-assembly,s2605-rvv,spacemit-k3-picoitx,S=O2-scalar G=RVA23+PGO+defaults N=G-minus-sidecar latin-rotation,B,readrandom,8,20000000,,100,16,20260822,1,358989,17.967,scalar-final3arm
+2026-08-25,final-assembly,s2605-rvv,spacemit-k3-picoitx,S=O2-scalar G=RVA23+PGO+defaults N=G-minus-sidecar latin-rotation,A,seekrandom,8,20000000,,100,16,20260822,1,38852,204.411,scalar-final3arm
+2026-08-25,final-assembly,s2605-rvv,spacemit-k3-picoitx,S=O2-scalar G=RVA23+PGO+defaults N=G-minus-sidecar latin-rotation,B,readrandom,8,20000000,,100,16,20260822,1,420392,15.203,delivery-final3arm
+2026-08-25,final-assembly,s2605-rvv,spacemit-k3-picoitx,S=O2-scalar G=RVA23+PGO+defaults N=G-minus-sidecar latin-rotation,A,seekrandom,8,20000000,,100,16,20260822,1,65961,120.085,delivery-final3arm
+2026-08-25,final-assembly,s2605-rvv,spacemit-k3-picoitx,S=O2-scalar G=RVA23+PGO+defaults N=G-minus-sidecar latin-rotation,B,readrandom,8,20000000,,100,16,20260822,1,430435,15.175,nosidecar-final3arm
+2026-08-25,final-assembly,s2605-rvv,spacemit-k3-picoitx,S=O2-scalar G=RVA23+PGO+defaults N=G-minus-sidecar latin-rotation,A,seekrandom,8,20000000,,100,16,20260822,1,63185,124.499,nosidecar-final3arm
+2026-08-25,final-assembly,s2605-rvv,spacemit-k3-picoitx,S=O2-scalar G=RVA23+PGO+defaults N=G-minus-sidecar latin-rotation,B,readrandom,8,20000000,,100,16,20260822,2,428516,15.130,delivery-final3arm
+2026-08-25,final-assembly,s2605-rvv,spacemit-k3-picoitx,S=O2-scalar G=RVA23+PGO+defaults N=G-minus-sidecar latin-rotation,A,seekrandom,8,20000000,,100,16,20260822,2,64158,121.266,delivery-final3arm
+2026-08-25,final-assembly,s2605-rvv,spacemit-k3-picoitx,S=O2-scalar G=RVA23+PGO+defaults N=G-minus-sidecar latin-rotation,B,readrandom,8,20000000,,100,16,20260822,2,402261,15.883,nosidecar-final3arm
+2026-08-25,final-assembly,s2605-rvv,spacemit-k3-picoitx,S=O2-scalar G=RVA23+PGO+defaults N=G-minus-sidecar latin-rotation,A,seekrandom,8,20000000,,100,16,20260822,2,65270,120.790,nosidecar-final3arm
+2026-08-25,final-assembly,s2605-rvv,spacemit-k3-picoitx,S=O2-scalar G=RVA23+PGO+defaults N=G-minus-sidecar latin-rotation,B,readrandom,8,20000000,,100,16,20260822,2,363835,18.123,scalar-final3arm
+2026-08-25,final-assembly,s2605-rvv,spacemit-k3-picoitx,S=O2-scalar G=RVA23+PGO+defaults N=G-minus-sidecar latin-rotation,A,seekrandom,8,20000000,,100,16,20260822,2,55554,143.228,scalar-final3arm
+2026-08-25,final-assembly,s2605-rvv,spacemit-k3-picoitx,S=O2-scalar G=RVA23+PGO+defaults N=G-minus-sidecar latin-rotation,B,readrandom,8,20000000,,100,16,20260822,3,411543,15.512,nosidecar-final3arm
+2026-08-25,final-assembly,s2605-rvv,spacemit-k3-picoitx,S=O2-scalar G=RVA23+PGO+defaults N=G-minus-sidecar latin-rotation,A,seekrandom,8,20000000,,100,16,20260822,3,64231,121.471,nosidecar-final3arm
+2026-08-25,final-assembly,s2605-rvv,spacemit-k3-picoitx,S=O2-scalar G=RVA23+PGO+defaults N=G-minus-sidecar latin-rotation,B,readrandom,8,20000000,,100,16,20260822,3,359083,17.925,scalar-final3arm
+2026-08-25,final-assembly,s2605-rvv,spacemit-k3-picoitx,S=O2-scalar G=RVA23+PGO+defaults N=G-minus-sidecar latin-rotation,A,seekrandom,8,20000000,,100,16,20260822,3,72991,107.594,scalar-final3arm
+2026-08-25,final-assembly,s2605-rvv,spacemit-k3-picoitx,S=O2-scalar G=RVA23+PGO+defaults N=G-minus-sidecar latin-rotation,B,readrandom,8,20000000,,100,16,20260822,3,428268,15.174,delivery-final3arm
+2026-08-25,final-assembly,s2605-rvv,spacemit-k3-picoitx,S=O2-scalar G=RVA23+PGO+defaults N=G-minus-sidecar latin-rotation,A,seekrandom,8,20000000,,100,16,20260822,3,64013,123.224,delivery-final3arm
+2026-08-25,final-assembly,s2605-rvv,spacemit-k3-picoitx,S=O2-scalar G=RVA23+PGO+defaults N=G-minus-sidecar latin-rotation,B,readrandom,8,20000000,,100,16,20260822,4,347132,18.503,scalar-final3arm
+2026-08-25,final-assembly,s2605-rvv,spacemit-k3-picoitx,S=O2-scalar G=RVA23+PGO+defaults N=G-minus-sidecar latin-rotation,A,seekrandom,8,20000000,,100,16,20260822,4,54699,143.888,scalar-final3arm
+2026-08-25,final-assembly,s2605-rvv,spacemit-k3-picoitx,S=O2-scalar G=RVA23+PGO+defaults N=G-minus-sidecar latin-rotation,B,readrandom,8,20000000,,100,16,20260822,4,422560,15.007,delivery-final3arm
+2026-08-25,final-assembly,s2605-rvv,spacemit-k3-picoitx,S=O2-scalar G=RVA23+PGO+defaults N=G-minus-sidecar latin-rotation,A,seekrandom,8,20000000,,100,16,20260822,4,64634,122.329,delivery-final3arm
+2026-08-25,final-assembly,s2605-rvv,spacemit-k3-picoitx,S=O2-scalar G=RVA23+PGO+defaults N=G-minus-sidecar latin-rotation,B,readrandom,8,20000000,,100,16,20260822,4,419324,15.724,nosidecar-final3arm
+2026-08-25,final-assembly,s2605-rvv,spacemit-k3-picoitx,S=O2-scalar G=RVA23+PGO+defaults N=G-minus-sidecar latin-rotation,A,seekrandom,8,20000000,,100,16,20260822,4,63486,123.101,nosidecar-final3arm
+2026-08-25,final-assembly,s2605-rvv,spacemit-k3-picoitx,S=O2-scalar G=RVA23+PGO+defaults N=G-minus-sidecar latin-rotation,B,readrandom,8,20000000,,100,16,20260822,5,432997,14.959,delivery-final3arm
+2026-08-25,final-assembly,s2605-rvv,spacemit-k3-picoitx,S=O2-scalar G=RVA23+PGO+defaults N=G-minus-sidecar latin-rotation,A,seekrandom,8,20000000,,100,16,20260822,5,64494,121.583,delivery-final3arm
+2026-08-25,final-assembly,s2605-rvv,spacemit-k3-picoitx,S=O2-scalar G=RVA23+PGO+defaults N=G-minus-sidecar latin-rotation,B,readrandom,8,20000000,,100,16,20260822,5,403867,15.790,nosidecar-final3arm
+2026-08-25,final-assembly,s2605-rvv,spacemit-k3-picoitx,S=O2-scalar G=RVA23+PGO+defaults N=G-minus-sidecar latin-rotation,A,seekrandom,8,20000000,,100,16,20260822,5,62664,125.762,nosidecar-final3arm
+2026-08-25,final-assembly,s2605-rvv,spacemit-k3-picoitx,S=O2-scalar G=RVA23+PGO+defaults N=G-minus-sidecar latin-rotation,B,readrandom,8,20000000,,100,16,20260822,5,351964,18.315,scalar-final3arm
+2026-08-25,final-assembly,s2605-rvv,spacemit-k3-picoitx,S=O2-scalar G=RVA23+PGO+defaults N=G-minus-sidecar latin-rotation,A,seekrandom,8,20000000,,100,16,20260822,5,54193,146.068,scalar-final3arm
+2026-08-25,final-assembly,s2605-rvv,spacemit-k3-picoitx,S=O2-scalar G=RVA23+PGO+defaults N=G-minus-sidecar latin-rotation,B,readrandom,8,20000000,,100,16,20260822,6,412257,15.542,nosidecar-final3arm
+2026-08-25,final-assembly,s2605-rvv,spacemit-k3-picoitx,S=O2-scalar G=RVA23+PGO+defaults N=G-minus-sidecar latin-rotation,A,seekrandom,8,20000000,,100,16,20260822,6,62726,123.386,nosidecar-final3arm
+2026-08-25,final-assembly,s2605-rvv,spacemit-k3-picoitx,S=O2-scalar G=RVA23+PGO+defaults N=G-minus-sidecar latin-rotation,B,readrandom,8,20000000,,100,16,20260822,6,362590,18.327,scalar-final3arm
+2026-08-25,final-assembly,s2605-rvv,spacemit-k3-picoitx,S=O2-scalar G=RVA23+PGO+defaults N=G-minus-sidecar latin-rotation,A,seekrandom,8,20000000,,100,16,20260822,6,56124,139.907,scalar-final3arm
+2026-08-25,final-assembly,s2605-rvv,spacemit-k3-picoitx,S=O2-scalar G=RVA23+PGO+defaults N=G-minus-sidecar latin-rotation,B,readrandom,8,20000000,,100,16,20260822,6,472429,12.989,delivery-final3arm
+2026-08-25,final-assembly,s2605-rvv,spacemit-k3-picoitx,S=O2-scalar G=RVA23+PGO+defaults N=G-minus-sidecar latin-rotation,A,seekrandom,8,20000000,,100,16,20260822,6,64336,122.391,delivery-final3arm
+2026-08-25,final-assembly,s2605-rvv,spacemit-k3-picoitx,S=O2-scalar G=RVA23+PGO+defaults N=G-minus-sidecar latin-rotation,A,fillrandom,1,20000000,,100,16,20260822,1,69666,14.354,scalar-final3arm
+2026-08-25,final-assembly,s2605-rvv,spacemit-k3-picoitx,S=O2-scalar G=RVA23+PGO+defaults N=G-minus-sidecar latin-rotation,A,fillrandom,1,20000000,,100,16,20260822,1,78041,12.814,delivery-final3arm
+2026-08-25,final-assembly,s2605-rvv,spacemit-k3-picoitx,S=O2-scalar G=RVA23+PGO+defaults N=G-minus-sidecar latin-rotation,A,fillrandom,1,20000000,,100,16,20260822,1,68212,14.660,nosidecar-final3arm
+2026-08-25,final-assembly,s2605-rvv,spacemit-k3-picoitx,S=O2-scalar G=RVA23+PGO+defaults N=G-minus-sidecar latin-rotation,A,fillrandom,1,20000000,,100,16,20260822,2,62466,16.008,delivery-final3arm
+2026-08-25,final-assembly,s2605-rvv,spacemit-k3-picoitx,S=O2-scalar G=RVA23+PGO+defaults N=G-minus-sidecar latin-rotation,A,fillrandom,1,20000000,,100,16,20260822,2,66287,15.086,nosidecar-final3arm
+2026-08-25,final-assembly,s2605-rvv,spacemit-k3-picoitx,S=O2-scalar G=RVA23+PGO+defaults N=G-minus-sidecar latin-rotation,A,fillrandom,1,20000000,,100,16,20260822,2,61273,16.320,scalar-final3arm
+2026-08-25,final-assembly,s2605-rvv,spacemit-k3-picoitx,S=O2-scalar G=RVA23+PGO+defaults N=G-minus-sidecar latin-rotation,A,fillrandom,1,20000000,,100,16,20260822,3,66096,15.129,nosidecar-final3arm
+2026-08-25,final-assembly,s2605-rvv,spacemit-k3-picoitx,S=O2-scalar G=RVA23+PGO+defaults N=G-minus-sidecar latin-rotation,A,fillrandom,1,20000000,,100,16,20260822,3,59012,16.946,scalar-final3arm
+2026-08-25,final-assembly,s2605-rvv,spacemit-k3-picoitx,S=O2-scalar G=RVA23+PGO+defaults N=G-minus-sidecar latin-rotation,A,fillrandom,1,20000000,,100,16,20260822,3,62951,15.885,delivery-final3arm
+2026-08-25,final-assembly,s2605-rvv,spacemit-k3-picoitx,S=O2-scalar G=RVA23+PGO+defaults N=G-minus-sidecar latin-rotation,A,fillrandom,1,20000000,,100,16,20260822,4,54595,18.317,scalar-final3arm
+2026-08-25,final-assembly,s2605-rvv,spacemit-k3-picoitx,S=O2-scalar G=RVA23+PGO+defaults N=G-minus-sidecar latin-rotation,A,fillrandom,1,20000000,,100,16,20260822,4,69516,14.385,delivery-final3arm
+2026-08-25,final-assembly,s2605-rvv,spacemit-k3-picoitx,S=O2-scalar G=RVA23+PGO+defaults N=G-minus-sidecar latin-rotation,A,fillrandom,1,20000000,,100,16,20260822,4,70482,14.188,nosidecar-final3arm
+2026-08-25,final-assembly,s2605-rvv,spacemit-k3-picoitx,S=O2-scalar G=RVA23+PGO+defaults N=G-minus-sidecar latin-rotation,B,readrandom,1,20000000,,100,16,20260822,1,69931,14.300,scalar-final3arm
+2026-08-25,final-assembly,s2605-rvv,spacemit-k3-picoitx,S=O2-scalar G=RVA23+PGO+defaults N=G-minus-sidecar latin-rotation,A,seekrandom,1,20000000,,100,16,20260822,1,12291,81.360,scalar-final3arm
+2026-08-25,final-assembly,s2605-rvv,spacemit-k3-picoitx,S=O2-scalar G=RVA23+PGO+defaults N=G-minus-sidecar latin-rotation,B,readrandom,1,20000000,,100,16,20260822,1,88995,11.237,delivery-final3arm
+2026-08-25,final-assembly,s2605-rvv,spacemit-k3-picoitx,S=O2-scalar G=RVA23+PGO+defaults N=G-minus-sidecar latin-rotation,A,seekrandom,1,20000000,,100,16,20260822,1,14960,66.843,delivery-final3arm
+2026-08-25,final-assembly,s2605-rvv,spacemit-k3-picoitx,S=O2-scalar G=RVA23+PGO+defaults N=G-minus-sidecar latin-rotation,B,readrandom,1,20000000,,100,16,20260822,2,70377,14.209,scalar-final3arm
+2026-08-25,final-assembly,s2605-rvv,spacemit-k3-picoitx,S=O2-scalar G=RVA23+PGO+defaults N=G-minus-sidecar latin-rotation,A,seekrandom,1,20000000,,100,16,20260822,2,12183,82.081,scalar-final3arm
+2026-08-25,final-assembly,s2605-rvv,spacemit-k3-picoitx,S=O2-scalar G=RVA23+PGO+defaults N=G-minus-sidecar latin-rotation,B,readrandom,1,20000000,,100,16,20260822,2,89235,11.206,delivery-final3arm
+2026-08-25,final-assembly,s2605-rvv,spacemit-k3-picoitx,S=O2-scalar G=RVA23+PGO+defaults N=G-minus-sidecar latin-rotation,A,seekrandom,1,20000000,,100,16,20260822,2,14997,66.676,delivery-final3arm
+2026-08-25,final-assembly,s2605-rvv,spacemit-k3-picoitx,S=O2-scalar G=RVA23+PGO+defaults N=G-minus-sidecar latin-rotation,B,readrandom,1,20000000,,100,16,20260822,3,70070,14.271,scalar-final3arm
+2026-08-25,final-assembly,s2605-rvv,spacemit-k3-picoitx,S=O2-scalar G=RVA23+PGO+defaults N=G-minus-sidecar latin-rotation,A,seekrandom,1,20000000,,100,16,20260822,3,12227,81.784,scalar-final3arm
+2026-08-25,final-assembly,s2605-rvv,spacemit-k3-picoitx,S=O2-scalar G=RVA23+PGO+defaults N=G-minus-sidecar latin-rotation,B,readrandom,1,20000000,,100,16,20260822,3,90162,11.091,delivery-final3arm
+2026-08-25,final-assembly,s2605-rvv,spacemit-k3-picoitx,S=O2-scalar G=RVA23+PGO+defaults N=G-minus-sidecar latin-rotation,A,seekrandom,1,20000000,,100,16,20260822,3,15158,65.970,delivery-final3arm
+2026-08-26,sidecar-retest,s2605-rvv,spacemit-k3-picoitx,G2/N2 gated-sidecar separate-PGO,.,.,.,20000000,,100,16,20260822,1,586419,10.332,scr-G2-Bread
+2026-08-26,sidecar-retest,s2605-rvv,spacemit-k3-picoitx,G2/N2 gated-sidecar separate-PGO,.,.,.,20000000,,100,16,20260822,1,558098,10.695,scr-N2-Bread
+2026-08-26,sidecar-retest,s2605-rvv,spacemit-k3-picoitx,G2/N2 gated-sidecar separate-PGO,.,.,.,20000000,,100,16,20260822,2,558165,10.753,scr-N2-Bread
+2026-08-26,sidecar-retest,s2605-rvv,spacemit-k3-picoitx,G2/N2 gated-sidecar separate-PGO,.,.,.,20000000,,100,16,20260822,2,583266,10.378,scr-G2-Bread
+2026-08-26,sidecar-retest,s2605-rvv,spacemit-k3-picoitx,G2/N2 gated-sidecar separate-PGO,.,.,.,20000000,,100,16,20260822,3,582417,10.366,scr-G2-Bread
+2026-08-26,sidecar-retest,s2605-rvv,spacemit-k3-picoitx,G2/N2 gated-sidecar separate-PGO,.,.,.,20000000,,100,16,20260822,3,569629,10.575,scr-N2-Bread
+2026-08-26,sidecar-retest,s2605-rvv,spacemit-k3-picoitx,G2/N2 gated-sidecar separate-PGO,.,.,.,20000000,,100,16,20260822,4,551158,10.798,scr-N2-Bread
+2026-08-26,sidecar-retest,s2605-rvv,spacemit-k3-picoitx,G2/N2 gated-sidecar separate-PGO,.,.,.,20000000,,100,16,20260822,4,579656,10.411,scr-G2-Bread
+2026-08-26,sidecar-retest,s2605-rvv,spacemit-k3-picoitx,G2/N2 gated-sidecar separate-PGO,.,.,.,20000000,,100,16,20260822,5,580236,10.371,scr-G2-Bread
+2026-08-26,sidecar-retest,s2605-rvv,spacemit-k3-picoitx,G2/N2 gated-sidecar separate-PGO,.,.,.,20000000,,100,16,20260822,5,568575,10.614,scr-N2-Bread
+2026-08-26,sidecar-retest,s2605-rvv,spacemit-k3-picoitx,G2/N2 gated-sidecar separate-PGO,.,.,.,20000000,,100,16,20260822,6,558105,10.747,scr-N2-Bread
+2026-08-26,sidecar-retest,s2605-rvv,spacemit-k3-picoitx,G2/N2 gated-sidecar separate-PGO,.,.,.,20000000,,100,16,20260822,6,561583,10.555,scr-G2-Bread
+2026-08-26,sidecar-retest,s2605-rvv,spacemit-k3-picoitx,G2/N2 gated-sidecar separate-PGO,.,.,.,20000000,,100,16,20260822,1,78287,12.773,scr-G2-fill
+2026-08-26,sidecar-retest,s2605-rvv,spacemit-k3-picoitx,G2/N2 gated-sidecar separate-PGO,.,.,.,20000000,,100,16,20260822,1,79801,12.531,scr-N2-fill
+2026-08-26,sidecar-retest,s2605-rvv,spacemit-k3-picoitx,G2/N2 gated-sidecar separate-PGO,.,.,.,20000000,,100,16,20260822,2,79544,12.572,scr-N2-fill
+2026-08-26,sidecar-retest,s2605-rvv,spacemit-k3-picoitx,G2/N2 gated-sidecar separate-PGO,.,.,.,20000000,,100,16,20260822,2,76527,13.067,scr-G2-fill
+2026-08-26,sidecar-retest,s2605-rvv,spacemit-k3-picoitx,G2/N2 gated-sidecar separate-PGO,.,.,.,20000000,,100,16,20260822,3,77333,12.931,scr-G2-fill
+2026-08-26,sidecar-retest,s2605-rvv,spacemit-k3-picoitx,G2/N2 gated-sidecar separate-PGO,.,.,.,20000000,,100,16,20260822,3,78443,12.748,scr-N2-fill
+2026-08-26,sidecar-retest,s2605-rvv,spacemit-k3-picoitx,G2/N2 gated-sidecar separate-PGO,.,.,.,20000000,,100,16,20260822,4,80672,12.396,scr-N2-fill
+2026-08-26,sidecar-retest,s2605-rvv,spacemit-k3-picoitx,G2/N2 gated-sidecar separate-PGO,.,.,.,20000000,,100,16,20260822,4,79409,12.593,scr-G2-fill
+2026-08-26,sidecar-retest,s2605-rvv,spacemit-k3-picoitx,G2/N2 gated-sidecar separate-PGO,.,.,.,20000000,,100,16,20260822,5,77454,12.911,scr-G2-fill
+2026-08-26,sidecar-retest,s2605-rvv,spacemit-k3-picoitx,G2/N2 gated-sidecar separate-PGO,.,.,.,20000000,,100,16,20260822,5,80410,12.436,scr-N2-fill
+2026-08-26,sidecar-retest,s2605-rvv,spacemit-k3-picoitx,G2/N2 gated-sidecar separate-PGO,.,.,.,20000000,,100,16,20260822,6,74022,13.509,scr-N2-fill
+2026-08-26,sidecar-retest,s2605-rvv,spacemit-k3-picoitx,G2/N2 gated-sidecar separate-PGO,.,.,.,20000000,,100,16,20260822,6,80390,12.439,scr-G2-fill
+2026-08-26,sidecar-falsify,s2605-rvv,spacemit-k3-picoitx,GP/NP no-PGO identical-flags,.,.,.,20000000,,100,16,20260822,1,74499,13.423,scf-GP-fill
+2026-08-26,sidecar-falsify,s2605-rvv,spacemit-k3-picoitx,GP/NP no-PGO identical-flags,.,.,.,20000000,,100,16,20260822,1,71336,14.018,scf-NP-fill
+2026-08-26,sidecar-falsify,s2605-rvv,spacemit-k3-picoitx,GP/NP no-PGO identical-flags,.,.,.,20000000,,100,16,20260822,2,75150,13.307,scf-NP-fill
+2026-08-26,sidecar-falsify,s2605-rvv,spacemit-k3-picoitx,GP/NP no-PGO identical-flags,.,.,.,20000000,,100,16,20260822,2,78632,12.717,scf-GP-fill
+2026-08-26,sidecar-falsify,s2605-rvv,spacemit-k3-picoitx,GP/NP no-PGO identical-flags,.,.,.,20000000,,100,16,20260822,3,77409,12.918,scf-GP-fill
+2026-08-26,sidecar-falsify,s2605-rvv,spacemit-k3-picoitx,GP/NP no-PGO identical-flags,.,.,.,20000000,,100,16,20260822,3,72948,13.708,scf-NP-fill
+2026-08-26,sidecar-falsify,s2605-rvv,spacemit-k3-picoitx,GP/NP no-PGO identical-flags,.,.,.,20000000,,100,16,20260822,4,79599,12.563,scf-NP-fill
+2026-08-26,sidecar-falsify,s2605-rvv,spacemit-k3-picoitx,GP/NP no-PGO identical-flags,.,.,.,20000000,,100,16,20260822,4,79331,12.605,scf-GP-fill
+2026-08-26,sidecar-falsify,s2605-rvv,spacemit-k3-picoitx,GP/NP no-PGO identical-flags,.,.,.,20000000,,100,16,20260822,5,75548,13.236,scf-GP-fill
+2026-08-26,sidecar-falsify,s2605-rvv,spacemit-k3-picoitx,GP/NP no-PGO identical-flags,.,.,.,20000000,,100,16,20260822,5,77209,12.952,scf-NP-fill
+2026-08-26,sidecar-falsify,s2605-rvv,spacemit-k3-picoitx,GP/NP no-PGO identical-flags,.,.,.,20000000,,100,16,20260822,6,74910,13.349,scf-NP-fill
+2026-08-26,sidecar-falsify,s2605-rvv,spacemit-k3-picoitx,GP/NP no-PGO identical-flags,.,.,.,20000000,,100,16,20260822,6,75246,13.290,scf-GP-fill
+2026-08-26,sidecar-falsify,s2605-rvv,spacemit-k3-picoitx,GP/NP no-PGO identical-flags,.,.,.,20000000,,100,16,20260822,1,508806,11.851,scf-GP-Bread
+2026-08-26,sidecar-falsify,s2605-rvv,spacemit-k3-picoitx,GP/NP no-PGO identical-flags,.,.,.,20000000,,100,16,20260822,1,495195,11.947,scf-NP-Bread
+2026-08-26,sidecar-falsify,s2605-rvv,spacemit-k3-picoitx,GP/NP no-PGO identical-flags,.,.,.,20000000,,100,16,20260822,2,496366,12.040,scf-NP-Bread
+2026-08-26,sidecar-falsify,s2605-rvv,spacemit-k3-picoitx,GP/NP no-PGO identical-flags,.,.,.,20000000,,100,16,20260822,2,506700,11.728,scf-GP-Bread
+2026-08-26,sidecar-falsify,s2605-rvv,spacemit-k3-picoitx,GP/NP no-PGO identical-flags,.,.,.,20000000,,100,16,20260822,3,511658,11.804,scf-GP-Bread
+2026-08-26,sidecar-falsify,s2605-rvv,spacemit-k3-picoitx,GP/NP no-PGO identical-flags,.,.,.,20000000,,100,16,20260822,3,287226,21.829,scf-NP-Bread
+2026-08-26,sidecar-falsify,s2605-rvv,spacemit-k3-picoitx,GP/NP no-PGO identical-flags,.,.,.,20000000,,100,16,20260822,4,323868,20.261,scf-NP-Bread
+2026-08-26,sidecar-falsify,s2605-rvv,spacemit-k3-picoitx,GP/NP no-PGO identical-flags,.,.,.,20000000,,100,16,20260822,4,511169,11.792,scf-GP-Bread
+2026-08-26,sidecar-falsify,s2605-rvv,spacemit-k3-picoitx,GP/NP no-PGO identical-flags,.,.,.,20000000,,100,16,20260822,5,505935,11.785,scf-GP-Bread
+2026-08-26,sidecar-falsify,s2605-rvv,spacemit-k3-picoitx,GP/NP no-PGO identical-flags,.,.,.,20000000,,100,16,20260822,5,492678,12.064,scf-NP-Bread
+2026-08-26,sidecar-falsify,s2605-rvv,spacemit-k3-picoitx,GP/NP no-PGO identical-flags,.,.,.,20000000,,100,16,20260822,6,494726,12.028,scf-NP-Bread
+2026-08-26,sidecar-falsify,s2605-rvv,spacemit-k3-picoitx,GP/NP no-PGO identical-flags,.,.,.,20000000,,100,16,20260822,6,420939,14.680,scf-GP-Bread
+2026-08-29,board2-k3-16g,s2605-rvv,spacemit-k3-16g,crcbench three-tier userspace-governor,micro,crc32c-4k,1,,,,,,1,4922,,zbc-scalar 6.43x vs slice8 765; zvbc 5623 (7.35x)
+2026-08-29,board2-k3-16g,s2605-rvv,spacemit-k3-16g,crcbench three-tier userspace-governor,micro,crc32c-64k,1,,,,,,1,5360,,zbc-scalar 7.00x vs slice8 766; zvbc 9865 (12.88x)
+2026-08-29,k3-board,s2605-rvv,spacemit-k3-8g-nvme,rocketmq-matrix-v5b s1024 rvv-s1024-backlog-ab,rocketmq,send-tps-median,8,,,,,,1,4897,,cell=rvv-s1024-backlog-ab put=1763354 backlog_final=0 drain_s=0 avgRT=1.632 consTPS-median=4812.0 samples-drop-first-60s protocol=v5b-no-warmup
+2026-08-29,k3-board,s2605-rvv,spacemit-k3-8g-nvme,rocketmq-matrix-v5b s1024 rvv-s1024-backlog-ba,rocketmq,send-tps-median,8,,,,,,1,4699,,cell=rvv-s1024-backlog-ba put=1632753 backlog_final=0 drain_s=0 avgRT=1.7015 consTPS-median=3694.5 samples-drop-first-60s protocol=v5b-no-warmup
+2026-08-29,k3-board,s2605-rvv,spacemit-k3-8g-nvme,rocketmq-matrix-v5b s1024 rvv-s1024-normal-ab,rocketmq,send-tps-median,8,,,,,,1,4900,,cell=rvv-s1024-normal-ab put=1366854 backlog_final=0 drain_s=0 avgRT=1.631 consTPS-median=4889 samples-drop-first-60s protocol=v5b-no-warmup
+2026-08-29,k3-board,s2605-rvv,spacemit-k3-8g-nvme,rocketmq-matrix-v5b s1024 rvv-s1024-normal-ba,rocketmq,send-tps-median,8,,,,,,1,4922,,cell=rvv-s1024-normal-ba put=1372553 backlog_final=0 drain_s=0 avgRT=1.624 consTPS-median=4897 samples-drop-first-60s protocol=v5b-no-warmup
+2026-08-29,k3-board,s2605-rvv,spacemit-k3-8g-nvme,rocketmq-matrix-v5b s1024 scalar-s1024-backlog-ab,rocketmq,send-tps-median,8,,,,,,1,4886,,cell=scalar-s1024-backlog-ab put=1674789 backlog_final=0 drain_s=0 avgRT=1.635 consTPS-median=4788.0 samples-drop-first-60s protocol=v5b-no-warmup
+2026-08-29,k3-board,s2605-rvv,spacemit-k3-8g-nvme,rocketmq-matrix-v5b s1024 scalar-s1024-backlog-ba,rocketmq,send-tps-median,8,,,,,,1,4851,,cell=scalar-s1024-backlog-ba put=1713280 backlog_final=0 drain_s=0 avgRT=1.648 consTPS-median=4752.0 samples-drop-first-60s protocol=v5b-no-warmup
+2026-08-29,k3-board,s2605-rvv,spacemit-k3-8g-nvme,rocketmq-matrix-v5b s1024 scalar-s1024-normal-ab,rocketmq,send-tps-median,8,,,,,,1,4957,,cell=scalar-s1024-normal-ab put=1384817 backlog_final=0 drain_s=0 avgRT=1.613 consTPS-median=4941 samples-drop-first-60s protocol=v5b-no-warmup
+2026-08-29,k3-board,s2605-rvv,spacemit-k3-8g-nvme,rocketmq-matrix-v5b s1024 scalar-s1024-normal-ba,rocketmq,send-tps-median,8,,,,,,1,4911,,cell=scalar-s1024-normal-ba put=1372728 backlog_final=0 drain_s=0 avgRT=1.628 consTPS-median=4876 samples-drop-first-60s protocol=v5b-no-warmup
+2026-08-29,k3-board,s2605-rvv,spacemit-k3-8g-nvme,rocketmq-matrix-v6.2 rvv-s131072-normal-ab,rocketmq,send-tps-median,8,,,,,,1,1361,,cell=rvv-s131072-normal-ab put=372144 backlog_final=0 drain_s=0 send_failed_60s=0 avgRT=5.852 consTPS-median=1282 warmup45s jit-exclude tmpreap
+2026-08-29,k3-board,s2605-rvv,spacemit-k3-8g-nvme,rocketmq-matrix-v6.2 rvv-s131072-normal-ba,rocketmq,send-tps-median,8,,,,,,1,1383,,cell=rvv-s131072-normal-ba put=370161 backlog_final=0 drain_s=0 send_failed_60s=0 avgRT=5.767 consTPS-median=1356 warmup45s jit-exclude tmpreap
+2026-08-29,k3-board,s2605-rvv,spacemit-k3-8g-nvme,rocketmq-matrix-v6.2 rvv-s16384-backlog-ab,rocketmq,send-tps-median,8,,,,,,1,3401,,cell=rvv-s16384-backlog-ab put=1080710 backlog_final=0 drain_s=0 send_failed_60s=0 avgRT=2.351 consTPS-median=3122 warmup45s jit-exclude tmpreap
+2026-08-29,k3-board,s2605-rvv,spacemit-k3-8g-nvme,rocketmq-matrix-v6.2 rvv-s16384-backlog-ba,rocketmq,send-tps-median,8,,,,,,1,3190,,cell=rvv-s16384-backlog-ba put=1099573 backlog_final=0 drain_s=0 send_failed_60s=0 avgRT=2.501 consTPS-median=3006 warmup45s jit-exclude tmpreap
+2026-08-29,k3-board,s2605-rvv,spacemit-k3-8g-nvme,rocketmq-matrix-v6.1 rvv-s16384-normal-ab,rocketmq,send-tps-median,8,,,,,,1,3642,,cell=rvv-s16384-normal-ab put=981774 backlog_final=0 drain_s=0 send_failed_60s=0 avgRT=2.194 consTPS-median=3586 warmup45s jit-exclude tmpreap
+2026-08-29,k3-board,s2605-rvv,spacemit-k3-8g-nvme,rocketmq-matrix-v6.2 rvv-s16384-normal-ba,rocketmq,send-tps-median,8,,,,,,1,3670,,cell=rvv-s16384-normal-ba put=979494 backlog_final=0 drain_s=0 send_failed_60s=0 avgRT=2.177 consTPS-median=3628 warmup45s jit-exclude tmpreap
+2026-08-29,k3-board,s2605-rvv,spacemit-k3-8g-nvme,rocketmq-matrix-v6.2 scalar-s131072-normal-ab,rocketmq,send-tps-median,8,,,,,,1,1355,,cell=scalar-s131072-normal-ab put=370465 backlog_final=0 drain_s=0 send_failed_60s=0 avgRT=5.891 consTPS-median=1305 warmup45s jit-exclude tmpreap
+2026-08-29,k3-board,s2605-rvv,spacemit-k3-8g-nvme,rocketmq-matrix-v6.2 scalar-s131072-normal-ba,rocketmq,send-tps-median,8,,,,,,1,1379,,cell=scalar-s131072-normal-ba put=367874 backlog_final=0 drain_s=0 send_failed_60s=1 avgRT=5.787 consTPS-median=1342 warmup45s jit-exclude tmpreap
+2026-08-29,k3-board,s2605-rvv,spacemit-k3-8g-nvme,rocketmq-matrix-v6.2 scalar-s16384-backlog-ab,rocketmq,send-tps-median,8,,,,,,1,3081,,cell=scalar-s16384-backlog-ab put=1090378 backlog_final=0 drain_s=0 send_failed_60s=0 avgRT=2.593 consTPS-median=3008 warmup45s jit-exclude tmpreap
+2026-08-29,k3-board,s2605-rvv,spacemit-k3-8g-nvme,rocketmq-matrix-v6.2 scalar-s16384-backlog-ba,rocketmq,send-tps-median,8,,,,,,1,3141,,cell=scalar-s16384-backlog-ba put=1082316 backlog_final=0 drain_s=0 send_failed_60s=0 avgRT=2.535 consTPS-median=3044 warmup45s jit-exclude tmpreap
+2026-08-29,k3-board,s2605-rvv,spacemit-k3-8g-nvme,rocketmq-matrix-v6.1 scalar-s16384-normal-ab,rocketmq,send-tps-median,8,,,,,,1,3676,,cell=scalar-s16384-normal-ab put=997060 backlog_final=0 drain_s=0 send_failed_60s=0 avgRT=2.174 consTPS-median=3578 warmup45s jit-exclude tmpreap
+2026-08-29,k3-board,s2605-rvv,spacemit-k3-8g-nvme,rocketmq-matrix-v6.2 scalar-s16384-normal-ba,rocketmq,send-tps-median,8,,,,,,1,3647,,cell=scalar-s16384-normal-ba put=994122 backlog_final=0 drain_s=0 send_failed_60s=0 avgRT=2.192 consTPS-median=3538 warmup45s jit-exclude tmpreap
+2026-08-29,k3-board,s2605-rvv,spacemit-k3-8g-nvme,rocketmq-matrix-v6.3 scalar-s131072-backlog-ab,rocketmq,send-tps-median,4,,,,,,1,1154,,cell=scalar-s131072-backlog-ab put=340078 backlog_final=0 drain_s=15 send_failed_60s=0 avgRT=3.45 consTPS-median=2131 w4-preregistered warmup45s
+2026-08-29,k3-board,s2605-rvv,spacemit-k3-8g-nvme,rocketmq-matrix-v6.3 rvv-s131072-backlog-ab,rocketmq,send-tps-median,4,,,,,,1,902,,cell=rvv-s131072-backlog-ab put=326236 backlog_final=0 drain_s=0 send_failed_60s=0 avgRT=3.946 consTPS-median=2603 w4-preregistered warmup45s
+2026-08-29,k3-board,s2605-rvv,spacemit-k3-8g-nvme,rocketmq-matrix-v6.3 rvv-s131072-backlog-ba,rocketmq,send-tps-median,4,,,,,,1,462,,cell=rvv-s131072-backlog-ba put=306237 backlog_final=0 drain_s=0 send_failed_60s=0 avgRT=8.641 consTPS-median=2778 w4-preregistered warmup45s
+2026-08-29,k3-board,s2605-rvv,spacemit-k3-8g-nvme,rocketmq-matrix-v6.3 scalar-s131072-backlog-ba,rocketmq,send-tps-median,4,,,,,,1,512,,cell=scalar-s131072-backlog-ba put=317741 backlog_final=0 drain_s=0 send_failed_60s=0 avgRT=7.778 consTPS-median=2917 w4-preregistered warmup45s
+2026-08-29,sp-control,s2605-rvv,spacemit-k3-picoitx-quiesced,S0=stock-eq-O2 SP=S0+O3PGO GP=delivery latin-rotation sddm-off idle100,B,readrandom,8,20000000,,100,16,20260822,1,440881,,S0-Bread
+2026-08-29,sp-control,s2605-rvv,spacemit-k3-picoitx-quiesced,S0=stock-eq-O2 SP=S0+O3PGO GP=delivery latin-rotation sddm-off idle100,A,seekrandom,8,20000000,,100,16,20260822,1,52634,,S0-Aseek
+2026-08-29,sp-control,s2605-rvv,spacemit-k3-picoitx-quiesced,S0=stock-eq-O2 SP=S0+O3PGO GP=delivery latin-rotation sddm-off idle100,B,readrandom,8,20000000,,100,16,20260822,1,511590,,SP-Bread
+2026-08-29,sp-control,s2605-rvv,spacemit-k3-picoitx-quiesced,S0=stock-eq-O2 SP=S0+O3PGO GP=delivery latin-rotation sddm-off idle100,A,seekrandom,8,20000000,,100,16,20260822,1,92790,,SP-Aseek
+2026-08-29,sp-control,s2605-rvv,spacemit-k3-picoitx-quiesced,S0=stock-eq-O2 SP=S0+O3PGO GP=delivery latin-rotation sddm-off idle100,B,readrandom,8,20000000,,100,16,20260822,1,498332,,GP-Bread
+2026-08-29,sp-control,s2605-rvv,spacemit-k3-picoitx-quiesced,S0=stock-eq-O2 SP=S0+O3PGO GP=delivery latin-rotation sddm-off idle100,A,seekrandom,8,20000000,,100,16,20260822,1,83768,,GP-Aseek
+2026-08-29,sp-control,s2605-rvv,spacemit-k3-picoitx-quiesced,S0=stock-eq-O2 SP=S0+O3PGO GP=delivery latin-rotation sddm-off idle100,B,readrandom,8,20000000,,100,16,20260822,2,520681,,SP-Bread
+2026-08-29,sp-control,s2605-rvv,spacemit-k3-picoitx-quiesced,S0=stock-eq-O2 SP=S0+O3PGO GP=delivery latin-rotation sddm-off idle100,A,seekrandom,8,20000000,,100,16,20260822,2,92294,,SP-Aseek
+2026-08-29,sp-control,s2605-rvv,spacemit-k3-picoitx-quiesced,S0=stock-eq-O2 SP=S0+O3PGO GP=delivery latin-rotation sddm-off idle100,B,readrandom,8,20000000,,100,16,20260822,2,489683,,GP-Bread
+2026-08-29,sp-control,s2605-rvv,spacemit-k3-picoitx-quiesced,S0=stock-eq-O2 SP=S0+O3PGO GP=delivery latin-rotation sddm-off idle100,A,seekrandom,8,20000000,,100,16,20260822,2,83568,,GP-Aseek
+2026-08-29,sp-control,s2605-rvv,spacemit-k3-picoitx-quiesced,S0=stock-eq-O2 SP=S0+O3PGO GP=delivery latin-rotation sddm-off idle100,B,readrandom,8,20000000,,100,16,20260822,2,441749,,S0-Bread
+2026-08-29,sp-control,s2605-rvv,spacemit-k3-picoitx-quiesced,S0=stock-eq-O2 SP=S0+O3PGO GP=delivery latin-rotation sddm-off idle100,A,seekrandom,8,20000000,,100,16,20260822,2,80297,,S0-Aseek
+2026-08-29,sp-control,s2605-rvv,spacemit-k3-picoitx-quiesced,S0=stock-eq-O2 SP=S0+O3PGO GP=delivery latin-rotation sddm-off idle100,B,readrandom,8,20000000,,100,16,20260822,3,495439,,GP-Bread
+2026-08-29,sp-control,s2605-rvv,spacemit-k3-picoitx-quiesced,S0=stock-eq-O2 SP=S0+O3PGO GP=delivery latin-rotation sddm-off idle100,A,seekrandom,8,20000000,,100,16,20260822,3,83899,,GP-Aseek
+2026-08-29,sp-control,s2605-rvv,spacemit-k3-picoitx-quiesced,S0=stock-eq-O2 SP=S0+O3PGO GP=delivery latin-rotation sddm-off idle100,B,readrandom,8,20000000,,100,16,20260822,3,442506,,S0-Bread
+2026-08-29,sp-control,s2605-rvv,spacemit-k3-picoitx-quiesced,S0=stock-eq-O2 SP=S0+O3PGO GP=delivery latin-rotation sddm-off idle100,A,seekrandom,8,20000000,,100,16,20260822,3,81446,,S0-Aseek
+2026-08-29,sp-control,s2605-rvv,spacemit-k3-picoitx-quiesced,S0=stock-eq-O2 SP=S0+O3PGO GP=delivery latin-rotation sddm-off idle100,B,readrandom,8,20000000,,100,16,20260822,3,498610,,SP-Bread
+2026-08-29,sp-control,s2605-rvv,spacemit-k3-picoitx-quiesced,S0=stock-eq-O2 SP=S0+O3PGO GP=delivery latin-rotation sddm-off idle100,A,seekrandom,8,20000000,,100,16,20260822,3,91498,,SP-Aseek
+2026-08-29,sp-control,s2605-rvv,spacemit-k3-picoitx-quiesced,S0=stock-eq-O2 SP=S0+O3PGO GP=delivery latin-rotation sddm-off idle100,B,readrandom,8,20000000,,100,16,20260822,4,450643,,S0-Bread
+2026-08-29,sp-control,s2605-rvv,spacemit-k3-picoitx-quiesced,S0=stock-eq-O2 SP=S0+O3PGO GP=delivery latin-rotation sddm-off idle100,A,seekrandom,8,20000000,,100,16,20260822,4,79544,,S0-Aseek
+2026-08-29,sp-control,s2605-rvv,spacemit-k3-picoitx-quiesced,S0=stock-eq-O2 SP=S0+O3PGO GP=delivery latin-rotation sddm-off idle100,B,readrandom,8,20000000,,100,16,20260822,4,507971,,SP-Bread
+2026-08-29,sp-control,s2605-rvv,spacemit-k3-picoitx-quiesced,S0=stock-eq-O2 SP=S0+O3PGO GP=delivery latin-rotation sddm-off idle100,A,seekrandom,8,20000000,,100,16,20260822,4,92475,,SP-Aseek
+2026-08-29,sp-control,s2605-rvv,spacemit-k3-picoitx-quiesced,S0=stock-eq-O2 SP=S0+O3PGO GP=delivery latin-rotation sddm-off idle100,B,readrandom,8,20000000,,100,16,20260822,4,487848,,GP-Bread
+2026-08-29,sp-control,s2605-rvv,spacemit-k3-picoitx-quiesced,S0=stock-eq-O2 SP=S0+O3PGO GP=delivery latin-rotation sddm-off idle100,A,seekrandom,8,20000000,,100,16,20260822,4,82962,,GP-Aseek
+2026-08-29,sp-control,s2605-rvv,spacemit-k3-picoitx-quiesced,S0=stock-eq-O2 SP=S0+O3PGO GP=delivery latin-rotation sddm-off idle100,B,readrandom,8,20000000,,100,16,20260822,5,507468,,SP-Bread
+2026-08-29,sp-control,s2605-rvv,spacemit-k3-picoitx-quiesced,S0=stock-eq-O2 SP=S0+O3PGO GP=delivery latin-rotation sddm-off idle100,A,seekrandom,8,20000000,,100,16,20260822,5,90131,,SP-Aseek
+2026-08-29,sp-control,s2605-rvv,spacemit-k3-picoitx-quiesced,S0=stock-eq-O2 SP=S0+O3PGO GP=delivery latin-rotation sddm-off idle100,B,readrandom,8,20000000,,100,16,20260822,5,478016,,GP-Bread
+2026-08-29,sp-control,s2605-rvv,spacemit-k3-picoitx-quiesced,S0=stock-eq-O2 SP=S0+O3PGO GP=delivery latin-rotation sddm-off idle100,A,seekrandom,8,20000000,,100,16,20260822,5,82423,,GP-Aseek
+2026-08-29,sp-control,s2605-rvv,spacemit-k3-picoitx-quiesced,S0=stock-eq-O2 SP=S0+O3PGO GP=delivery latin-rotation sddm-off idle100,B,readrandom,8,20000000,,100,16,20260822,5,443270,,S0-Bread
+2026-08-29,sp-control,s2605-rvv,spacemit-k3-picoitx-quiesced,S0=stock-eq-O2 SP=S0+O3PGO GP=delivery latin-rotation sddm-off idle100,A,seekrandom,8,20000000,,100,16,20260822,5,79683,,S0-Aseek
+2026-08-29,sp-control,s2605-rvv,spacemit-k3-picoitx-quiesced,S0=stock-eq-O2 SP=S0+O3PGO GP=delivery latin-rotation sddm-off idle100,B,readrandom,8,20000000,,100,16,20260822,6,489219,,GP-Bread
+2026-08-29,sp-control,s2605-rvv,spacemit-k3-picoitx-quiesced,S0=stock-eq-O2 SP=S0+O3PGO GP=delivery latin-rotation sddm-off idle100,A,seekrandom,8,20000000,,100,16,20260822,6,83090,,GP-Aseek
+2026-08-29,sp-control,s2605-rvv,spacemit-k3-picoitx-quiesced,S0=stock-eq-O2 SP=S0+O3PGO GP=delivery latin-rotation sddm-off idle100,B,readrandom,8,20000000,,100,16,20260822,6,445516,,S0-Bread
+2026-08-29,sp-control,s2605-rvv,spacemit-k3-picoitx-quiesced,S0=stock-eq-O2 SP=S0+O3PGO GP=delivery latin-rotation sddm-off idle100,A,seekrandom,8,20000000,,100,16,20260822,6,78977,,S0-Aseek
+2026-08-29,sp-control,s2605-rvv,spacemit-k3-picoitx-quiesced,S0=stock-eq-O2 SP=S0+O3PGO GP=delivery latin-rotation sddm-off idle100,B,readrandom,8,20000000,,100,16,20260822,6,517131,,SP-Bread
+2026-08-29,sp-control,s2605-rvv,spacemit-k3-picoitx-quiesced,S0=stock-eq-O2 SP=S0+O3PGO GP=delivery latin-rotation sddm-off idle100,A,seekrandom,8,20000000,,100,16,20260822,6,92178,,SP-Aseek
+2026-08-29,sp-control,s2605-rvv,spacemit-k3-picoitx-quiesced,S0=stock-eq-O2 SP=S0+O3PGO GP=delivery latin-rotation sddm-off idle100,B,fillrandom,1,20000000,,100,16,20260822,1,74183,,S0-fill
+2026-08-29,sp-control,s2605-rvv,spacemit-k3-picoitx-quiesced,S0=stock-eq-O2 SP=S0+O3PGO GP=delivery latin-rotation sddm-off idle100,B,fillrandom,1,20000000,,100,16,20260822,1,79618,,SP-fill
+2026-08-29,sp-control,s2605-rvv,spacemit-k3-picoitx-quiesced,S0=stock-eq-O2 SP=S0+O3PGO GP=delivery latin-rotation sddm-off idle100,B,fillrandom,1,20000000,,100,16,20260822,1,72027,,GP-fill
+2026-08-29,sp-control,s2605-rvv,spacemit-k3-picoitx-quiesced,S0=stock-eq-O2 SP=S0+O3PGO GP=delivery latin-rotation sddm-off idle100,B,fillrandom,1,20000000,,100,16,20260822,2,76341,,SP-fill
+2026-08-29,sp-control,s2605-rvv,spacemit-k3-picoitx-quiesced,S0=stock-eq-O2 SP=S0+O3PGO GP=delivery latin-rotation sddm-off idle100,B,fillrandom,1,20000000,,100,16,20260822,2,72767,,GP-fill
+2026-08-29,sp-control,s2605-rvv,spacemit-k3-picoitx-quiesced,S0=stock-eq-O2 SP=S0+O3PGO GP=delivery latin-rotation sddm-off idle100,B,fillrandom,1,20000000,,100,16,20260822,2,64500,,S0-fill
+2026-08-29,sp-control,s2605-rvv,spacemit-k3-picoitx-quiesced,S0=stock-eq-O2 SP=S0+O3PGO GP=delivery latin-rotation sddm-off idle100,B,fillrandom,1,20000000,,100,16,20260822,3,71959,,GP-fill
+2026-08-29,sp-control,s2605-rvv,spacemit-k3-picoitx-quiesced,S0=stock-eq-O2 SP=S0+O3PGO GP=delivery latin-rotation sddm-off idle100,B,fillrandom,1,20000000,,100,16,20260822,3,69146,,S0-fill
+2026-08-29,sp-control,s2605-rvv,spacemit-k3-picoitx-quiesced,S0=stock-eq-O2 SP=S0+O3PGO GP=delivery latin-rotation sddm-off idle100,B,fillrandom,1,20000000,,100,16,20260822,3,75923,,SP-fill
+2026-08-29,sp-control,s2605-rvv,spacemit-k3-picoitx-quiesced,S0=stock-eq-O2 SP=S0+O3PGO GP=delivery latin-rotation sddm-off idle100,B,fillrandom,1,20000000,,100,16,20260822,4,71259,,S0-fill
+2026-08-29,sp-control,s2605-rvv,spacemit-k3-picoitx-quiesced,S0=stock-eq-O2 SP=S0+O3PGO GP=delivery latin-rotation sddm-off idle100,B,fillrandom,1,20000000,,100,16,20260822,4,80997,,SP-fill
+2026-08-29,sp-control,s2605-rvv,spacemit-k3-picoitx-quiesced,S0=stock-eq-O2 SP=S0+O3PGO GP=delivery latin-rotation sddm-off idle100,B,fillrandom,1,20000000,,100,16,20260822,4,69151,,GP-fill
+2026-08-29,sp-control,s2605-rvv,spacemit-k3-picoitx-quiesced,S0=stock-eq-O2 SP=S0+O3PGO GP=delivery latin-rotation sddm-off idle100,B,readrandom,1,20000000,,100,16,20260822,1,61982,,S0-Bread-t1
+2026-08-29,sp-control,s2605-rvv,spacemit-k3-picoitx-quiesced,S0=stock-eq-O2 SP=S0+O3PGO GP=delivery latin-rotation sddm-off idle100,A,seekrandom,1,20000000,,100,16,20260822,1,11497,,S0-Aseek-t1
+2026-08-29,sp-control,s2605-rvv,spacemit-k3-picoitx-quiesced,S0=stock-eq-O2 SP=S0+O3PGO GP=delivery latin-rotation sddm-off idle100,B,readrandom,1,20000000,,100,16,20260822,1,74042,,SP-Bread-t1
+2026-08-29,sp-control,s2605-rvv,spacemit-k3-picoitx-quiesced,S0=stock-eq-O2 SP=S0+O3PGO GP=delivery latin-rotation sddm-off idle100,A,seekrandom,1,20000000,,100,16,20260822,1,13324,,SP-Aseek-t1
+2026-08-29,sp-control,s2605-rvv,spacemit-k3-picoitx-quiesced,S0=stock-eq-O2 SP=S0+O3PGO GP=delivery latin-rotation sddm-off idle100,B,readrandom,1,20000000,,100,16,20260822,1,71769,,GP-Bread-t1
+2026-08-29,sp-control,s2605-rvv,spacemit-k3-picoitx-quiesced,S0=stock-eq-O2 SP=S0+O3PGO GP=delivery latin-rotation sddm-off idle100,A,seekrandom,1,20000000,,100,16,20260822,1,12268,,GP-Aseek-t1
+2026-08-29,sp-control,s2605-rvv,spacemit-k3-picoitx-quiesced,S0=stock-eq-O2 SP=S0+O3PGO GP=delivery latin-rotation sddm-off idle100,B,readrandom,1,20000000,,100,16,20260822,2,62374,,S0-Bread-t1
+2026-08-29,sp-control,s2605-rvv,spacemit-k3-picoitx-quiesced,S0=stock-eq-O2 SP=S0+O3PGO GP=delivery latin-rotation sddm-off idle100,A,seekrandom,1,20000000,,100,16,20260822,2,11607,,S0-Aseek-t1
+2026-08-29,sp-control,s2605-rvv,spacemit-k3-picoitx-quiesced,S0=stock-eq-O2 SP=S0+O3PGO GP=delivery latin-rotation sddm-off idle100,B,readrandom,1,20000000,,100,16,20260822,2,74707,,SP-Bread-t1
+2026-08-29,sp-control,s2605-rvv,spacemit-k3-picoitx-quiesced,S0=stock-eq-O2 SP=S0+O3PGO GP=delivery latin-rotation sddm-off idle100,A,seekrandom,1,20000000,,100,16,20260822,2,13239,,SP-Aseek-t1
+2026-08-29,sp-control,s2605-rvv,spacemit-k3-picoitx-quiesced,S0=stock-eq-O2 SP=S0+O3PGO GP=delivery latin-rotation sddm-off idle100,B,readrandom,1,20000000,,100,16,20260822,2,69673,,GP-Bread-t1
+2026-08-29,sp-control,s2605-rvv,spacemit-k3-picoitx-quiesced,S0=stock-eq-O2 SP=S0+O3PGO GP=delivery latin-rotation sddm-off idle100,A,seekrandom,1,20000000,,100,16,20260822,2,11959,,GP-Aseek-t1
+2026-08-29,sp-control,s2605-rvv,spacemit-k3-picoitx-quiesced,S0=stock-eq-O2 SP=S0+O3PGO GP=delivery latin-rotation sddm-off idle100,B,readrandom,1,20000000,,100,16,20260822,3,60819,,S0-Bread-t1
+2026-08-29,sp-control,s2605-rvv,spacemit-k3-picoitx-quiesced,S0=stock-eq-O2 SP=S0+O3PGO GP=delivery latin-rotation sddm-off idle100,A,seekrandom,1,20000000,,100,16,20260822,3,11543,,S0-Aseek-t1
+2026-08-29,sp-control,s2605-rvv,spacemit-k3-picoitx-quiesced,S0=stock-eq-O2 SP=S0+O3PGO GP=delivery latin-rotation sddm-off idle100,B,readrandom,1,20000000,,100,16,20260822,3,71218,,SP-Bread-t1
+2026-08-29,sp-control,s2605-rvv,spacemit-k3-picoitx-quiesced,S0=stock-eq-O2 SP=S0+O3PGO GP=delivery latin-rotation sddm-off idle100,A,seekrandom,1,20000000,,100,16,20260822,3,13403,,SP-Aseek-t1
+2026-08-29,sp-control,s2605-rvv,spacemit-k3-picoitx-quiesced,S0=stock-eq-O2 SP=S0+O3PGO GP=delivery latin-rotation sddm-off idle100,B,readrandom,1,20000000,,100,16,20260822,3,72729,,GP-Bread-t1
+2026-08-29,sp-control,s2605-rvv,spacemit-k3-picoitx-quiesced,S0=stock-eq-O2 SP=S0+O3PGO GP=delivery latin-rotation sddm-off idle100,A,seekrandom,1,20000000,,100,16,20260822,3,12334,,GP-Aseek-t1
+2026-08-29,variants-attrib,s2605-rvv,spacemit-k3-picoitx-quiesced,S0/SP/V1=march-only/V3=SP+crc/GP 5arm latin,B,readrandom,8,20000000,,100,16,20260822,1,445501,,S0-Bread
+2026-08-29,variants-attrib,s2605-rvv,spacemit-k3-picoitx-quiesced,S0/SP/V1=march-only/V3=SP+crc/GP 5arm latin,A,seekrandom,8,20000000,,100,16,20260822,1,49901,,S0-Aseek
+2026-08-29,variants-attrib,s2605-rvv,spacemit-k3-picoitx-quiesced,S0/SP/V1=march-only/V3=SP+crc/GP 5arm latin,B,readrandom,8,20000000,,100,16,20260822,1,504094,,SP-Bread
+2026-08-29,variants-attrib,s2605-rvv,spacemit-k3-picoitx-quiesced,S0/SP/V1=march-only/V3=SP+crc/GP 5arm latin,A,seekrandom,8,20000000,,100,16,20260822,1,102478,,SP-Aseek
+2026-08-29,variants-attrib,s2605-rvv,spacemit-k3-picoitx-quiesced,S0/SP/V1=march-only/V3=SP+crc/GP 5arm latin,B,readrandom,8,20000000,,100,16,20260822,1,509597,,V1-Bread
+2026-08-29,variants-attrib,s2605-rvv,spacemit-k3-picoitx-quiesced,S0/SP/V1=march-only/V3=SP+crc/GP 5arm latin,A,seekrandom,8,20000000,,100,16,20260822,1,100180,,V1-Aseek
+2026-08-29,variants-attrib,s2605-rvv,spacemit-k3-picoitx-quiesced,S0/SP/V1=march-only/V3=SP+crc/GP 5arm latin,B,readrandom,8,20000000,,100,16,20260822,1,507093,,V3-Bread
+2026-08-29,variants-attrib,s2605-rvv,spacemit-k3-picoitx-quiesced,S0/SP/V1=march-only/V3=SP+crc/GP 5arm latin,A,seekrandom,8,20000000,,100,16,20260822,1,101643,,V3-Aseek
+2026-08-29,variants-attrib,s2605-rvv,spacemit-k3-picoitx-quiesced,S0/SP/V1=march-only/V3=SP+crc/GP 5arm latin,B,readrandom,8,20000000,,100,16,20260822,1,486072,,GP-Bread
+2026-08-29,variants-attrib,s2605-rvv,spacemit-k3-picoitx-quiesced,S0/SP/V1=march-only/V3=SP+crc/GP 5arm latin,A,seekrandom,8,20000000,,100,16,20260822,1,91451,,GP-Aseek
+2026-08-29,variants-attrib,s2605-rvv,spacemit-k3-picoitx-quiesced,S0/SP/V1=march-only/V3=SP+crc/GP 5arm latin,B,readrandom,8,20000000,,100,16,20260822,2,509436,,SP-Bread
+2026-08-29,variants-attrib,s2605-rvv,spacemit-k3-picoitx-quiesced,S0/SP/V1=march-only/V3=SP+crc/GP 5arm latin,A,seekrandom,8,20000000,,100,16,20260822,2,101886,,SP-Aseek
+2026-08-29,variants-attrib,s2605-rvv,spacemit-k3-picoitx-quiesced,S0/SP/V1=march-only/V3=SP+crc/GP 5arm latin,B,readrandom,8,20000000,,100,16,20260822,2,509437,,V1-Bread
+2026-08-29,variants-attrib,s2605-rvv,spacemit-k3-picoitx-quiesced,S0/SP/V1=march-only/V3=SP+crc/GP 5arm latin,A,seekrandom,8,20000000,,100,16,20260822,2,100996,,V1-Aseek
+2026-08-29,variants-attrib,s2605-rvv,spacemit-k3-picoitx-quiesced,S0/SP/V1=march-only/V3=SP+crc/GP 5arm latin,B,readrandom,8,20000000,,100,16,20260822,2,513219,,V3-Bread
+2026-08-29,variants-attrib,s2605-rvv,spacemit-k3-picoitx-quiesced,S0/SP/V1=march-only/V3=SP+crc/GP 5arm latin,A,seekrandom,8,20000000,,100,16,20260822,2,102758,,V3-Aseek
+2026-08-29,variants-attrib,s2605-rvv,spacemit-k3-picoitx-quiesced,S0/SP/V1=march-only/V3=SP+crc/GP 5arm latin,B,readrandom,8,20000000,,100,16,20260822,2,487752,,GP-Bread
+2026-08-29,variants-attrib,s2605-rvv,spacemit-k3-picoitx-quiesced,S0/SP/V1=march-only/V3=SP+crc/GP 5arm latin,A,seekrandom,8,20000000,,100,16,20260822,2,91780,,GP-Aseek
+2026-08-29,variants-attrib,s2605-rvv,spacemit-k3-picoitx-quiesced,S0/SP/V1=march-only/V3=SP+crc/GP 5arm latin,B,readrandom,8,20000000,,100,16,20260822,2,428781,,S0-Bread
+2026-08-29,variants-attrib,s2605-rvv,spacemit-k3-picoitx-quiesced,S0/SP/V1=march-only/V3=SP+crc/GP 5arm latin,A,seekrandom,8,20000000,,100,16,20260822,2,87975,,S0-Aseek
+2026-08-29,variants-attrib,s2605-rvv,spacemit-k3-picoitx-quiesced,S0/SP/V1=march-only/V3=SP+crc/GP 5arm latin,B,readrandom,8,20000000,,100,16,20260822,3,511826,,V1-Bread
+2026-08-29,variants-attrib,s2605-rvv,spacemit-k3-picoitx-quiesced,S0/SP/V1=march-only/V3=SP+crc/GP 5arm latin,A,seekrandom,8,20000000,,100,16,20260822,3,100882,,V1-Aseek
+2026-08-29,variants-attrib,s2605-rvv,spacemit-k3-picoitx-quiesced,S0/SP/V1=march-only/V3=SP+crc/GP 5arm latin,B,readrandom,8,20000000,,100,16,20260822,3,514257,,V3-Bread
+2026-08-29,variants-attrib,s2605-rvv,spacemit-k3-picoitx-quiesced,S0/SP/V1=march-only/V3=SP+crc/GP 5arm latin,A,seekrandom,8,20000000,,100,16,20260822,3,102604,,V3-Aseek
+2026-08-29,variants-attrib,s2605-rvv,spacemit-k3-picoitx-quiesced,S0/SP/V1=march-only/V3=SP+crc/GP 5arm latin,B,readrandom,8,20000000,,100,16,20260822,3,484527,,GP-Bread
+2026-08-29,variants-attrib,s2605-rvv,spacemit-k3-picoitx-quiesced,S0/SP/V1=march-only/V3=SP+crc/GP 5arm latin,A,seekrandom,8,20000000,,100,16,20260822,3,91044,,GP-Aseek
+2026-08-29,variants-attrib,s2605-rvv,spacemit-k3-picoitx-quiesced,S0/SP/V1=march-only/V3=SP+crc/GP 5arm latin,B,readrandom,8,20000000,,100,16,20260822,3,443269,,S0-Bread
+2026-08-29,variants-attrib,s2605-rvv,spacemit-k3-picoitx-quiesced,S0/SP/V1=march-only/V3=SP+crc/GP 5arm latin,A,seekrandom,8,20000000,,100,16,20260822,3,84263,,S0-Aseek
+2026-08-29,variants-attrib,s2605-rvv,spacemit-k3-picoitx-quiesced,S0/SP/V1=march-only/V3=SP+crc/GP 5arm latin,B,readrandom,8,20000000,,100,16,20260822,3,510049,,SP-Bread
+2026-08-29,variants-attrib,s2605-rvv,spacemit-k3-picoitx-quiesced,S0/SP/V1=march-only/V3=SP+crc/GP 5arm latin,A,seekrandom,8,20000000,,100,16,20260822,3,103663,,SP-Aseek
+2026-08-29,variants-attrib,s2605-rvv,spacemit-k3-picoitx-quiesced,S0/SP/V1=march-only/V3=SP+crc/GP 5arm latin,B,readrandom,8,20000000,,100,16,20260822,4,502810,,V3-Bread
+2026-08-29,variants-attrib,s2605-rvv,spacemit-k3-picoitx-quiesced,S0/SP/V1=march-only/V3=SP+crc/GP 5arm latin,A,seekrandom,8,20000000,,100,16,20260822,4,104316,,V3-Aseek
+2026-08-29,variants-attrib,s2605-rvv,spacemit-k3-picoitx-quiesced,S0/SP/V1=march-only/V3=SP+crc/GP 5arm latin,B,readrandom,8,20000000,,100,16,20260822,4,483685,,GP-Bread
+2026-08-29,variants-attrib,s2605-rvv,spacemit-k3-picoitx-quiesced,S0/SP/V1=march-only/V3=SP+crc/GP 5arm latin,A,seekrandom,8,20000000,,100,16,20260822,4,91916,,GP-Aseek
+2026-08-29,variants-attrib,s2605-rvv,spacemit-k3-picoitx-quiesced,S0/SP/V1=march-only/V3=SP+crc/GP 5arm latin,B,readrandom,8,20000000,,100,16,20260822,4,433963,,S0-Bread
+2026-08-29,variants-attrib,s2605-rvv,spacemit-k3-picoitx-quiesced,S0/SP/V1=march-only/V3=SP+crc/GP 5arm latin,A,seekrandom,8,20000000,,100,16,20260822,4,89351,,S0-Aseek
+2026-08-29,variants-attrib,s2605-rvv,spacemit-k3-picoitx-quiesced,S0/SP/V1=march-only/V3=SP+crc/GP 5arm latin,B,readrandom,8,20000000,,100,16,20260822,4,513548,,SP-Bread
+2026-08-29,variants-attrib,s2605-rvv,spacemit-k3-picoitx-quiesced,S0/SP/V1=march-only/V3=SP+crc/GP 5arm latin,A,seekrandom,8,20000000,,100,16,20260822,4,103262,,SP-Aseek
+2026-08-29,variants-attrib,s2605-rvv,spacemit-k3-picoitx-quiesced,S0/SP/V1=march-only/V3=SP+crc/GP 5arm latin,B,readrandom,8,20000000,,100,16,20260822,4,513922,,V1-Bread
+2026-08-29,variants-attrib,s2605-rvv,spacemit-k3-picoitx-quiesced,S0/SP/V1=march-only/V3=SP+crc/GP 5arm latin,A,seekrandom,8,20000000,,100,16,20260822,4,100960,,V1-Aseek
+2026-08-29,variants-attrib,s2605-rvv,spacemit-k3-picoitx-quiesced,S0/SP/V1=march-only/V3=SP+crc/GP 5arm latin,B,readrandom,8,20000000,,100,16,20260822,5,482064,,GP-Bread
+2026-08-29,variants-attrib,s2605-rvv,spacemit-k3-picoitx-quiesced,S0/SP/V1=march-only/V3=SP+crc/GP 5arm latin,A,seekrandom,8,20000000,,100,16,20260822,5,90613,,GP-Aseek
+2026-08-29,variants-attrib,s2605-rvv,spacemit-k3-picoitx-quiesced,S0/SP/V1=march-only/V3=SP+crc/GP 5arm latin,B,readrandom,8,20000000,,100,16,20260822,5,439135,,S0-Bread
+2026-08-29,variants-attrib,s2605-rvv,spacemit-k3-picoitx-quiesced,S0/SP/V1=march-only/V3=SP+crc/GP 5arm latin,A,seekrandom,8,20000000,,100,16,20260822,5,88021,,S0-Aseek
+2026-08-29,variants-attrib,s2605-rvv,spacemit-k3-picoitx-quiesced,S0/SP/V1=march-only/V3=SP+crc/GP 5arm latin,B,readrandom,8,20000000,,100,16,20260822,5,506111,,SP-Bread
+2026-08-29,variants-attrib,s2605-rvv,spacemit-k3-picoitx-quiesced,S0/SP/V1=march-only/V3=SP+crc/GP 5arm latin,A,seekrandom,8,20000000,,100,16,20260822,5,102873,,SP-Aseek
+2026-08-29,variants-attrib,s2605-rvv,spacemit-k3-picoitx-quiesced,S0/SP/V1=march-only/V3=SP+crc/GP 5arm latin,B,readrandom,8,20000000,,100,16,20260822,5,503753,,V1-Bread
+2026-08-29,variants-attrib,s2605-rvv,spacemit-k3-picoitx-quiesced,S0/SP/V1=march-only/V3=SP+crc/GP 5arm latin,A,seekrandom,8,20000000,,100,16,20260822,5,101319,,V1-Aseek
+2026-08-29,variants-attrib,s2605-rvv,spacemit-k3-picoitx-quiesced,S0/SP/V1=march-only/V3=SP+crc/GP 5arm latin,B,readrandom,8,20000000,,100,16,20260822,5,503485,,V3-Bread
+2026-08-29,variants-attrib,s2605-rvv,spacemit-k3-picoitx-quiesced,S0/SP/V1=march-only/V3=SP+crc/GP 5arm latin,A,seekrandom,8,20000000,,100,16,20260822,5,102786,,V3-Aseek
+2026-08-29,variants-attrib,s2605-rvv,spacemit-k3-picoitx-quiesced,S0/SP/V1=march-only/V3=SP+crc/GP 5arm latin,B,fillrandom,1,20000000,,100,16,20260822,1,75236,,S0-fill
+2026-08-29,variants-attrib,s2605-rvv,spacemit-k3-picoitx-quiesced,S0/SP/V1=march-only/V3=SP+crc/GP 5arm latin,B,fillrandom,1,20000000,,100,16,20260822,1,73751,,SP-fill
+2026-08-29,variants-attrib,s2605-rvv,spacemit-k3-picoitx-quiesced,S0/SP/V1=march-only/V3=SP+crc/GP 5arm latin,B,fillrandom,1,20000000,,100,16,20260822,1,68669,,V1-fill
+2026-08-29,variants-attrib,s2605-rvv,spacemit-k3-picoitx-quiesced,S0/SP/V1=march-only/V3=SP+crc/GP 5arm latin,B,fillrandom,1,20000000,,100,16,20260822,1,66950,,V3-fill
+2026-08-29,variants-attrib,s2605-rvv,spacemit-k3-picoitx-quiesced,S0/SP/V1=march-only/V3=SP+crc/GP 5arm latin,B,fillrandom,1,20000000,,100,16,20260822,1,64847,,GP-fill
+2026-08-29,variants-attrib,s2605-rvv,spacemit-k3-picoitx-quiesced,S0/SP/V1=march-only/V3=SP+crc/GP 5arm latin,B,fillrandom,1,20000000,,100,16,20260822,2,66083,,SP-fill
+2026-08-29,variants-attrib,s2605-rvv,spacemit-k3-picoitx-quiesced,S0/SP/V1=march-only/V3=SP+crc/GP 5arm latin,B,fillrandom,1,20000000,,100,16,20260822,2,67969,,V1-fill
+2026-08-29,variants-attrib,s2605-rvv,spacemit-k3-picoitx-quiesced,S0/SP/V1=march-only/V3=SP+crc/GP 5arm latin,B,fillrandom,1,20000000,,100,16,20260822,2,69211,,V3-fill
+2026-08-29,variants-attrib,s2605-rvv,spacemit-k3-picoitx-quiesced,S0/SP/V1=march-only/V3=SP+crc/GP 5arm latin,B,fillrandom,1,20000000,,100,16,20260822,2,67898,,GP-fill
+2026-08-29,variants-attrib,s2605-rvv,spacemit-k3-picoitx-quiesced,S0/SP/V1=march-only/V3=SP+crc/GP 5arm latin,B,fillrandom,1,20000000,,100,16,20260822,2,62604,,S0-fill
+2026-08-29,variants-attrib,s2605-rvv,spacemit-k3-picoitx-quiesced,S0/SP/V1=march-only/V3=SP+crc/GP 5arm latin,B,fillrandom,1,20000000,,100,16,20260822,3,71860,,V1-fill
+2026-08-29,variants-attrib,s2605-rvv,spacemit-k3-picoitx-quiesced,S0/SP/V1=march-only/V3=SP+crc/GP 5arm latin,B,fillrandom,1,20000000,,100,16,20260822,3,69077,,V3-fill
+2026-08-29,variants-attrib,s2605-rvv,spacemit-k3-picoitx-quiesced,S0/SP/V1=march-only/V3=SP+crc/GP 5arm latin,B,fillrandom,1,20000000,,100,16,20260822,3,66217,,GP-fill
+2026-08-29,variants-attrib,s2605-rvv,spacemit-k3-picoitx-quiesced,S0/SP/V1=march-only/V3=SP+crc/GP 5arm latin,B,fillrandom,1,20000000,,100,16,20260822,3,68791,,S0-fill
+2026-08-29,variants-attrib,s2605-rvv,spacemit-k3-picoitx-quiesced,S0/SP/V1=march-only/V3=SP+crc/GP 5arm latin,B,fillrandom,1,20000000,,100,16,20260822,3,72083,,SP-fill
+2026-08-29,variants-attrib,s2605-rvv,spacemit-k3-picoitx-quiesced,S0/SP/V1=march-only/V3=SP+crc/GP 5arm latin,B,fillrandom,1,20000000,,100,16,20260822,4,70868,,V3-fill
+2026-08-29,variants-attrib,s2605-rvv,spacemit-k3-picoitx-quiesced,S0/SP/V1=march-only/V3=SP+crc/GP 5arm latin,B,fillrandom,1,20000000,,100,16,20260822,4,66192,,GP-fill
+2026-08-29,variants-attrib,s2605-rvv,spacemit-k3-picoitx-quiesced,S0/SP/V1=march-only/V3=SP+crc/GP 5arm latin,B,fillrandom,1,20000000,,100,16,20260822,4,63974,,S0-fill
+2026-08-29,variants-attrib,s2605-rvv,spacemit-k3-picoitx-quiesced,S0/SP/V1=march-only/V3=SP+crc/GP 5arm latin,B,fillrandom,1,20000000,,100,16,20260822,4,69560,,SP-fill
+2026-08-29,variants-attrib,s2605-rvv,spacemit-k3-picoitx-quiesced,S0/SP/V1=march-only/V3=SP+crc/GP 5arm latin,B,fillrandom,1,20000000,,100,16,20260822,4,70395,,V1-fill
+2026-08-29,variants-attrib,s2605-rvv,spacemit-k3-picoitx-quiesced,S0/SP/V1=march-only/V3=SP+crc/GP 5arm latin,B,readrandom,1,20000000,,100,16,20260822,1,59772,,S0-Bread-t1
+2026-08-29,variants-attrib,s2605-rvv,spacemit-k3-picoitx-quiesced,S0/SP/V1=march-only/V3=SP+crc/GP 5arm latin,A,seekrandom,1,20000000,,100,16,20260822,1,12883,,S0-Aseek-t1
+2026-08-29,variants-attrib,s2605-rvv,spacemit-k3-picoitx-quiesced,S0/SP/V1=march-only/V3=SP+crc/GP 5arm latin,B,readrandom,1,20000000,,100,16,20260822,1,73048,,SP-Bread-t1
+2026-08-29,variants-attrib,s2605-rvv,spacemit-k3-picoitx-quiesced,S0/SP/V1=march-only/V3=SP+crc/GP 5arm latin,A,seekrandom,1,20000000,,100,16,20260822,1,15101,,SP-Aseek-t1
+2026-08-29,variants-attrib,s2605-rvv,spacemit-k3-picoitx-quiesced,S0/SP/V1=march-only/V3=SP+crc/GP 5arm latin,B,readrandom,1,20000000,,100,16,20260822,1,73844,,V1-Bread-t1
+2026-08-29,variants-attrib,s2605-rvv,spacemit-k3-picoitx-quiesced,S0/SP/V1=march-only/V3=SP+crc/GP 5arm latin,A,seekrandom,1,20000000,,100,16,20260822,1,14801,,V1-Aseek-t1
+2026-08-29,variants-attrib,s2605-rvv,spacemit-k3-picoitx-quiesced,S0/SP/V1=march-only/V3=SP+crc/GP 5arm latin,B,readrandom,1,20000000,,100,16,20260822,1,71243,,V3-Bread-t1
+2026-08-29,variants-attrib,s2605-rvv,spacemit-k3-picoitx-quiesced,S0/SP/V1=march-only/V3=SP+crc/GP 5arm latin,A,seekrandom,1,20000000,,100,16,20260822,1,15186,,V3-Aseek-t1
+2026-08-29,variants-attrib,s2605-rvv,spacemit-k3-picoitx-quiesced,S0/SP/V1=march-only/V3=SP+crc/GP 5arm latin,B,readrandom,1,20000000,,100,16,20260822,1,70430,,GP-Bread-t1
+2026-08-29,variants-attrib,s2605-rvv,spacemit-k3-picoitx-quiesced,S0/SP/V1=march-only/V3=SP+crc/GP 5arm latin,A,seekrandom,1,20000000,,100,16,20260822,1,13372,,GP-Aseek-t1
+2026-08-29,variants-attrib,s2605-rvv,spacemit-k3-picoitx-quiesced,S0/SP/V1=march-only/V3=SP+crc/GP 5arm latin,B,readrandom,1,20000000,,100,16,20260822,2,63151,,S0-Bread-t1
+2026-08-29,variants-attrib,s2605-rvv,spacemit-k3-picoitx-quiesced,S0/SP/V1=march-only/V3=SP+crc/GP 5arm latin,A,seekrandom,1,20000000,,100,16,20260822,2,12382,,S0-Aseek-t1
+2026-08-29,variants-attrib,s2605-rvv,spacemit-k3-picoitx-quiesced,S0/SP/V1=march-only/V3=SP+crc/GP 5arm latin,B,readrandom,1,20000000,,100,16,20260822,2,71111,,SP-Bread-t1
+2026-08-29,variants-attrib,s2605-rvv,spacemit-k3-picoitx-quiesced,S0/SP/V1=march-only/V3=SP+crc/GP 5arm latin,A,seekrandom,1,20000000,,100,16,20260822,2,15063,,SP-Aseek-t1
+2026-08-29,variants-attrib,s2605-rvv,spacemit-k3-picoitx-quiesced,S0/SP/V1=march-only/V3=SP+crc/GP 5arm latin,B,readrandom,1,20000000,,100,16,20260822,2,70563,,V1-Bread-t1
+2026-08-29,variants-attrib,s2605-rvv,spacemit-k3-picoitx-quiesced,S0/SP/V1=march-only/V3=SP+crc/GP 5arm latin,A,seekrandom,1,20000000,,100,16,20260822,2,14893,,V1-Aseek-t1
+2026-08-29,variants-attrib,s2605-rvv,spacemit-k3-picoitx-quiesced,S0/SP/V1=march-only/V3=SP+crc/GP 5arm latin,B,readrandom,1,20000000,,100,16,20260822,2,71609,,V3-Bread-t1
+2026-08-29,variants-attrib,s2605-rvv,spacemit-k3-picoitx-quiesced,S0/SP/V1=march-only/V3=SP+crc/GP 5arm latin,A,seekrandom,1,20000000,,100,16,20260822,2,14894,,V3-Aseek-t1
+2026-08-29,variants-attrib,s2605-rvv,spacemit-k3-picoitx-quiesced,S0/SP/V1=march-only/V3=SP+crc/GP 5arm latin,B,readrandom,1,20000000,,100,16,20260822,2,70064,,GP-Bread-t1
+2026-08-29,variants-attrib,s2605-rvv,spacemit-k3-picoitx-quiesced,S0/SP/V1=march-only/V3=SP+crc/GP 5arm latin,A,seekrandom,1,20000000,,100,16,20260822,2,13451,,GP-Aseek-t1
+2026-08-29,variants-attrib,s2605-rvv,spacemit-k3-picoitx-quiesced,S0/SP/V1=march-only/V3=SP+crc/GP 5arm latin,B,readrandom,1,20000000,,100,16,20260822,3,61616,,S0-Bread-t1
+2026-08-29,variants-attrib,s2605-rvv,spacemit-k3-picoitx-quiesced,S0/SP/V1=march-only/V3=SP+crc/GP 5arm latin,A,seekrandom,1,20000000,,100,16,20260822,3,12929,,S0-Aseek-t1
+2026-08-29,variants-attrib,s2605-rvv,spacemit-k3-picoitx-quiesced,S0/SP/V1=march-only/V3=SP+crc/GP 5arm latin,B,readrandom,1,20000000,,100,16,20260822,3,71777,,SP-Bread-t1
+2026-08-29,variants-attrib,s2605-rvv,spacemit-k3-picoitx-quiesced,S0/SP/V1=march-only/V3=SP+crc/GP 5arm latin,A,seekrandom,1,20000000,,100,16,20260822,3,15101,,SP-Aseek-t1
+2026-08-29,variants-attrib,s2605-rvv,spacemit-k3-picoitx-quiesced,S0/SP/V1=march-only/V3=SP+crc/GP 5arm latin,B,readrandom,1,20000000,,100,16,20260822,3,71725,,V1-Bread-t1
+2026-08-29,variants-attrib,s2605-rvv,spacemit-k3-picoitx-quiesced,S0/SP/V1=march-only/V3=SP+crc/GP 5arm latin,A,seekrandom,1,20000000,,100,16,20260822,3,14564,,V1-Aseek-t1
+2026-08-29,variants-attrib,s2605-rvv,spacemit-k3-picoitx-quiesced,S0/SP/V1=march-only/V3=SP+crc/GP 5arm latin,B,readrandom,1,20000000,,100,16,20260822,3,73614,,V3-Bread-t1
+2026-08-29,variants-attrib,s2605-rvv,spacemit-k3-picoitx-quiesced,S0/SP/V1=march-only/V3=SP+crc/GP 5arm latin,A,seekrandom,1,20000000,,100,16,20260822,3,14917,,V3-Aseek-t1
+2026-08-29,variants-attrib,s2605-rvv,spacemit-k3-picoitx-quiesced,S0/SP/V1=march-only/V3=SP+crc/GP 5arm latin,B,readrandom,1,20000000,,100,16,20260822,3,68434,,GP-Bread-t1
+2026-08-29,variants-attrib,s2605-rvv,spacemit-k3-picoitx-quiesced,S0/SP/V1=march-only/V3=SP+crc/GP 5arm latin,A,seekrandom,1,20000000,,100,16,20260822,3,13222,,GP-Aseek-t1
+2026-08-30,vfinal-decision,s2605-rvv,spacemit-k3-picoitx-quiesced,SP/V2=fresh-full-delivery/V5=no-v-subset/GP=stale 4arm latin,B,readrandom,8,20000000,,100,16,20260822,1,523170,,SP-Bread
+2026-08-30,vfinal-decision,s2605-rvv,spacemit-k3-picoitx-quiesced,SP/V2=fresh-full-delivery/V5=no-v-subset/GP=stale 4arm latin,A,seekrandom,8,20000000,,100,16,20260822,1,54793,,SP-Aseek
+2026-08-30,vfinal-decision,s2605-rvv,spacemit-k3-picoitx-quiesced,SP/V2=fresh-full-delivery/V5=no-v-subset/GP=stale 4arm latin,B,readrandom,8,20000000,,100,16,20260822,1,563971,,V2-Bread
+2026-08-30,vfinal-decision,s2605-rvv,spacemit-k3-picoitx-quiesced,SP/V2=fresh-full-delivery/V5=no-v-subset/GP=stale 4arm latin,A,seekrandom,8,20000000,,100,16,20260822,1,107269,,V2-Aseek
+2026-08-30,vfinal-decision,s2605-rvv,spacemit-k3-picoitx-quiesced,SP/V2=fresh-full-delivery/V5=no-v-subset/GP=stale 4arm latin,B,readrandom,8,20000000,,100,16,20260822,1,547288,,V5-Bread
+2026-08-30,vfinal-decision,s2605-rvv,spacemit-k3-picoitx-quiesced,SP/V2=fresh-full-delivery/V5=no-v-subset/GP=stale 4arm latin,A,seekrandom,8,20000000,,100,16,20260822,1,102150,,V5-Aseek
+2026-08-30,vfinal-decision,s2605-rvv,spacemit-k3-picoitx-quiesced,SP/V2=fresh-full-delivery/V5=no-v-subset/GP=stale 4arm latin,B,readrandom,8,20000000,,100,16,20260822,1,492381,,GP-Bread
+2026-08-30,vfinal-decision,s2605-rvv,spacemit-k3-picoitx-quiesced,SP/V2=fresh-full-delivery/V5=no-v-subset/GP=stale 4arm latin,A,seekrandom,8,20000000,,100,16,20260822,1,92437,,GP-Aseek
+2026-08-30,vfinal-decision,s2605-rvv,spacemit-k3-picoitx-quiesced,SP/V2=fresh-full-delivery/V5=no-v-subset/GP=stale 4arm latin,B,readrandom,8,20000000,,100,16,20260822,2,565440,,V2-Bread
+2026-08-30,vfinal-decision,s2605-rvv,spacemit-k3-picoitx-quiesced,SP/V2=fresh-full-delivery/V5=no-v-subset/GP=stale 4arm latin,A,seekrandom,8,20000000,,100,16,20260822,2,107283,,V2-Aseek
+2026-08-30,vfinal-decision,s2605-rvv,spacemit-k3-picoitx-quiesced,SP/V2=fresh-full-delivery/V5=no-v-subset/GP=stale 4arm latin,B,readrandom,8,20000000,,100,16,20260822,2,538000,,V5-Bread
+2026-08-30,vfinal-decision,s2605-rvv,spacemit-k3-picoitx-quiesced,SP/V2=fresh-full-delivery/V5=no-v-subset/GP=stale 4arm latin,A,seekrandom,8,20000000,,100,16,20260822,2,105267,,V5-Aseek
+2026-08-30,vfinal-decision,s2605-rvv,spacemit-k3-picoitx-quiesced,SP/V2=fresh-full-delivery/V5=no-v-subset/GP=stale 4arm latin,B,readrandom,8,20000000,,100,16,20260822,2,498947,,GP-Bread
+2026-08-30,vfinal-decision,s2605-rvv,spacemit-k3-picoitx-quiesced,SP/V2=fresh-full-delivery/V5=no-v-subset/GP=stale 4arm latin,A,seekrandom,8,20000000,,100,16,20260822,2,91117,,GP-Aseek
+2026-08-30,vfinal-decision,s2605-rvv,spacemit-k3-picoitx-quiesced,SP/V2=fresh-full-delivery/V5=no-v-subset/GP=stale 4arm latin,B,readrandom,8,20000000,,100,16,20260822,2,516389,,SP-Bread
+2026-08-30,vfinal-decision,s2605-rvv,spacemit-k3-picoitx-quiesced,SP/V2=fresh-full-delivery/V5=no-v-subset/GP=stale 4arm latin,A,seekrandom,8,20000000,,100,16,20260822,2,101930,,SP-Aseek
+2026-08-30,vfinal-decision,s2605-rvv,spacemit-k3-picoitx-quiesced,SP/V2=fresh-full-delivery/V5=no-v-subset/GP=stale 4arm latin,B,readrandom,8,20000000,,100,16,20260822,3,540719,,V5-Bread
+2026-08-30,vfinal-decision,s2605-rvv,spacemit-k3-picoitx-quiesced,SP/V2=fresh-full-delivery/V5=no-v-subset/GP=stale 4arm latin,A,seekrandom,8,20000000,,100,16,20260822,3,104122,,V5-Aseek
+2026-08-30,vfinal-decision,s2605-rvv,spacemit-k3-picoitx-quiesced,SP/V2=fresh-full-delivery/V5=no-v-subset/GP=stale 4arm latin,B,readrandom,8,20000000,,100,16,20260822,3,493397,,GP-Bread
+2026-08-30,vfinal-decision,s2605-rvv,spacemit-k3-picoitx-quiesced,SP/V2=fresh-full-delivery/V5=no-v-subset/GP=stale 4arm latin,A,seekrandom,8,20000000,,100,16,20260822,3,90565,,GP-Aseek
+2026-08-30,vfinal-decision,s2605-rvv,spacemit-k3-picoitx-quiesced,SP/V2=fresh-full-delivery/V5=no-v-subset/GP=stale 4arm latin,B,readrandom,8,20000000,,100,16,20260822,3,516605,,SP-Bread
+2026-08-30,vfinal-decision,s2605-rvv,spacemit-k3-picoitx-quiesced,SP/V2=fresh-full-delivery/V5=no-v-subset/GP=stale 4arm latin,A,seekrandom,8,20000000,,100,16,20260822,3,102923,,SP-Aseek
+2026-08-30,vfinal-decision,s2605-rvv,spacemit-k3-picoitx-quiesced,SP/V2=fresh-full-delivery/V5=no-v-subset/GP=stale 4arm latin,B,readrandom,8,20000000,,100,16,20260822,3,556038,,V2-Bread
+2026-08-30,vfinal-decision,s2605-rvv,spacemit-k3-picoitx-quiesced,SP/V2=fresh-full-delivery/V5=no-v-subset/GP=stale 4arm latin,A,seekrandom,8,20000000,,100,16,20260822,3,107661,,V2-Aseek
+2026-08-30,vfinal-decision,s2605-rvv,spacemit-k3-picoitx-quiesced,SP/V2=fresh-full-delivery/V5=no-v-subset/GP=stale 4arm latin,B,readrandom,8,20000000,,100,16,20260822,4,485608,,GP-Bread
+2026-08-30,vfinal-decision,s2605-rvv,spacemit-k3-picoitx-quiesced,SP/V2=fresh-full-delivery/V5=no-v-subset/GP=stale 4arm latin,A,seekrandom,8,20000000,,100,16,20260822,4,90770,,GP-Aseek
+2026-08-30,vfinal-decision,s2605-rvv,spacemit-k3-picoitx-quiesced,SP/V2=fresh-full-delivery/V5=no-v-subset/GP=stale 4arm latin,B,readrandom,8,20000000,,100,16,20260822,4,524295,,SP-Bread
+2026-08-30,vfinal-decision,s2605-rvv,spacemit-k3-picoitx-quiesced,SP/V2=fresh-full-delivery/V5=no-v-subset/GP=stale 4arm latin,A,seekrandom,8,20000000,,100,16,20260822,4,102225,,SP-Aseek
+2026-08-30,vfinal-decision,s2605-rvv,spacemit-k3-picoitx-quiesced,SP/V2=fresh-full-delivery/V5=no-v-subset/GP=stale 4arm latin,B,readrandom,8,20000000,,100,16,20260822,4,567772,,V2-Bread
+2026-08-30,vfinal-decision,s2605-rvv,spacemit-k3-picoitx-quiesced,SP/V2=fresh-full-delivery/V5=no-v-subset/GP=stale 4arm latin,A,seekrandom,8,20000000,,100,16,20260822,4,107300,,V2-Aseek
+2026-08-30,vfinal-decision,s2605-rvv,spacemit-k3-picoitx-quiesced,SP/V2=fresh-full-delivery/V5=no-v-subset/GP=stale 4arm latin,B,readrandom,8,20000000,,100,16,20260822,4,543880,,V5-Bread
+2026-08-30,vfinal-decision,s2605-rvv,spacemit-k3-picoitx-quiesced,SP/V2=fresh-full-delivery/V5=no-v-subset/GP=stale 4arm latin,A,seekrandom,8,20000000,,100,16,20260822,4,101820,,V5-Aseek
+2026-08-30,vfinal-decision,s2605-rvv,spacemit-k3-picoitx-quiesced,SP/V2=fresh-full-delivery/V5=no-v-subset/GP=stale 4arm latin,B,readrandom,8,20000000,,100,16,20260822,5,501753,,SP-Bread
+2026-08-30,vfinal-decision,s2605-rvv,spacemit-k3-picoitx-quiesced,SP/V2=fresh-full-delivery/V5=no-v-subset/GP=stale 4arm latin,A,seekrandom,8,20000000,,100,16,20260822,5,102125,,SP-Aseek
+2026-08-30,vfinal-decision,s2605-rvv,spacemit-k3-picoitx-quiesced,SP/V2=fresh-full-delivery/V5=no-v-subset/GP=stale 4arm latin,B,readrandom,8,20000000,,100,16,20260822,5,567744,,V2-Bread
+2026-08-30,vfinal-decision,s2605-rvv,spacemit-k3-picoitx-quiesced,SP/V2=fresh-full-delivery/V5=no-v-subset/GP=stale 4arm latin,A,seekrandom,8,20000000,,100,16,20260822,5,107926,,V2-Aseek
+2026-08-30,vfinal-decision,s2605-rvv,spacemit-k3-picoitx-quiesced,SP/V2=fresh-full-delivery/V5=no-v-subset/GP=stale 4arm latin,B,readrandom,8,20000000,,100,16,20260822,5,548554,,V5-Bread
+2026-08-30,vfinal-decision,s2605-rvv,spacemit-k3-picoitx-quiesced,SP/V2=fresh-full-delivery/V5=no-v-subset/GP=stale 4arm latin,A,seekrandom,8,20000000,,100,16,20260822,5,104435,,V5-Aseek
+2026-08-30,vfinal-decision,s2605-rvv,spacemit-k3-picoitx-quiesced,SP/V2=fresh-full-delivery/V5=no-v-subset/GP=stale 4arm latin,B,readrandom,8,20000000,,100,16,20260822,5,498934,,GP-Bread
+2026-08-30,vfinal-decision,s2605-rvv,spacemit-k3-picoitx-quiesced,SP/V2=fresh-full-delivery/V5=no-v-subset/GP=stale 4arm latin,A,seekrandom,8,20000000,,100,16,20260822,5,93407,,GP-Aseek
+2026-08-30,vfinal-decision,s2605-rvv,spacemit-k3-picoitx-quiesced,SP/V2=fresh-full-delivery/V5=no-v-subset/GP=stale 4arm latin,B,fillrandom,1,20000000,,100,16,20260822,1,78885,,SP-fill
+2026-08-30,vfinal-decision,s2605-rvv,spacemit-k3-picoitx-quiesced,SP/V2=fresh-full-delivery/V5=no-v-subset/GP=stale 4arm latin,B,fillrandom,1,20000000,,100,16,20260822,1,66276,,V2-fill
+2026-08-30,vfinal-decision,s2605-rvv,spacemit-k3-picoitx-quiesced,SP/V2=fresh-full-delivery/V5=no-v-subset/GP=stale 4arm latin,B,fillrandom,1,20000000,,100,16,20260822,1,69389,,V5-fill
+2026-08-30,vfinal-decision,s2605-rvv,spacemit-k3-picoitx-quiesced,SP/V2=fresh-full-delivery/V5=no-v-subset/GP=stale 4arm latin,B,fillrandom,1,20000000,,100,16,20260822,1,65157,,GP-fill
+2026-08-30,vfinal-decision,s2605-rvv,spacemit-k3-picoitx-quiesced,SP/V2=fresh-full-delivery/V5=no-v-subset/GP=stale 4arm latin,B,fillrandom,1,20000000,,100,16,20260822,2,66470,,V2-fill
+2026-08-30,vfinal-decision,s2605-rvv,spacemit-k3-picoitx-quiesced,SP/V2=fresh-full-delivery/V5=no-v-subset/GP=stale 4arm latin,B,fillrandom,1,20000000,,100,16,20260822,2,69135,,V5-fill
+2026-08-30,vfinal-decision,s2605-rvv,spacemit-k3-picoitx-quiesced,SP/V2=fresh-full-delivery/V5=no-v-subset/GP=stale 4arm latin,B,fillrandom,1,20000000,,100,16,20260822,2,71168,,GP-fill
+2026-08-30,vfinal-decision,s2605-rvv,spacemit-k3-picoitx-quiesced,SP/V2=fresh-full-delivery/V5=no-v-subset/GP=stale 4arm latin,B,fillrandom,1,20000000,,100,16,20260822,2,71169,,SP-fill
+2026-08-30,vfinal-decision,s2605-rvv,spacemit-k3-picoitx-quiesced,SP/V2=fresh-full-delivery/V5=no-v-subset/GP=stale 4arm latin,B,fillrandom,1,20000000,,100,16,20260822,3,73358,,V5-fill
+2026-08-30,vfinal-decision,s2605-rvv,spacemit-k3-picoitx-quiesced,SP/V2=fresh-full-delivery/V5=no-v-subset/GP=stale 4arm latin,B,fillrandom,1,20000000,,100,16,20260822,3,67708,,GP-fill
+2026-08-30,vfinal-decision,s2605-rvv,spacemit-k3-picoitx-quiesced,SP/V2=fresh-full-delivery/V5=no-v-subset/GP=stale 4arm latin,B,fillrandom,1,20000000,,100,16,20260822,3,70296,,SP-fill
+2026-08-30,vfinal-decision,s2605-rvv,spacemit-k3-picoitx-quiesced,SP/V2=fresh-full-delivery/V5=no-v-subset/GP=stale 4arm latin,B,fillrandom,1,20000000,,100,16,20260822,3,70905,,V2-fill
+2026-08-30,vfinal-decision,s2605-rvv,spacemit-k3-picoitx-quiesced,SP/V2=fresh-full-delivery/V5=no-v-subset/GP=stale 4arm latin,B,fillrandom,1,20000000,,100,16,20260822,4,65433,,GP-fill
+2026-08-30,vfinal-decision,s2605-rvv,spacemit-k3-picoitx-quiesced,SP/V2=fresh-full-delivery/V5=no-v-subset/GP=stale 4arm latin,B,fillrandom,1,20000000,,100,16,20260822,4,72009,,SP-fill
+2026-08-30,vfinal-decision,s2605-rvv,spacemit-k3-picoitx-quiesced,SP/V2=fresh-full-delivery/V5=no-v-subset/GP=stale 4arm latin,B,fillrandom,1,20000000,,100,16,20260822,4,71754,,V2-fill
+2026-08-30,vfinal-decision,s2605-rvv,spacemit-k3-picoitx-quiesced,SP/V2=fresh-full-delivery/V5=no-v-subset/GP=stale 4arm latin,B,fillrandom,1,20000000,,100,16,20260822,4,75325,,V5-fill
+2026-08-30,vfinal-decision,s2605-rvv,spacemit-k3-picoitx-quiesced,SP/V2=fresh-full-delivery/V5=no-v-subset/GP=stale 4arm latin,B,readrandom,1,20000000,,100,16,20260822,1,71114,,SP-Bread-t1
+2026-08-30,vfinal-decision,s2605-rvv,spacemit-k3-picoitx-quiesced,SP/V2=fresh-full-delivery/V5=no-v-subset/GP=stale 4arm latin,A,seekrandom,1,20000000,,100,16,20260822,1,13976,,SP-Aseek-t1
+2026-08-30,vfinal-decision,s2605-rvv,spacemit-k3-picoitx-quiesced,SP/V2=fresh-full-delivery/V5=no-v-subset/GP=stale 4arm latin,B,readrandom,1,20000000,,100,16,20260822,1,84511,,V2-Bread-t1
+2026-08-30,vfinal-decision,s2605-rvv,spacemit-k3-picoitx-quiesced,SP/V2=fresh-full-delivery/V5=no-v-subset/GP=stale 4arm latin,A,seekrandom,1,20000000,,100,16,20260822,1,15396,,V2-Aseek-t1
+2026-08-30,vfinal-decision,s2605-rvv,spacemit-k3-picoitx-quiesced,SP/V2=fresh-full-delivery/V5=no-v-subset/GP=stale 4arm latin,B,readrandom,1,20000000,,100,16,20260822,1,78541,,V5-Bread-t1
+2026-08-30,vfinal-decision,s2605-rvv,spacemit-k3-picoitx-quiesced,SP/V2=fresh-full-delivery/V5=no-v-subset/GP=stale 4arm latin,A,seekrandom,1,20000000,,100,16,20260822,1,15006,,V5-Aseek-t1
+2026-08-30,vfinal-decision,s2605-rvv,spacemit-k3-picoitx-quiesced,SP/V2=fresh-full-delivery/V5=no-v-subset/GP=stale 4arm latin,B,readrandom,1,20000000,,100,16,20260822,1,70517,,GP-Bread-t1
+2026-08-30,vfinal-decision,s2605-rvv,spacemit-k3-picoitx-quiesced,SP/V2=fresh-full-delivery/V5=no-v-subset/GP=stale 4arm latin,A,seekrandom,1,20000000,,100,16,20260822,1,12926,,GP-Aseek-t1
+2026-08-30,vfinal-decision,s2605-rvv,spacemit-k3-picoitx-quiesced,SP/V2=fresh-full-delivery/V5=no-v-subset/GP=stale 4arm latin,B,readrandom,1,20000000,,100,16,20260822,2,73449,,SP-Bread-t1
+2026-08-30,vfinal-decision,s2605-rvv,spacemit-k3-picoitx-quiesced,SP/V2=fresh-full-delivery/V5=no-v-subset/GP=stale 4arm latin,A,seekrandom,1,20000000,,100,16,20260822,2,14535,,SP-Aseek-t1
+2026-08-30,vfinal-decision,s2605-rvv,spacemit-k3-picoitx-quiesced,SP/V2=fresh-full-delivery/V5=no-v-subset/GP=stale 4arm latin,B,readrandom,1,20000000,,100,16,20260822,2,79898,,V2-Bread-t1
+2026-08-30,vfinal-decision,s2605-rvv,spacemit-k3-picoitx-quiesced,SP/V2=fresh-full-delivery/V5=no-v-subset/GP=stale 4arm latin,A,seekrandom,1,20000000,,100,16,20260822,2,15389,,V2-Aseek-t1
+2026-08-30,vfinal-decision,s2605-rvv,spacemit-k3-picoitx-quiesced,SP/V2=fresh-full-delivery/V5=no-v-subset/GP=stale 4arm latin,B,readrandom,1,20000000,,100,16,20260822,2,78877,,V5-Bread-t1
+2026-08-30,vfinal-decision,s2605-rvv,spacemit-k3-picoitx-quiesced,SP/V2=fresh-full-delivery/V5=no-v-subset/GP=stale 4arm latin,A,seekrandom,1,20000000,,100,16,20260822,2,15134,,V5-Aseek-t1
+2026-08-30,vfinal-decision,s2605-rvv,spacemit-k3-picoitx-quiesced,SP/V2=fresh-full-delivery/V5=no-v-subset/GP=stale 4arm latin,B,readrandom,1,20000000,,100,16,20260822,2,70590,,GP-Bread-t1
+2026-08-30,vfinal-decision,s2605-rvv,spacemit-k3-picoitx-quiesced,SP/V2=fresh-full-delivery/V5=no-v-subset/GP=stale 4arm latin,A,seekrandom,1,20000000,,100,16,20260822,2,13375,,GP-Aseek-t1
+2026-08-30,vfinal-decision,s2605-rvv,spacemit-k3-picoitx-quiesced,SP/V2=fresh-full-delivery/V5=no-v-subset/GP=stale 4arm latin,B,readrandom,1,20000000,,100,16,20260822,3,71857,,SP-Bread-t1
+2026-08-30,vfinal-decision,s2605-rvv,spacemit-k3-picoitx-quiesced,SP/V2=fresh-full-delivery/V5=no-v-subset/GP=stale 4arm latin,A,seekrandom,1,20000000,,100,16,20260822,3,14518,,SP-Aseek-t1
+2026-08-30,vfinal-decision,s2605-rvv,spacemit-k3-picoitx-quiesced,SP/V2=fresh-full-delivery/V5=no-v-subset/GP=stale 4arm latin,B,readrandom,1,20000000,,100,16,20260822,3,85102,,V2-Bread-t1
+2026-08-30,vfinal-decision,s2605-rvv,spacemit-k3-picoitx-quiesced,SP/V2=fresh-full-delivery/V5=no-v-subset/GP=stale 4arm latin,A,seekrandom,1,20000000,,100,16,20260822,3,15251,,V2-Aseek-t1
+2026-08-30,vfinal-decision,s2605-rvv,spacemit-k3-picoitx-quiesced,SP/V2=fresh-full-delivery/V5=no-v-subset/GP=stale 4arm latin,B,readrandom,1,20000000,,100,16,20260822,3,80167,,V5-Bread-t1
+2026-08-30,vfinal-decision,s2605-rvv,spacemit-k3-picoitx-quiesced,SP/V2=fresh-full-delivery/V5=no-v-subset/GP=stale 4arm latin,A,seekrandom,1,20000000,,100,16,20260822,3,15024,,V5-Aseek-t1
+2026-08-30,vfinal-decision,s2605-rvv,spacemit-k3-picoitx-quiesced,SP/V2=fresh-full-delivery/V5=no-v-subset/GP=stale 4arm latin,B,readrandom,1,20000000,,100,16,20260822,3,70682,,GP-Bread-t1
+2026-08-30,vfinal-decision,s2605-rvv,spacemit-k3-picoitx-quiesced,SP/V2=fresh-full-delivery/V5=no-v-subset/GP=stale 4arm latin,A,seekrandom,1,20000000,,100,16,20260822,3,13321,,GP-Aseek-t1
+2026-08-30,headline-final,s2605-rvv,spacemit-k3-picoitx-quiesced,S0=stock-eq-O2 V2=delivery-freshPGO direct-paired,B,readrandom,8,20000000,,100,16,20260822,1,435283,,S0-Bread
+2026-08-30,headline-final,s2605-rvv,spacemit-k3-picoitx-quiesced,S0=stock-eq-O2 V2=delivery-freshPGO direct-paired,A,seekrandom,8,20000000,,100,16,20260822,1,88741,,S0-Aseek
+2026-08-30,headline-final,s2605-rvv,spacemit-k3-picoitx-quiesced,S0=stock-eq-O2 V2=delivery-freshPGO direct-paired,B,readrandom,8,20000000,,100,16,20260822,1,566754,,V2-Bread
+2026-08-30,headline-final,s2605-rvv,spacemit-k3-picoitx-quiesced,S0=stock-eq-O2 V2=delivery-freshPGO direct-paired,A,seekrandom,8,20000000,,100,16,20260822,1,108153,,V2-Aseek
+2026-08-30,headline-final,s2605-rvv,spacemit-k3-picoitx-quiesced,S0=stock-eq-O2 V2=delivery-freshPGO direct-paired,B,readrandom,8,20000000,,100,16,20260822,2,557555,,V2-Bread
+2026-08-30,headline-final,s2605-rvv,spacemit-k3-picoitx-quiesced,S0=stock-eq-O2 V2=delivery-freshPGO direct-paired,A,seekrandom,8,20000000,,100,16,20260822,2,107877,,V2-Aseek
+2026-08-30,headline-final,s2605-rvv,spacemit-k3-picoitx-quiesced,S0=stock-eq-O2 V2=delivery-freshPGO direct-paired,B,readrandom,8,20000000,,100,16,20260822,2,442111,,S0-Bread
+2026-08-30,headline-final,s2605-rvv,spacemit-k3-picoitx-quiesced,S0=stock-eq-O2 V2=delivery-freshPGO direct-paired,A,seekrandom,8,20000000,,100,16,20260822,2,89741,,S0-Aseek
+2026-08-30,headline-final,s2605-rvv,spacemit-k3-picoitx-quiesced,S0=stock-eq-O2 V2=delivery-freshPGO direct-paired,B,readrandom,8,20000000,,100,16,20260822,3,451703,,S0-Bread
+2026-08-30,headline-final,s2605-rvv,spacemit-k3-picoitx-quiesced,S0=stock-eq-O2 V2=delivery-freshPGO direct-paired,A,seekrandom,8,20000000,,100,16,20260822,3,89639,,S0-Aseek
+2026-08-30,headline-final,s2605-rvv,spacemit-k3-picoitx-quiesced,S0=stock-eq-O2 V2=delivery-freshPGO direct-paired,B,readrandom,8,20000000,,100,16,20260822,3,559921,,V2-Bread
+2026-08-30,headline-final,s2605-rvv,spacemit-k3-picoitx-quiesced,S0=stock-eq-O2 V2=delivery-freshPGO direct-paired,A,seekrandom,8,20000000,,100,16,20260822,3,107934,,V2-Aseek
+2026-08-30,headline-final,s2605-rvv,spacemit-k3-picoitx-quiesced,S0=stock-eq-O2 V2=delivery-freshPGO direct-paired,B,readrandom,8,20000000,,100,16,20260822,4,566491,,V2-Bread
+2026-08-30,headline-final,s2605-rvv,spacemit-k3-picoitx-quiesced,S0=stock-eq-O2 V2=delivery-freshPGO direct-paired,A,seekrandom,8,20000000,,100,16,20260822,4,107500,,V2-Aseek
+2026-08-30,headline-final,s2605-rvv,spacemit-k3-picoitx-quiesced,S0=stock-eq-O2 V2=delivery-freshPGO direct-paired,B,readrandom,8,20000000,,100,16,20260822,4,452687,,S0-Bread
+2026-08-30,headline-final,s2605-rvv,spacemit-k3-picoitx-quiesced,S0=stock-eq-O2 V2=delivery-freshPGO direct-paired,A,seekrandom,8,20000000,,100,16,20260822,4,87189,,S0-Aseek
+2026-08-30,headline-final,s2605-rvv,spacemit-k3-picoitx-quiesced,S0=stock-eq-O2 V2=delivery-freshPGO direct-paired,B,readrandom,8,20000000,,100,16,20260822,5,448434,,S0-Bread
+2026-08-30,headline-final,s2605-rvv,spacemit-k3-picoitx-quiesced,S0=stock-eq-O2 V2=delivery-freshPGO direct-paired,A,seekrandom,8,20000000,,100,16,20260822,5,88439,,S0-Aseek
+2026-08-30,headline-final,s2605-rvv,spacemit-k3-picoitx-quiesced,S0=stock-eq-O2 V2=delivery-freshPGO direct-paired,B,readrandom,8,20000000,,100,16,20260822,5,571997,,V2-Bread
+2026-08-30,headline-final,s2605-rvv,spacemit-k3-picoitx-quiesced,S0=stock-eq-O2 V2=delivery-freshPGO direct-paired,A,seekrandom,8,20000000,,100,16,20260822,5,107590,,V2-Aseek
+2026-08-30,headline-final,s2605-rvv,spacemit-k3-picoitx-quiesced,S0=stock-eq-O2 V2=delivery-freshPGO direct-paired,B,readrandom,8,20000000,,100,16,20260822,6,566033,,V2-Bread
+2026-08-30,headline-final,s2605-rvv,spacemit-k3-picoitx-quiesced,S0=stock-eq-O2 V2=delivery-freshPGO direct-paired,A,seekrandom,8,20000000,,100,16,20260822,6,108408,,V2-Aseek
+2026-08-30,headline-final,s2605-rvv,spacemit-k3-picoitx-quiesced,S0=stock-eq-O2 V2=delivery-freshPGO direct-paired,B,readrandom,8,20000000,,100,16,20260822,6,449908,,S0-Bread
+2026-08-30,headline-final,s2605-rvv,spacemit-k3-picoitx-quiesced,S0=stock-eq-O2 V2=delivery-freshPGO direct-paired,A,seekrandom,8,20000000,,100,16,20260822,6,89458,,S0-Aseek
+2026-08-30,headline-final,s2605-rvv,spacemit-k3-picoitx-quiesced,S0=stock-eq-O2 V2=delivery-freshPGO direct-paired,B,fillrandom,1,20000000,,100,16,20260822,1,73807,,S0-fill
+2026-08-30,headline-final,s2605-rvv,spacemit-k3-picoitx-quiesced,S0=stock-eq-O2 V2=delivery-freshPGO direct-paired,B,fillrandom,1,20000000,,100,16,20260822,1,77214,,V2-fill
+2026-08-30,headline-final,s2605-rvv,spacemit-k3-picoitx-quiesced,S0=stock-eq-O2 V2=delivery-freshPGO direct-paired,B,fillrandom,1,20000000,,100,16,20260822,2,70166,,V2-fill
+2026-08-30,headline-final,s2605-rvv,spacemit-k3-picoitx-quiesced,S0=stock-eq-O2 V2=delivery-freshPGO direct-paired,B,fillrandom,1,20000000,,100,16,20260822,2,65654,,S0-fill
+2026-08-30,headline-final,s2605-rvv,spacemit-k3-picoitx-quiesced,S0=stock-eq-O2 V2=delivery-freshPGO direct-paired,B,fillrandom,1,20000000,,100,16,20260822,3,69578,,S0-fill
+2026-08-30,headline-final,s2605-rvv,spacemit-k3-picoitx-quiesced,S0=stock-eq-O2 V2=delivery-freshPGO direct-paired,B,fillrandom,1,20000000,,100,16,20260822,3,67990,,V2-fill
+2026-08-30,headline-final,s2605-rvv,spacemit-k3-picoitx-quiesced,S0=stock-eq-O2 V2=delivery-freshPGO direct-paired,B,fillrandom,1,20000000,,100,16,20260822,4,72349,,V2-fill
+2026-08-30,headline-final,s2605-rvv,spacemit-k3-picoitx-quiesced,S0=stock-eq-O2 V2=delivery-freshPGO direct-paired,B,fillrandom,1,20000000,,100,16,20260822,4,65476,,S0-fill
+2026-08-30,headline-final,s2605-rvv,spacemit-k3-picoitx-quiesced,S0=stock-eq-O2 V2=delivery-freshPGO direct-paired,B,fillrandom,1,20000000,,100,16,20260822,5,67420,,S0-fill
+2026-08-30,headline-final,s2605-rvv,spacemit-k3-picoitx-quiesced,S0=stock-eq-O2 V2=delivery-freshPGO direct-paired,B,fillrandom,1,20000000,,100,16,20260822,5,74651,,V2-fill
+2026-08-30,headline-final,s2605-rvv,spacemit-k3-picoitx-quiesced,S0=stock-eq-O2 V2=delivery-freshPGO direct-paired,B,fillrandom,1,20000000,,100,16,20260822,6,69339,,V2-fill
+2026-08-30,headline-final,s2605-rvv,spacemit-k3-picoitx-quiesced,S0=stock-eq-O2 V2=delivery-freshPGO direct-paired,B,fillrandom,1,20000000,,100,16,20260822,6,70073,,S0-fill
+2026-08-30,headline-final,s2605-rvv,spacemit-k3-picoitx-quiesced,S0=stock-eq-O2 V2=delivery-freshPGO direct-paired,B,readrandom,1,20000000,,100,16,20260822,1,61383,,S0-Bread-t1
+2026-08-30,headline-final,s2605-rvv,spacemit-k3-picoitx-quiesced,S0=stock-eq-O2 V2=delivery-freshPGO direct-paired,A,seekrandom,1,20000000,,100,16,20260822,1,12760,,S0-Aseek-t1
+2026-08-30,headline-final,s2605-rvv,spacemit-k3-picoitx-quiesced,S0=stock-eq-O2 V2=delivery-freshPGO direct-paired,B,readrandom,1,20000000,,100,16,20260822,1,84807,,V2-Bread-t1
+2026-08-30,headline-final,s2605-rvv,spacemit-k3-picoitx-quiesced,S0=stock-eq-O2 V2=delivery-freshPGO direct-paired,A,seekrandom,1,20000000,,100,16,20260822,1,15592,,V2-Aseek-t1
+2026-08-30,headline-final,s2605-rvv,spacemit-k3-picoitx-quiesced,S0=stock-eq-O2 V2=delivery-freshPGO direct-paired,B,readrandom,1,20000000,,100,16,20260822,2,82399,,V2-Bread-t1
+2026-08-30,headline-final,s2605-rvv,spacemit-k3-picoitx-quiesced,S0=stock-eq-O2 V2=delivery-freshPGO direct-paired,A,seekrandom,1,20000000,,100,16,20260822,2,15684,,V2-Aseek-t1
+2026-08-30,headline-final,s2605-rvv,spacemit-k3-picoitx-quiesced,S0=stock-eq-O2 V2=delivery-freshPGO direct-paired,B,readrandom,1,20000000,,100,16,20260822,2,62173,,S0-Bread-t1
+2026-08-30,headline-final,s2605-rvv,spacemit-k3-picoitx-quiesced,S0=stock-eq-O2 V2=delivery-freshPGO direct-paired,A,seekrandom,1,20000000,,100,16,20260822,2,12935,,S0-Aseek-t1
+2026-08-30,headline-final,s2605-rvv,spacemit-k3-picoitx-quiesced,S0=stock-eq-O2 V2=delivery-freshPGO direct-paired,B,readrandom,1,20000000,,100,16,20260822,3,63426,,S0-Bread-t1
+2026-08-30,headline-final,s2605-rvv,spacemit-k3-picoitx-quiesced,S0=stock-eq-O2 V2=delivery-freshPGO direct-paired,A,seekrandom,1,20000000,,100,16,20260822,3,12593,,S0-Aseek-t1
+2026-08-30,headline-final,s2605-rvv,spacemit-k3-picoitx-quiesced,S0=stock-eq-O2 V2=delivery-freshPGO direct-paired,B,readrandom,1,20000000,,100,16,20260822,3,82291,,V2-Bread-t1
+2026-08-30,headline-final,s2605-rvv,spacemit-k3-picoitx-quiesced,S0=stock-eq-O2 V2=delivery-freshPGO direct-paired,A,seekrandom,1,20000000,,100,16,20260822,3,16110,,V2-Aseek-t1
+2026-08-30,headline-final,s2605-rvv,spacemit-k3-picoitx-quiesced,S0=stock-eq-O2 V2=delivery-freshPGO direct-paired,B,readrandom,1,20000000,,100,16,20260822,4,82511,,V2-Bread-t1
+2026-08-30,headline-final,s2605-rvv,spacemit-k3-picoitx-quiesced,S0=stock-eq-O2 V2=delivery-freshPGO direct-paired,A,seekrandom,1,20000000,,100,16,20260822,4,15990,,V2-Aseek-t1
+2026-08-30,headline-final,s2605-rvv,spacemit-k3-picoitx-quiesced,S0=stock-eq-O2 V2=delivery-freshPGO direct-paired,B,readrandom,1,20000000,,100,16,20260822,4,63151,,S0-Bread-t1
+2026-08-30,headline-final,s2605-rvv,spacemit-k3-picoitx-quiesced,S0=stock-eq-O2 V2=delivery-freshPGO direct-paired,A,seekrandom,1,20000000,,100,16,20260822,4,12721,,S0-Aseek-t1
+2026-08-30,headline-final,s2605-rvv,spacemit-k3-picoitx-quiesced,S0=stock-eq-O2 V2=delivery-freshPGO direct-paired,B,readrandom,8,20000000,,100,16,20260822,1,548486,,P99read
+2026-08-30,headline-v2z,s2605-rvv,spacemit-k3-picoitx-quiesced,S0 vs V2Z=delivery-no-zicond-freshPGO direct-paired,B,readrandom,8,20000000,,100,16,20260822,1,446842,,S0-Bread
+2026-08-30,headline-v2z,s2605-rvv,spacemit-k3-picoitx-quiesced,S0 vs V2Z=delivery-no-zicond-freshPGO direct-paired,A,seekrandom,8,20000000,,100,16,20260822,1,88999,,S0-Aseek
+2026-08-30,headline-v2z,s2605-rvv,spacemit-k3-picoitx-quiesced,S0 vs V2Z=delivery-no-zicond-freshPGO direct-paired,B,readrandom,8,20000000,,100,16,20260822,1,557621,,V2Z-Bread
+2026-08-30,headline-v2z,s2605-rvv,spacemit-k3-picoitx-quiesced,S0 vs V2Z=delivery-no-zicond-freshPGO direct-paired,A,seekrandom,8,20000000,,100,16,20260822,1,104700,,V2Z-Aseek
+2026-08-30,headline-v2z,s2605-rvv,spacemit-k3-picoitx-quiesced,S0 vs V2Z=delivery-no-zicond-freshPGO direct-paired,B,readrandom,8,20000000,,100,16,20260822,2,554515,,V2Z-Bread
+2026-08-30,headline-v2z,s2605-rvv,spacemit-k3-picoitx-quiesced,S0 vs V2Z=delivery-no-zicond-freshPGO direct-paired,A,seekrandom,8,20000000,,100,16,20260822,2,104908,,V2Z-Aseek
+2026-08-30,headline-v2z,s2605-rvv,spacemit-k3-picoitx-quiesced,S0 vs V2Z=delivery-no-zicond-freshPGO direct-paired,B,readrandom,8,20000000,,100,16,20260822,2,441757,,S0-Bread
+2026-08-30,headline-v2z,s2605-rvv,spacemit-k3-picoitx-quiesced,S0 vs V2Z=delivery-no-zicond-freshPGO direct-paired,A,seekrandom,8,20000000,,100,16,20260822,2,88684,,S0-Aseek
+2026-08-30,headline-v2z,s2605-rvv,spacemit-k3-picoitx-quiesced,S0 vs V2Z=delivery-no-zicond-freshPGO direct-paired,B,readrandom,8,20000000,,100,16,20260822,3,444034,,S0-Bread
+2026-08-30,headline-v2z,s2605-rvv,spacemit-k3-picoitx-quiesced,S0 vs V2Z=delivery-no-zicond-freshPGO direct-paired,A,seekrandom,8,20000000,,100,16,20260822,3,87794,,S0-Aseek
+2026-08-30,headline-v2z,s2605-rvv,spacemit-k3-picoitx-quiesced,S0 vs V2Z=delivery-no-zicond-freshPGO direct-paired,B,readrandom,8,20000000,,100,16,20260822,3,551188,,V2Z-Bread
+2026-08-30,headline-v2z,s2605-rvv,spacemit-k3-picoitx-quiesced,S0 vs V2Z=delivery-no-zicond-freshPGO direct-paired,A,seekrandom,8,20000000,,100,16,20260822,3,105450,,V2Z-Aseek
+2026-08-30,headline-v2z,s2605-rvv,spacemit-k3-picoitx-quiesced,S0 vs V2Z=delivery-no-zicond-freshPGO direct-paired,B,readrandom,8,20000000,,100,16,20260822,4,550876,,V2Z-Bread
+2026-08-30,headline-v2z,s2605-rvv,spacemit-k3-picoitx-quiesced,S0 vs V2Z=delivery-no-zicond-freshPGO direct-paired,A,seekrandom,8,20000000,,100,16,20260822,4,105653,,V2Z-Aseek
+2026-08-30,headline-v2z,s2605-rvv,spacemit-k3-picoitx-quiesced,S0 vs V2Z=delivery-no-zicond-freshPGO direct-paired,B,readrandom,8,20000000,,100,16,20260822,4,446028,,S0-Bread
+2026-08-30,headline-v2z,s2605-rvv,spacemit-k3-picoitx-quiesced,S0 vs V2Z=delivery-no-zicond-freshPGO direct-paired,A,seekrandom,8,20000000,,100,16,20260822,4,88396,,S0-Aseek
+2026-08-30,headline-v2z,s2605-rvv,spacemit-k3-picoitx-quiesced,S0 vs V2Z=delivery-no-zicond-freshPGO direct-paired,B,readrandom,8,20000000,,100,16,20260822,5,450197,,S0-Bread
+2026-08-30,headline-v2z,s2605-rvv,spacemit-k3-picoitx-quiesced,S0 vs V2Z=delivery-no-zicond-freshPGO direct-paired,A,seekrandom,8,20000000,,100,16,20260822,5,89710,,S0-Aseek
+2026-08-30,headline-v2z,s2605-rvv,spacemit-k3-picoitx-quiesced,S0 vs V2Z=delivery-no-zicond-freshPGO direct-paired,B,readrandom,8,20000000,,100,16,20260822,5,554742,,V2Z-Bread
+2026-08-30,headline-v2z,s2605-rvv,spacemit-k3-picoitx-quiesced,S0 vs V2Z=delivery-no-zicond-freshPGO direct-paired,A,seekrandom,8,20000000,,100,16,20260822,5,104893,,V2Z-Aseek
+2026-08-30,headline-v2z,s2605-rvv,spacemit-k3-picoitx-quiesced,S0 vs V2Z=delivery-no-zicond-freshPGO direct-paired,B,readrandom,8,20000000,,100,16,20260822,6,553162,,V2Z-Bread
+2026-08-30,headline-v2z,s2605-rvv,spacemit-k3-picoitx-quiesced,S0 vs V2Z=delivery-no-zicond-freshPGO direct-paired,A,seekrandom,8,20000000,,100,16,20260822,6,107598,,V2Z-Aseek
+2026-08-30,headline-v2z,s2605-rvv,spacemit-k3-picoitx-quiesced,S0 vs V2Z=delivery-no-zicond-freshPGO direct-paired,B,readrandom,8,20000000,,100,16,20260822,6,444352,,S0-Bread
+2026-08-30,headline-v2z,s2605-rvv,spacemit-k3-picoitx-quiesced,S0 vs V2Z=delivery-no-zicond-freshPGO direct-paired,A,seekrandom,8,20000000,,100,16,20260822,6,88241,,S0-Aseek
+2026-08-30,headline-v2z,s2605-rvv,spacemit-k3-picoitx-quiesced,S0 vs V2Z=delivery-no-zicond-freshPGO direct-paired,B,fillrandom,1,20000000,,100,16,20260822,1,74598,,S0-fill
+2026-08-30,headline-v2z,s2605-rvv,spacemit-k3-picoitx-quiesced,S0 vs V2Z=delivery-no-zicond-freshPGO direct-paired,B,fillrandom,1,20000000,,100,16,20260822,1,77469,,V2Z-fill
+2026-08-30,headline-v2z,s2605-rvv,spacemit-k3-picoitx-quiesced,S0 vs V2Z=delivery-no-zicond-freshPGO direct-paired,B,fillrandom,1,20000000,,100,16,20260822,2,75295,,V2Z-fill
+2026-08-30,headline-v2z,s2605-rvv,spacemit-k3-picoitx-quiesced,S0 vs V2Z=delivery-no-zicond-freshPGO direct-paired,B,fillrandom,1,20000000,,100,16,20260822,2,69915,,S0-fill
+2026-08-30,headline-v2z,s2605-rvv,spacemit-k3-picoitx-quiesced,S0 vs V2Z=delivery-no-zicond-freshPGO direct-paired,B,fillrandom,1,20000000,,100,16,20260822,3,66771,,S0-fill
+2026-08-30,headline-v2z,s2605-rvv,spacemit-k3-picoitx-quiesced,S0 vs V2Z=delivery-no-zicond-freshPGO direct-paired,B,fillrandom,1,20000000,,100,16,20260822,3,70646,,V2Z-fill
+2026-08-30,headline-v2z,s2605-rvv,spacemit-k3-picoitx-quiesced,S0 vs V2Z=delivery-no-zicond-freshPGO direct-paired,B,fillrandom,1,20000000,,100,16,20260822,4,73385,,V2Z-fill
+2026-08-30,headline-v2z,s2605-rvv,spacemit-k3-picoitx-quiesced,S0 vs V2Z=delivery-no-zicond-freshPGO direct-paired,B,fillrandom,1,20000000,,100,16,20260822,4,72611,,S0-fill
+2026-08-30,headline-v2z,s2605-rvv,spacemit-k3-picoitx-quiesced,S0 vs V2Z=delivery-no-zicond-freshPGO direct-paired,B,fillrandom,1,20000000,,100,16,20260822,5,71519,,S0-fill
+2026-08-30,headline-v2z,s2605-rvv,spacemit-k3-picoitx-quiesced,S0 vs V2Z=delivery-no-zicond-freshPGO direct-paired,B,fillrandom,1,20000000,,100,16,20260822,5,75235,,V2Z-fill
+2026-08-30,headline-v2z,s2605-rvv,spacemit-k3-picoitx-quiesced,S0 vs V2Z=delivery-no-zicond-freshPGO direct-paired,B,fillrandom,1,20000000,,100,16,20260822,6,75967,,V2Z-fill
+2026-08-30,headline-v2z,s2605-rvv,spacemit-k3-picoitx-quiesced,S0 vs V2Z=delivery-no-zicond-freshPGO direct-paired,B,fillrandom,1,20000000,,100,16,20260822,6,68699,,S0-fill
+2026-08-30,headline-v2z,s2605-rvv,spacemit-k3-picoitx-quiesced,S0 vs V2Z=delivery-no-zicond-freshPGO direct-paired,B,readrandom,1,20000000,,100,16,20260822,1,62755,,S0-Bread-t1
+2026-08-30,headline-v2z,s2605-rvv,spacemit-k3-picoitx-quiesced,S0 vs V2Z=delivery-no-zicond-freshPGO direct-paired,A,seekrandom,1,20000000,,100,16,20260822,1,12677,,S0-Aseek-t1
+2026-08-30,headline-v2z,s2605-rvv,spacemit-k3-picoitx-quiesced,S0 vs V2Z=delivery-no-zicond-freshPGO direct-paired,B,readrandom,1,20000000,,100,16,20260822,1,82897,,V2Z-Bread-t1
+2026-08-30,headline-v2z,s2605-rvv,spacemit-k3-picoitx-quiesced,S0 vs V2Z=delivery-no-zicond-freshPGO direct-paired,A,seekrandom,1,20000000,,100,16,20260822,1,15919,,V2Z-Aseek-t1
+2026-08-30,headline-v2z,s2605-rvv,spacemit-k3-picoitx-quiesced,S0 vs V2Z=delivery-no-zicond-freshPGO direct-paired,B,readrandom,1,20000000,,100,16,20260822,2,80738,,V2Z-Bread-t1
+2026-08-30,headline-v2z,s2605-rvv,spacemit-k3-picoitx-quiesced,S0 vs V2Z=delivery-no-zicond-freshPGO direct-paired,A,seekrandom,1,20000000,,100,16,20260822,2,15610,,V2Z-Aseek-t1
+2026-08-30,headline-v2z,s2605-rvv,spacemit-k3-picoitx-quiesced,S0 vs V2Z=delivery-no-zicond-freshPGO direct-paired,B,readrandom,1,20000000,,100,16,20260822,2,61927,,S0-Bread-t1
+2026-08-30,headline-v2z,s2605-rvv,spacemit-k3-picoitx-quiesced,S0 vs V2Z=delivery-no-zicond-freshPGO direct-paired,A,seekrandom,1,20000000,,100,16,20260822,2,12727,,S0-Aseek-t1
+2026-08-30,headline-v2z,s2605-rvv,spacemit-k3-picoitx-quiesced,S0 vs V2Z=delivery-no-zicond-freshPGO direct-paired,B,readrandom,1,20000000,,100,16,20260822,3,63369,,S0-Bread-t1
+2026-08-30,headline-v2z,s2605-rvv,spacemit-k3-picoitx-quiesced,S0 vs V2Z=delivery-no-zicond-freshPGO direct-paired,A,seekrandom,1,20000000,,100,16,20260822,3,12627,,S0-Aseek-t1
+2026-08-30,headline-v2z,s2605-rvv,spacemit-k3-picoitx-quiesced,S0 vs V2Z=delivery-no-zicond-freshPGO direct-paired,B,readrandom,1,20000000,,100,16,20260822,3,81406,,V2Z-Bread-t1
+2026-08-30,headline-v2z,s2605-rvv,spacemit-k3-picoitx-quiesced,S0 vs V2Z=delivery-no-zicond-freshPGO direct-paired,A,seekrandom,1,20000000,,100,16,20260822,3,15569,,V2Z-Aseek-t1
+2026-08-30,headline-v2z,s2605-rvv,spacemit-k3-picoitx-quiesced,S0 vs V2Z=delivery-no-zicond-freshPGO direct-paired,B,readrandom,1,20000000,,100,16,20260822,4,80913,,V2Z-Bread-t1
+2026-08-30,headline-v2z,s2605-rvv,spacemit-k3-picoitx-quiesced,S0 vs V2Z=delivery-no-zicond-freshPGO direct-paired,A,seekrandom,1,20000000,,100,16,20260822,4,15788,,V2Z-Aseek-t1
+2026-08-30,headline-v2z,s2605-rvv,spacemit-k3-picoitx-quiesced,S0 vs V2Z=delivery-no-zicond-freshPGO direct-paired,B,readrandom,1,20000000,,100,16,20260822,4,62597,,S0-Bread-t1
+2026-08-30,headline-v2z,s2605-rvv,spacemit-k3-picoitx-quiesced,S0 vs V2Z=delivery-no-zicond-freshPGO direct-paired,A,seekrandom,1,20000000,,100,16,20260822,4,12717,,S0-Aseek-t1
