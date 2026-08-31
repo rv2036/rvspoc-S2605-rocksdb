@@ -1150,6 +1150,11 @@ if(HAS_ARMV8_CRC)
     util/crc32c_arm64.cc)
 endif(HAS_ARMV8_CRC)
 
+if(CMAKE_SYSTEM_PROCESSOR MATCHES "riscv64")
+  list(APPEND SOURCES
+    util/crc32c_riscv.cc)
+endif()
+
 if(WIN32)
   list(APPEND SOURCES
     port/win/io_win.cc
