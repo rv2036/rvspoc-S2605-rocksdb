@@ -26,6 +26,7 @@
 #include "table/persistent_cache_helper.h"
 #include "util/aligned_buffer.h"
 #include "util/compression.h"
+#include "util/rvv_memcpy.h"
 #include "util/stop_watch.h"
 
 namespace ROCKSDB_NAMESPACE {
@@ -218,7 +219,7 @@ inline void BlockFetcher::InsertUncompressedBlockToPersistentCacheIfNeeded() {
 inline void BlockFetcher::CopyBufferToHeapBuf() {
   assert(used_buf_ != heap_buf_.get());
   heap_buf_ = AllocateBlock(block_size_with_trailer_, memory_allocator_);
-  memcpy(heap_buf_.get(), used_buf_, block_size_with_trailer_);
+  MemcpyRVV(heap_buf_.get(), used_buf_, block_size_with_trailer_);
 #ifndef NDEBUG
   num_heap_buf_memcpy_++;
 #endif
@@ -228,7 +229,7 @@ inline void BlockFetcher::CopyBufferToCompressedBuf() {
   assert(used_buf_ != compressed_buf_.get());
   compressed_buf_ =
       AllocateBlock(block_size_with_trailer_, memory_allocator_compressed_);
-  memcpy(compressed_buf_.get(), used_buf_, block_size_with_trailer_);
+  MemcpyRVV(compressed_buf_.get(), used_buf_, block_size_with_trailer_);
 #ifndef NDEBUG
   num_compressed_buf_memcpy_++;
 #endif

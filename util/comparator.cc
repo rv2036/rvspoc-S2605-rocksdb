@@ -23,6 +23,7 @@
 #include "rocksdb/utilities/customizable_util.h"
 #include "rocksdb/utilities/object_registry.h"
 #include "util/coding.h"
+#include "util/comparator_rvv.h"
 
 namespace ROCKSDB_NAMESPACE {
 
@@ -34,20 +35,17 @@ class BytewiseComparatorImpl : public Comparator {
   const char* Name() const override { return kClassName(); }
 
   int Compare(const Slice& a, const Slice& b) const override {
-    return a.compare(b);
+    return CompareKeysRVV(a, b);
   }
 
   bool Equal(const Slice& a, const Slice& b) const override { return a == b; }
 
   void FindShortestSeparator(std::string* start,
                              const Slice& limit) const override {
-    // Find length of common prefix
+    // Find length of common prefix (vectorized with RVV when available)
     size_t min_length = std::min(start->size(), limit.size());
-    size_t diff_index = 0;
-    while ((diff_index < min_length) &&
-           ((*start)[diff_index] == limit[diff_index])) {
-      diff_index++;
-    }
+    size_t diff_index =
+        CommonPrefixLengthRVV(Slice(*start), limit);
 
     if (diff_index >= min_length) {
       // Do not shorten if one string is a prefix of the other
@@ -139,7 +137,7 @@ class BytewiseComparatorImpl : public Comparator {
   using Comparator::CompareWithoutTimestamp;
   int CompareWithoutTimestamp(const Slice& a, bool /*a_has_ts*/, const Slice& b,
                               bool /*b_has_ts*/) const override {
-    return a.compare(b);
+    return CompareKeysRVV(a, b);
   }
 
   bool EqualWithoutTimestamp(const Slice& a, const Slice& b) const override {
@@ -157,18 +155,14 @@ class ReverseBytewiseComparatorImpl : public BytewiseComparatorImpl {
   const char* Name() const override { return kClassName(); }
 
   int Compare(const Slice& a, const Slice& b) const override {
-    return -a.compare(b);
+    return -CompareKeysRVV(a, b);
   }
 
   void FindShortestSeparator(std::string* start,
                              const Slice& limit) const override {
-    // Find length of common prefix
     size_t min_length = std::min(start->size(), limit.size());
-    size_t diff_index = 0;
-    while ((diff_index < min_length) &&
-           ((*start)[diff_index] == limit[diff_index])) {
-      diff_index++;
-    }
+    size_t diff_index =
+        CommonPrefixLengthRVV(Slice(*start), limit);
 
     assert(diff_index <= min_length);
     if (diff_index == min_length) {
@@ -228,11 +222,9 @@ class ReverseBytewiseComparatorImpl : public BytewiseComparatorImpl {
   using Comparator::CompareWithoutTimestamp;
   int CompareWithoutTimestamp(const Slice& a, bool /*a_has_ts*/, const Slice& b,
                               bool /*b_has_ts*/) const override {
-    return -a.compare(b);
+    return -CompareKeysRVV(a, b);
   }
 };
-
-// Comparator with 64-bit integer timestamp.
 // We did not performance test this yet.
 template <typename TComparator>
 class ComparatorWithU64TsImpl : public Comparator {

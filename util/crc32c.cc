@@ -18,6 +18,7 @@
 #include "port/lang.h"
 #include "util/coding.h"
 #include "util/crc32c_arm64.h"
+#include "util/crc32c_riscv.h"
 #include "util/math.h"
 
 #ifdef __powerpc64__
@@ -359,6 +360,24 @@ uint32_t ExtendARMImpl(uint32_t crc, const char* buf, size_t size) {
 }
 #endif
 
+#if defined(HAVE_RISCV_CRC)
+uint32_t ExtendRISCVImpl(uint32_t crc, const char* buf, size_t size) {
+  return crc32c_riscv_rvv(crc, (const unsigned char*)buf, size);
+}
+#endif
+
+#if defined(HAVE_RISCV_ZBC)
+uint32_t ExtendRISCVZbcImpl(uint32_t crc, const char* buf, size_t size) {
+  return crc32c_riscv_zbc(crc, (const unsigned char*)buf, size);
+}
+#endif
+
+#if defined(HAVE_RISCV_ZVBC)
+uint32_t ExtendRISCVZvbcImpl(uint32_t crc, const char* buf, size_t size) {
+  return crc32c_riscv_zvbc(crc, (const unsigned char*)buf, size);
+}
+#endif
+
 std::string IsFastCrc32Supported() {
   bool has_fast_crc = false;
   std::string fast_zero_msg;
@@ -381,6 +400,30 @@ std::string IsFastCrc32Supported() {
   } else {
     has_fast_crc = false;
     arch = "Arm64";
+  }
+#elif defined(HAVE_RISCV_ZVBC)
+  if (crc32c_riscv_zvbc_enabled()) {
+    has_fast_crc = true;
+    arch = "RISC-V Zvbc";
+  } else {
+    has_fast_crc = false;
+    arch = "RISC-V (Zvbc not found)";
+  }
+#elif defined(HAVE_RISCV_ZBC)
+  if (crc32c_riscv_zbc_enabled()) {
+    has_fast_crc = true;
+    arch = "RISC-V Zbc";
+  } else {
+    has_fast_crc = false;
+    arch = "RISC-V (Zbc not found)";
+  }
+#elif defined(HAVE_RISCV_CRC)
+  if (crc32c_riscv_runtime_check()) {
+    has_fast_crc = true;
+    arch = "RISC-V";
+  } else {
+    has_fast_crc = false;
+    arch = "RISC-V";
   }
 #else
 #ifdef __SSE4_2__
@@ -1110,6 +1153,24 @@ static inline Function Choose_Extend() {
   if(crc32c_runtime_check()) {
     pmull_runtime_flag = crc32c_pmull_runtime_check();
     return ExtendARMImpl;
+  } else {
+    return ExtendImpl<DefaultCRC32>;
+  }
+#elif defined(HAVE_RISCV_ZVBC)
+  if (crc32c_riscv_zvbc_enabled()) {
+    return ExtendRISCVZvbcImpl;
+  } else {
+    return ExtendImpl<DefaultCRC32>;
+  }
+#elif defined(HAVE_RISCV_ZBC)
+  if (crc32c_riscv_zbc_enabled()) {
+    return ExtendRISCVZbcImpl;
+  } else {
+    return ExtendImpl<DefaultCRC32>;
+  }
+#elif defined(HAVE_RISCV_CRC)
+  if (crc32c_riscv_runtime_check()) {
+    return ExtendRISCVImpl;
   } else {
     return ExtendImpl<DefaultCRC32>;
   }
